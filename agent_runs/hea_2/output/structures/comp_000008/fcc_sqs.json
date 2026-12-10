@@ -1,0 +1,48 @@
+{
+  "structure_id": "comp_000008_fcc",
+  "composition_id": "comp_000008",
+  "lattice": "FCC",
+  "num_atoms": 100,
+  "requested_composition_percent": {
+    "Cr": 6,
+    "Cu": 24,
+    "Fe": 22,
+    "Hf": 14,
+    "W": 20,
+    "Zn": 14
+  },
+  "realized_composition_percent": {
+    "Cr": 6,
+    "Cu": 24,
+    "Fe": 22,
+    "Hf": 14,
+    "W": 20,
+    "Zn": 14
+  },
+  "sqs_objective": 0.5222713638994796,
+  "sqs_generator": "icet",
+  "composition_grid_percent": 2,
+  "supercell_shape": "most_isotropic",
+  "supercell_transformation": [
+    [
+      -5,
+      2,
+      3
+    ],
+    [
+      1,
+      -1,
+      4
+    ],
+    [
+      1,
+      4,
+      -1
+    ]
+  ],
+  "random_seed": 71030,
+  "cif_path": "/workspace/grafico-runs/hea_zrcr_design_001/output/structures/comp_000008/fcc.cif",
+  "metadata_path": "/workspace/grafico-runs/hea_zrcr_design_001/output/structures/comp_000008/fcc_sqs.json",
+  "sqs_steps": 2000,
+  "sqs_pair_shells": 4
+}

@@ -1,0 +1,98 @@
+{
+ "hea_2021": {
+  "train": 585,
+  "val": 134,
+  "future": 972,
+  "unknown_year": 96,
+  "unlabeled": {
+   "unlabeled_pool": [
+    35740,
+    31434
+   ],
+   "unlabeled_local": [
+    7148,
+    2842
+   ],
+   "unlabeled_medium": [
+    21444,
+    21444
+   ],
+   "unlabeled_global": [
+    7148,
+    7148
+   ]
+  }
+ },
+ "hea_2022": {
+  "train": 883,
+  "val": 215,
+  "future": 593,
+  "unknown_year": 96,
+  "unlabeled": {
+   "unlabeled_pool": [
+    35740,
+    32954
+   ],
+   "unlabeled_local": [
+    7148,
+    4362
+   ],
+   "unlabeled_medium": [
+    21444,
+    21444
+   ],
+   "unlabeled_global": [
+    7148,
+    7148
+   ]
+  }
+ },
+ "heo_2022": {
+  "train": 122,
+  "val": 33,
+  "future": 287,
+  "unknown_year": 1,
+  "unlabeled": {
+   "unlabeled_pool": [
+    8860,
+    7704
+   ],
+   "unlabeled_local": [
+    1772,
+    616
+   ],
+   "unlabeled_medium": [
+    5316,
+    5316
+   ],
+   "unlabeled_global": [
+    1772,
+    1772
+   ]
+  }
+ },
+ "heo_2023": {
+  "train": 191,
+  "val": 55,
+  "future": 196,
+  "unknown_year": 1,
+  "unlabeled": {
+   "unlabeled_pool": [
+    8860,
+    8082
+   ],
+   "unlabeled_local": [
+    1772,
+    994
+   ],
+   "unlabeled_medium": [
+    5316,
+    5316
+   ],
+   "unlabeled_global": [
+    1772,
+    1772
+   ]
+  }
+ }
+}

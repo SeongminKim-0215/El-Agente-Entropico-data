@@ -1,0 +1,22 @@
+[
+  {"formula": "Mg0.2Co0.2Ni0.2Zn0.2Cd0.2O1", "structure": "rocksalt"},
+  {"formula": "Mg0.2Co0.2Ni0.2Cu0.2Mn0.2O1", "structure": "rocksalt"},
+  {"formula": "Mg0.2Co0.2Ni0.2Zn0.2Fe0.2O1", "structure": "rocksalt"},
+  {"formula": "Cu0.2Co0.2Ni0.2Zn0.2Mn0.2O1", "structure": "rocksalt"},
+  {"formula": "Ce0.2Zr0.2Hf0.2Ti0.2Sn0.2O2", "structure": "fluorite"},
+  {"formula": "Ce0.2Zr0.2Hf0.2Sn0.2Th0.2O2", "structure": "fluorite"},
+  {"formula": "Ce0.2Zr0.2Ti0.2Sn0.2Pr0.2O2", "structure": "fluorite"},
+  {"formula": "Ce0.2Zr0.2Hf0.2Ti0.2Tb0.2O2", "structure": "fluorite"},
+  {"formula": "Ca0.2Sr0.2Ba0.2Pb0.2Cd0.2Ti0.2Zr0.2Hf0.2Sn0.2Ce0.2O3", "structure": "perovskite"},
+  {"formula": "Ca0.2Sr0.2Ba0.2Pb0.2Mg0.2Ti0.2Zr0.2Hf0.2Sn0.2Mn0.2O3", "structure": "perovskite"},
+  {"formula": "La0.2Nd0.2Sm0.2Gd0.2Y0.2Al0.2Cr0.2Fe0.2Mn0.2Ga0.2O3", "structure": "perovskite"},
+  {"formula": "Y0.2La0.2Gd0.2Dy0.2Ho0.2Al0.2Cr0.2Fe0.2Co0.2Ga0.2O3", "structure": "perovskite"},
+  {"formula": "Mg0.2Co0.2Ni0.2Cu0.2Zn0.2Al0.4Fe0.4Cr0.4Mn0.4Ga0.4O4", "structure": "spinel"},
+  {"formula": "Mg0.2Mn0.2Fe0.2Co0.2Ni0.2Al0.4Cr0.4Ga0.4In0.4Sc0.4O4", "structure": "spinel"},
+  {"formula": "Zn0.2Mg0.2Co0.2Ni0.2Cu0.2Fe0.4Cr0.4Mn0.4Al0.4Ga0.4O4", "structure": "spinel"},
+  {"formula": "Cd0.2Mg0.2Co0.2Ni0.2Zn0.2Al0.4Fe0.4Cr0.4Mn0.4Ga0.4O4", "structure": "spinel"},
+  {"formula": "La0.4Nd0.4Sm0.4Gd0.4Y0.4Zr0.4Ti0.4Sn0.4Hf0.4Ce0.4O7", "structure": "pyrochlore"},
+  {"formula": "La0.4Pr0.4Nd0.4Sm0.4Eu0.4Zr0.4Ti0.4Sn0.4Hf0.4Ce0.4O7", "structure": "pyrochlore"},
+  {"formula": "Y0.4La0.4Gd0.4Dy0.4Ho0.4Zr0.4Ti0.4Sn0.4Hf0.4Ce0.4O7", "structure": "pyrochlore"},
+  {"formula": "La0.4Nd0.4Sm0.4Gd0.4Yb0.4Zr0.4Ce0.4Ti0.4Sn0.4Hf0.4O7", "structure": "pyrochlore"}
+]

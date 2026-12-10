@@ -1,0 +1,24 @@
+ ```json
+[
+  {"formula": "Mg0.2Co0.2Ni0.2Cu0.2Zn0.2O1", "structure": "rocksalt"},
+  {"formula": "Ti0.2Zr0.2Hf0.2Nb0.2Ta0.2O2", "structure": "fluorite"},
+  {"formula": "La0.2Sr0.2Ba0.2Ca0.2Y0.2TiO3", "structure": "perovskite"},
+  {"formula": "Mg0.25Al0.25Ga0.25In0.25Fe0.25O1.5", "structure": "spinel"},
+  {"formula": "Y0.2Gd0.2Dy0.2Ho0.2Er0.2Ti2O7", "structure": "pyrochlore"},
+  {"formula": "Li0.2Na0.2K0.2Rb0.2Cs0.2NbO3", "structure": "perovskite"},
+  {"formula": "Fe0.2Co0.2Ni0.2Mn0.2Cr0.2O1", "structure": "rocksalt"},
+  {"formula": "Ce0.2Pr0.2Nd0.2Sm0.2Gd0.2O2", "structure": "fluorite"},
+  {"formula": "Sr0.2Ba0.2Ca0.2Pb0.2Cd0.2Fe0.2O3", "structure": "perovskite"},
+  {"formula": "Mg0.2Zn0.2Fe0.2Co0.2Al0.2Cr0.2O4", "structure": "spinel"},
+  {"formula": "Bi0.2Y0.2Gd0.2Nd0.2La0.2Sc0.2O3", "structure": "perovskite"},
+  {"formula": "Ti0.2V0.2Nb0.2Ta0.2Mo0.2W0.2O2", "structure": "fluorite"},
+  {"formula": "Ca0.2Sr0.2Ba0.2Pb0.2Eu0.2Mn0.2O3", "structure": "perovskite"},
+  {"formula": "Ni0.2Co0.2Cu0.2Zn0.2Mg0.2Fe0.2Al0.2O4", "structure": "spinel"},
+  {"formula": "Zr0.2Hf0.2Ce0.2Th0.2U0.2O2", "structure": "fluorite"},
+  {"formula": "Sc0.2Y0.2La0.2Gd0.2Lu0.2AlO3", "structure": "perovskite"},
+  {"formula": "Li0.2Mg0.2Ni0.2Co0.2Cu0.2Fe0.2O2", "structure": "rocksalt"},
+  {"formula": "Dy0.2Er0.2Yb0.2Lu0.2Y0.2Sn2O7", "structure": "pyrochlore"},
+  {"formula": "Cr0.2Fe0.2Ga0.2In0.2Sc0.2Y0.2O3", "structure": "corundum"},
+  {"formula": "Ba0.2Sr0.2Ca0.2Pb0.2Ra0.2Zr0.2O3", "structure": "perovskite"}
+]
+```

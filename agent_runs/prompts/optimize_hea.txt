@@ -1,0 +1,1 @@
+Design refractory high-entropy alloys from Ti, V, Cr, Zr, Nb, Mo, Hf, Ta and W that are stronger than VNbMoTaW at 1,000 °C and at least as synthesizable as it. Use at most 48 MLIP evaluations.

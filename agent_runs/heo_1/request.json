@@ -1,0 +1,6 @@
+{
+  "phases": ["perovskite"],
+  "required_elements": ["Ti"],
+  "number_of_compositions": 10,
+  "random_seed": 0
+}

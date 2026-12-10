@@ -1,0 +1,6 @@
+composition,synthesizability_score,structure_file
+Al14Cr20Hf16V18Zn32,0.11302247643470764,runs/heacr-sqs/output/structures/comp_000001/bcc.cif
+Al12Co16Cr34Zn24Zr14,0.2271050661802292,runs/heacr-sqs/output/structures/comp_000002/bcc.cif
+Cr22Ti26V14Zn20Zr18,0.553300678730011,runs/heacr-sqs/output/structures/comp_000003/bcc.cif
+Cr26Cu26W18Zn14Zr16,0.004951335024088621,runs/heacr-sqs/output/structures/comp_000004/bcc.cif
+Co8Cr22Mn14W26Zn30,0.003815052565187216,runs/heacr-sqs/output/structures/comp_000005/bcc.cif

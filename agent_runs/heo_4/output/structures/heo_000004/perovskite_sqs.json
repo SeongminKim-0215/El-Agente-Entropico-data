@@ -1,0 +1,43 @@
+{
+  "structure_id": "heo_000004_perovskite",
+  "composition_id": "heo_000004",
+  "phase": "perovskite",
+  "num_atoms": 135,
+  "lattice_parameter": 3.833448632610939,
+  "realized_site_occupancy": {
+    "A": {
+      "K": 4,
+      "Na": 10,
+      "Y": 9,
+      "Sr": 4
+    },
+    "B": {
+      "Ti": 21,
+      "Zr": 3,
+      "W": 3
+    }
+  },
+  "sqs_objective": 0.30235898536188593,
+  "sqs_generator": "icet",
+  "supercell_transformation": [
+    [
+      3,
+      0,
+      0
+    ],
+    [
+      0,
+      3,
+      0
+    ],
+    [
+      0,
+      0,
+      3
+    ]
+  ],
+  "random_seed": 30009,
+  "cif_path": "/workspace/grafico-runs/heo-ti-perovskite-20261126-1/output/structures/heo_000004/perovskite.cif",
+  "metadata_path": "/workspace/grafico-runs/heo-ti-perovskite-20261126-1/output/structures/heo_000004/perovskite_sqs.json",
+  "sqs_steps": 2000
+}

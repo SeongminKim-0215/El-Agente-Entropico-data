@@ -1,0 +1,6 @@
+composition,synthesizability_score,structure_file
+Mg87Fe87Ni87Cu52Zn87O400,0.908606767654419,runs/heo-rocksalt-1/output/structures/heo_000001/rock_salt.cif
+Mg2Li1Fe2Cu2Zn2V1O10,0.8732202649116516,runs/heo-rocksalt-1/output/structures/heo_000002/rock_salt.cif
+Mg87Mn87Ni87Cu52Zn87O400,0.899861216545105,runs/heo-rocksalt-1/output/structures/heo_000003/rock_salt.cif
+Mg1Fe1Ni1Cu1Zn1O5,0.89298415184021,runs/heo-rocksalt-1/output/structures/heo_000004/rock_salt.cif
+Mg87Cr52Co87Ni87Zn87O400,0.9176538586616516,runs/heo-rocksalt-1/output/structures/heo_000005/rock_salt.cif

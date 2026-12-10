@@ -1,0 +1,294 @@
+{
+ "sqs": [
+  {
+   "name": "high_024_bcc",
+   "group": "high",
+   "composition": "Cr18 Mo20 Nb30 Ta16 W16",
+   "score": 0.90105801820755,
+   "h_mix_mev_mlip": 30.709648132324574,
+   "e_per_atom_mlip": -10.85751708984375
+  },
+  {
+   "name": "high_026_bcc",
+   "group": "high",
+   "composition": "Al22 Hf32 Nb6 Ta12 V16 Zr12",
+   "score": 0.8983969688415527,
+   "h_mix_mev_mlip": -19.77424144744866,
+   "e_per_atom_mlip": -8.505416870117188
+  },
+  {
+   "name": "high_002_bcc",
+   "group": "high",
+   "composition": "Hf8 Mo26 Nb18 V32 W16",
+   "score": 0.9187375903129578,
+   "h_mix_mev_mlip": -6.102142333984872,
+   "e_per_atom_mlip": -10.393497314453125
+  },
+  {
+   "name": "low_056_bcc",
+   "group": "low",
+   "composition": "Cu32 Fe6 Mo20 Nb14 Ti10 W18",
+   "score": 0.007566667161881924,
+   "h_mix_mev_mlip": 198.49027633666873,
+   "e_per_atom_mlip": -8.20462158203125
+  },
+  {
+   "name": "low_072_bcc",
+   "group": "low",
+   "composition": "Cu18 Fe18 Hf12 Mn12 V10 W30",
+   "score": 0.011304937303066254,
+   "h_mix_mev_mlip": 207.07294464111214,
+   "e_per_atom_mlip": -9.009026489257813
+  },
+  {
+   "name": "low_071_bcc",
+   "group": "low",
+   "composition": "Al22 Cu28 Fe6 Mn12 Ta14 W18",
+   "score": 0.01090221293270588,
+   "h_mix_mev_mlip": 87.81546115875294,
+   "e_per_atom_mlip": -7.349039306640625
+  },
+  {
+   "name": "reported_105_fcc",
+   "group": "reported",
+   "composition": "Ti15 Cr9 Fe31 Ni30 Cu15",
+   "score": 0.8761177062988281,
+   "h_mix_mev_mlip": -28.870506286621023,
+   "e_per_atom_mlip": -6.829468994140625
+  },
+  {
+   "name": "reported_099_bcc",
+   "group": "reported",
+   "composition": "Al17 Fe17 Co17 Ni17 Cu16 Y16",
+   "score": 0.8208226561546326,
+   "h_mix_mev_mlip": -105.06123781204212,
+   "e_per_atom_mlip": -5.905383911132812
+  }
+ ],
+ "elements": {
+  "Al": {
+   "bcc": {
+    "name": "Al_bcc",
+    "e_per_atom_mlip": -3.678974151611328
+   },
+   "fcc": {
+    "name": "Al_fcc",
+    "e_per_atom_mlip": -3.756890296936035
+   },
+   "hcp": {
+    "name": "Al_hcp",
+    "e_per_atom_mlip": -3.7409555912017822
+   }
+  },
+  "Co": {
+   "bcc": {
+    "name": "Co_bcc",
+    "e_per_atom_mlip": -6.925861835479736
+   },
+   "fcc": {
+    "name": "Co_fcc",
+    "e_per_atom_mlip": -7.006938934326172
+   },
+   "hcp": {
+    "name": "Co_hcp",
+    "e_per_atom_mlip": -7.016594886779785
+   }
+  },
+  "Cr": {
+   "bcc": {
+    "name": "Cr_bcc",
+    "e_per_atom_mlip": -9.508413314819336
+   },
+   "fcc": {
+    "name": "Cr_fcc",
+    "e_per_atom_mlip": -9.131022453308105
+   },
+   "hcp": {
+    "name": "Cr_hcp",
+    "e_per_atom_mlip": -9.109841346740723
+   }
+  },
+  "Cu": {
+   "bcc": {
+    "name": "Cu_bcc",
+    "e_per_atom_mlip": -3.708066940307617
+   },
+   "fcc": {
+    "name": "Cu_fcc",
+    "e_per_atom_mlip": -3.744490623474121
+   },
+   "hcp": {
+    "name": "Cu_hcp",
+    "e_per_atom_mlip": -3.7403247356414795
+   }
+  },
+  "Fe": {
+   "bcc": {
+    "name": "Fe_bcc",
+    "e_per_atom_mlip": -8.28220272064209
+   },
+   "fcc": {
+    "name": "Fe_fcc",
+    "e_per_atom_mlip": -8.16557502746582
+   },
+   "hcp": {
+    "name": "Fe_hcp",
+    "e_per_atom_mlip": -8.1399507522583
+   }
+  },
+  "Hf": {
+   "bcc": {
+    "name": "Hf_bcc",
+    "e_per_atom_mlip": -9.746744155883789
+   },
+   "fcc": {
+    "name": "Hf_fcc",
+    "e_per_atom_mlip": -9.843498229980469
+   },
+   "hcp": {
+    "name": "Hf_hcp",
+    "e_per_atom_mlip": -9.93768310546875
+   }
+  },
+  "Mn": {
+   "bcc": {
+    "name": "Mn_bcc",
+    "e_per_atom_mlip": -8.945469856262207
+   },
+   "fcc": {
+    "name": "Mn_fcc",
+    "e_per_atom_mlip": -9.00113296508789
+   },
+   "hcp": {
+    "name": "Mn_hcp",
+    "e_per_atom_mlip": -9.015420913696289
+   }
+  },
+  "Mo": {
+   "bcc": {
+    "name": "Mo_bcc",
+    "e_per_atom_mlip": -10.920681953430176
+   },
+   "fcc": {
+    "name": "Mo_fcc",
+    "e_per_atom_mlip": -10.492477416992188
+   },
+   "hcp": {
+    "name": "Mo_hcp",
+    "e_per_atom_mlip": -10.498071670532227
+   }
+  },
+  "Nb": {
+   "bcc": {
+    "name": "Nb_bcc",
+    "e_per_atom_mlip": -10.106757164001465
+   },
+   "fcc": {
+    "name": "Nb_fcc",
+    "e_per_atom_mlip": -9.793338775634766
+   },
+   "hcp": {
+    "name": "Nb_hcp",
+    "e_per_atom_mlip": -9.815969467163086
+   }
+  },
+  "Ni": {
+   "bcc": {
+    "name": "Ni_bcc",
+    "e_per_atom_mlip": -5.405359268188477
+   },
+   "fcc": {
+    "name": "Ni_fcc",
+    "e_per_atom_mlip": -5.487736701965332
+   },
+   "hcp": {
+    "name": "Ni_hcp",
+    "e_per_atom_mlip": -5.470647811889648
+   }
+  },
+  "Ta": {
+   "bcc": {
+    "name": "Ta_bcc",
+    "e_per_atom_mlip": -11.81297492980957
+   },
+   "fcc": {
+    "name": "Ta_fcc",
+    "e_per_atom_mlip": -11.542442321777344
+   },
+   "hcp": {
+    "name": "Ta_hcp",
+    "e_per_atom_mlip": -11.53253173828125
+   }
+  },
+  "Ti": {
+   "bcc": {
+    "name": "Ti_bcc",
+    "e_per_atom_mlip": -7.666276454925537
+   },
+   "fcc": {
+    "name": "Ti_fcc",
+    "e_per_atom_mlip": -7.724604606628418
+   },
+   "hcp": {
+    "name": "Ti_hcp",
+    "e_per_atom_mlip": -7.7957611083984375
+   }
+  },
+  "V": {
+   "bcc": {
+    "name": "V_bcc",
+    "e_per_atom_mlip": -8.947856903076172
+   },
+   "fcc": {
+    "name": "V_fcc",
+    "e_per_atom_mlip": -8.719833374023438
+   },
+   "hcp": {
+    "name": "V_hcp",
+    "e_per_atom_mlip": -8.71337890625
+   }
+  },
+  "W": {
+   "bcc": {
+    "name": "W_bcc",
+    "e_per_atom_mlip": -12.940454483032227
+   },
+   "fcc": {
+    "name": "W_fcc",
+    "e_per_atom_mlip": -12.4821195602417
+   },
+   "hcp": {
+    "name": "W_hcp",
+    "e_per_atom_mlip": -12.465556144714355
+   }
+  },
+  "Y": {
+   "bcc": {
+    "name": "Y_bcc",
+    "e_per_atom_mlip": -6.30020809173584
+   },
+   "fcc": {
+    "name": "Y_fcc",
+    "e_per_atom_mlip": -6.400121688842773
+   },
+   "hcp": {
+    "name": "Y_hcp",
+    "e_per_atom_mlip": -6.430136680603027
+   }
+  },
+  "Zr": {
+   "bcc": {
+    "name": "Zr_bcc",
+    "e_per_atom_mlip": -8.408576965332031
+   },
+   "fcc": {
+    "name": "Zr_fcc",
+    "e_per_atom_mlip": -8.477872848510742
+   },
+   "hcp": {
+    "name": "Zr_hcp",
+    "e_per_atom_mlip": -8.5287504196167
+   }
+  }
+ }
+}

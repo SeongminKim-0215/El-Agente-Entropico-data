@@ -1,0 +1,6 @@
+composition,synthesizability_score,structure_file
+Cu25Ir10Ni15Pd10Pt20Rh20,0.938625,runs/hea-six-design-20261126/structures/01_Cu25Ir10Ni15Pd10Pt20Rh20_fcc_sqs.cif
+Co10Fe10Ir25Pd10Pt20Rh25,0.938621,runs/hea-six-design-20261126/structures/02_Co10Fe10Ir25Pd10Pt20Rh25_fcc_sqs.cif
+Co10Cu25Ni20Pd10Pt25Rh10,0.937269,runs/hea-six-design-20261126/structures/03_Co10Cu25Ni20Pd10Pt25Rh10_fcc_sqs.cif
+Co10Cu25Ir10Ni10Pt25Rh20,0.936825,runs/hea-six-design-20261126/structures/04_Co10Cu25Ir10Ni10Pt25Rh20_fcc_sqs.cif
+Co10Cu20Ir10Ni25Pd10Pt25,0.935702,runs/hea-six-design-20261126/structures/05_Co10Cu20Ir10Ni25Pd10Pt25_fcc_sqs.cif

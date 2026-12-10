@@ -1,0 +1,27 @@
+{
+  "allowed_elements": ["Ti", "V", "Cr", "Zr", "Nb", "Mo", "Hf", "Ta", "W"],
+  "min_element_count": 5,
+  "max_element_count": 9,
+  "min_element_percent": 5,
+  "max_element_percent": 35,
+  "min_configurational_entropy_over_r": 1.5,
+  "objective": "yield_strength",
+  "temperature_K": 1273,
+  "pool_size": 20000,
+  "budget": 48,
+  "batch_size": 24,
+  "n_initial": 24,
+  "references": {
+    "VNbMoTaW": {
+      "V": 20,
+      "Nb": 20,
+      "Mo": 20,
+      "Ta": 20,
+      "W": 20
+    }
+  },
+  "match_reference_score": true,
+  "workers": 6,
+  "model_name": "MACE-OMAT",
+  "random_seed": 0
+}

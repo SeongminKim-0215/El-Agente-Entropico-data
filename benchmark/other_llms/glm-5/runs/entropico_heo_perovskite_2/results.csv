@@ -1,0 +1,6 @@
+composition,synthesizability_score,structure_file
+Ca8Ti2Fe2Nb1Sn2Ta1O24,0.7655268907546997,runs/heo-ti-run/output/structures/heo_000001/perovskite.cif
+Ti2V2Mn2Co2Ni1Sr10Zr1O30,0.805509090423584,runs/heo-ti-run/output/structures/heo_000002/perovskite.cif
+Li1Na1K1Ca2Ti10Ba2La1Ce1Lu1O30,0.8550752997398376,runs/heo-ti-run/output/structures/heo_000003/perovskite.cif
+Ca1Ti4Sr1La1Pb1O12,0.8063967823982239,runs/heo-ti-run/output/structures/heo_000004/perovskite.cif
+Ti1Sr5Nb1Ru1Sn1Hf1O15,0.9121733903884888,runs/heo-ti-run/output/structures/heo_000005/perovskite.cif

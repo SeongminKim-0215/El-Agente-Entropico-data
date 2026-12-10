@@ -1,0 +1,24 @@
+ ```json
+[
+  {"formula": "Co20Cr20Fe20Mn20Ni20", "lattice": "FCC"},
+  {"formula": "Al15Co20Cr20Fe20Ni25", "lattice": "BCC"},
+  {"formula": "Co15Cr15Fe25Mn20Ni25", "lattice": "FCC"},
+  {"formula": "Al20Co20Cr15Fe25Ni20", "lattice": "BCC"},
+  {"formula": "Co20Cr25Fe20Mn15Ni20", "lattice": "FCC"},
+  {"formula": "Al10Co25Cr20Fe25Ni20", "lattice": "BCC"},
+  {"formula": "Co18Cr18Fe22Mn22Ni20", "lattice": "FCC"},
+  {"formula": "Al15Co25Cr20Fe20Ni20", "lattice": "BCC"},
+  {"formula": "Co20Cr20Fe18Mn22Ni20", "lattice": "FCC"},
+  {"formula": "Al20Co15Cr25Fe20Ni20", "lattice": "BCC"},
+  {"formula": "Co22Cr18Fe20Mn20Ni20", "lattice": "FCC"},
+  {"formula": "Al12Co22Cr22Fe22Ni22", "lattice": "BCC"},
+  {"formula": "Co20Cr20Fe20Mn18Ni22", "lattice": "FCC"},
+  {"formula": "Al18Co20Cr20Fe22Ni20", "lattice": "BCC"},
+  {"formula": "Co20Cr22Fe18Mn20Ni20", "lattice": "FCC"},
+  {"formula": "Al20Co20Cr18Fe22Ni20", "lattice": "BCC"},
+  {"formula": "V15Co20Cr20Fe20Mn15Ni10", "lattice": "BCC"},
+  {"formula": "Mo10Co20Cr20Fe25Mn15Ni10", "lattice": "BCC"},
+  {"formula": "V10Co15Cr25Fe20Mn15Ni15", "lattice": "BCC"},
+  {"formula": "Ti10Co20Cr20Fe20Mn15Ni15", "lattice": "HCP"}
+]
+```

@@ -1,0 +1,1074 @@
+{
+  "request": {
+    "phases": [
+      "perovskite"
+    ],
+    "required_elements": [
+      "Ti"
+    ],
+    "excluded_elements": [],
+    "number_of_compositions": 10,
+    "max_substitutions": 3,
+    "pair_substitution_probability": 0.3,
+    "radius_tolerance": 0.15,
+    "sqs_steps": 2000,
+    "random_seed": 0,
+    "output_dir": "/workspace/grafico-runs/heo-ti-perovskite-design-20261126-1/output"
+  },
+  "synthesizability_model": {
+    "material_class": "HEO",
+    "model": "stoi-CGNF transfer, epoch-selected",
+    "package": "HEO_synthesizability_model",
+    "n_models": 100,
+    "selected_epochs": 108
+  },
+  "compositions": [
+    {
+      "composition_id": "heo_000001",
+      "composition": "K1 Ti5 Sr1 Ba1 Eu1 Bi1 O15",
+      "phase": "perovskite",
+      "template_composition": "O15 K1 Ca1 Ti5 Sr1 Ba1 Bi1",
+      "template_formula": "(Bi0.2K0.2Ba0.2Ca0.2Sr0.2)TiO3",
+      "template_oxygen_to_cation_ratio": 1.5,
+      "substitutions": [
+        {
+          "kind": "isovalent",
+          "old_element": "Sr",
+          "old_oxidation_state": 2.0,
+          "new_elements": [
+            "Eu"
+          ],
+          "radius_ratios": [
+            0.9375000000000001
+          ]
+        },
+        {
+          "kind": "isovalent",
+          "old_element": "Ca",
+          "old_oxidation_state": 2.0,
+          "new_elements": [
+            "Sr"
+          ],
+          "radius_ratios": [
+            1.0746268656716418
+          ]
+        }
+      ],
+      "cation_fractions": {
+        "Bi": 0.1,
+        "K": 0.1,
+        "Ba": 0.1,
+        "Ti": 0.5,
+        "Eu": 0.1,
+        "Sr": 0.1
+      },
+      "oxidation_states": {
+        "Ba": 2.0,
+        "Bi": 3.0,
+        "K": 1.0,
+        "Ti": 4.0,
+        "Eu": 2.0,
+        "Sr": 2.0
+      },
+      "site_occupancy": {
+        "A": {
+          "K": 0.1,
+          "Ba": 0.1,
+          "Bi": 0.1,
+          "Eu": 0.1,
+          "Sr": 0.1
+        },
+        "B": {
+          "Ti": 0.5
+        }
+      },
+      "oxygen_to_cation_ratio": 1.5,
+      "oxygen_vacancy_fraction": 0.0,
+      "cation_configurational_entropy_over_r": 1.4978661367769954,
+      "synthesizability_score": 0.8987435102462769,
+      "synthesizability_std": 0.05377743020653725
+    },
+    {
+      "composition_id": "heo_000002",
+      "composition": "Na1 Ti10 Sr2 Y2 La2 Pr1 Ho2 O30",
+      "phase": "perovskite",
+      "template_composition": "O15 Ti5 Sr1 La1 Nd1 Sm1 Eu1",
+      "template_formula": "(Sr0.2La0.2Nd0.2Sm0.2Eu0.2)TiO3",
+      "template_oxygen_to_cation_ratio": 1.5,
+      "substitutions": [
+        {
+          "kind": "isovalent",
+          "old_element": "Nd",
+          "old_oxidation_state": 3.0,
+          "new_elements": [
+            "Ho"
+          ],
+          "radius_ratios": [
+            0.8818897637795277
+          ]
+        },
+        {
+          "kind": "pair",
+          "old_element": "Eu",
+          "old_oxidation_state": 2.0,
+          "new_elements": [
+            "Na",
+            "Pr"
+          ],
+          "radius_ratios": [
+            1.0296296296296295,
+            0.8733333333333333
+          ]
+        },
+        {
+          "kind": "isovalent",
+          "old_element": "Sm",
+          "old_oxidation_state": 3.0,
+          "new_elements": [
+            "Y"
+          ],
+          "radius_ratios": [
+            0.8669354838709677
+          ]
+        }
+      ],
+      "cation_fractions": {
+        "Sr": 0.1,
+        "La": 0.1,
+        "Ti": 0.5,
+        "Ho": 0.1,
+        "Na": 0.05,
+        "Pr": 0.05,
+        "Y": 0.1
+      },
+      "oxidation_states": {
+        "La": 3.0,
+        "Sr": 2.0,
+        "Ti": 3.4,
+        "Ho": 3.0,
+        "Na": 1.0,
+        "Pr": 3.0,
+        "Y": 3.0
+      },
+      "site_occupancy": {
+        "A": {
+          "Sr": 0.1,
+          "La": 0.1,
+          "Ho": 0.1,
+          "Na": 0.05,
+          "Pr": 0.05,
+          "Y": 0.1
+        },
+        "B": {
+          "Ti": 0.5
+        }
+      },
+      "oxygen_to_cation_ratio": 1.5,
+      "oxygen_vacancy_fraction": 0.0,
+      "cation_configurational_entropy_over_r": 1.56718085483299,
+      "synthesizability_score": 0.6488056778907776,
+      "synthesizability_std": 0.14448235929012299
+    },
+    {
+      "composition_id": "heo_000003",
+      "composition": "Ti2 Zn1 Sr8 Zr2 Ru1 Hf1 Ta1 O24",
+      "phase": "perovskite",
+      "template_composition": "O24 Ti2 Fe2 Sr8 Nb1 Sn2 Ta1",
+      "template_formula": "Sr32Ti8Sn8Nb4Ta4Fe8O96",
+      "template_oxygen_to_cation_ratio": 1.5,
+      "substitutions": [
+        {
+          "kind": "pair",
+          "old_element": "Fe",
+          "old_oxidation_state": 3.0,
+          "new_elements": [
+            "Zn",
+            "Hf"
+          ],
+          "radius_ratios": [
+            1.1472868217054264,
+            1.1007751937984496
+          ]
+        },
+        {
+          "kind": "isovalent",
+          "old_element": "Sn",
+          "old_oxidation_state": 4.0,
+          "new_elements": [
+            "Zr"
+          ],
+          "radius_ratios": [
+            1.0434782608695652
+          ]
+        },
+        {
+          "kind": "isovalent",
+          "old_element": "Nb",
+          "old_oxidation_state": 5.0,
+          "new_elements": [
+            "Ru"
+          ],
+          "radius_ratios": [
+            0.8828124999999999
+          ]
+        }
+      ],
+      "cation_fractions": {
+        "Sr": 0.5,
+        "Ti": 0.125,
+        "Ta": 0.0625,
+        "Zn": 0.0625,
+        "Hf": 0.0625,
+        "Zr": 0.125,
+        "Ru": 0.0625
+      },
+      "oxidation_states": {
+        "Sr": 2.0,
+        "Ta": 5.0,
+        "Ti": 4.0,
+        "Zn": 2.0,
+        "Hf": 4.0,
+        "Zr": 4.0,
+        "Ru": 5.0
+      },
+      "site_occupancy": {
+        "A": {
+          "Sr": 0.5
+        },
+        "B": {
+          "Ta": 0.0625,
+          "Ti": 0.125,
+          "Zn": 0.0625,
+          "Hf": 0.0625,
+          "Zr": 0.125,
+          "Ru": 0.0625
+        }
+      },
+      "oxygen_to_cation_ratio": 1.5,
+      "oxygen_vacancy_fraction": 0.0,
+      "cation_configurational_entropy_over_r": 1.559581156259877,
+      "synthesizability_score": 0.8868177533149719,
+      "synthesizability_std": 0.060856688767671585
+    },
+    {
+      "composition_id": "heo_000004",
+      "composition": "Na380 K155 Ti775 Sr155 Y310 Zr112 W112 O2998",
+      "phase": "perovskite",
+      "template_composition": "O600 Na76 K31 Ti155 Nb45 Ba31 Bi62",
+      "template_formula": "Bi0.31Ba0.155K0.155Na0.38Ti0.775Nb0.225O3",
+      "template_oxygen_to_cation_ratio": 1.5,
+      "substitutions": [
+        {
+          "kind": "isovalent",
+          "old_element": "Bi",
+          "old_oxidation_state": 3.0,
+          "new_elements": [
+            "Y"
+          ],
+          "radius_ratios": [
+            0.9188034188034189
+          ]
+        },
+        {
+          "kind": "isovalent",
+          "old_element": "Ba",
+          "old_oxidation_state": 2.0,
+          "new_elements": [
+            "Sr"
+          ],
+          "radius_ratios": [
+            0.8944099378881987
+          ]
+        },
+        {
+          "kind": "pair",
+          "old_element": "Nb",
+          "old_oxidation_state": 5.0,
+          "new_elements": [
+            "Zr",
+            "W"
+          ],
+          "radius_ratios": [
+            1.125,
+            0.9375
+          ]
+        }
+      ],
+      "cation_fractions": {
+        "K": 0.0775,
+        "Na": 0.19,
+        "Ti": 0.3875,
+        "Y": 0.155,
+        "Sr": 0.0775,
+        "Zr": 0.05625,
+        "W": 0.05625
+      },
+      "oxidation_states": {
+        "K": 1.0,
+        "Na": 1.0,
+        "Ti": 4.0,
+        "Y": 3.0,
+        "Sr": 2.0,
+        "Zr": 4.0,
+        "W": 6.0
+      },
+      "site_occupancy": {
+        "A": {
+          "K": 0.0775,
+          "Na": 0.19,
+          "Y": 0.15499999999999997,
+          "Sr": 0.0775
+        },
+        "B": {
+          "Ti": 0.3875,
+          "Zr": 0.05625,
+          "W": 0.05625
+        }
+      },
+      "oxygen_to_cation_ratio": 1.5,
+      "oxygen_vacancy_fraction": 0.0,
+      "cation_configurational_entropy_over_r": 1.692053660984017,
+      "synthesizability_score": 0.707659900188446,
+      "synthesizability_std": 0.10240717232227325
+    },
+    {
+      "composition_id": "heo_000005",
+      "composition": "Ca1 Ti5 Sr1 Ag1 Ba1 Bi1 O15",
+      "phase": "perovskite",
+      "template_composition": "O15 Ti5 Sr1 Ag1 Ba1 Pb1 Bi1",
+      "template_formula": "Bi0.2Ag0.2Ba0.2Sr0.2Pb0.2TiO3",
+      "template_oxygen_to_cation_ratio": 1.5,
+      "substitutions": [
+        {
+          "kind": "isovalent",
+          "old_element": "Pb",
+          "old_oxidation_state": 2.0,
+          "new_elements": [
+            "Ca"
+          ],
+          "radius_ratios": [
+            0.8993288590604027
+          ]
+        }
+      ],
+      "cation_fractions": {
+        "Bi": 0.1,
+        "Ag": 0.1,
+        "Ba": 0.1,
+        "Sr": 0.1,
+        "Ti": 0.5,
+        "Ca": 0.1
+      },
+      "oxidation_states": {
+        "Ag": 1.0,
+        "Ba": 2.0,
+        "Bi": 3.0,
+        "Sr": 2.0,
+        "Ti": 4.0,
+        "Ca": 2.0
+      },
+      "site_occupancy": {
+        "A": {
+          "Ba": 0.1,
+          "Sr": 0.1,
+          "Ag": 0.1,
+          "Bi": 0.1,
+          "Ca": 0.1
+        },
+        "B": {
+          "Ti": 0.5
+        }
+      },
+      "oxygen_to_cation_ratio": 1.5,
+      "oxygen_vacancy_fraction": 0.0,
+      "cation_configurational_entropy_over_r": 1.4978661367769954,
+      "synthesizability_score": 0.8872938752174377,
+      "synthesizability_std": 0.06113818660378456
+    },
+    {
+      "composition_id": "heo_000006",
+      "composition": "K1 Ti5 Ag1 Ba1 Bi2 O15",
+      "phase": "perovskite",
+      "template_composition": "O15 Na1 K1 Ti5 Ba1 Bi2",
+      "template_formula": "Bi0.4Na0.2K0.2Ba0.2TiO3",
+      "template_oxygen_to_cation_ratio": 1.5,
+      "substitutions": [
+        {
+          "kind": "isovalent",
+          "old_element": "Na",
+          "old_oxidation_state": 1.0,
+          "new_elements": [
+            "Ag"
+          ],
+          "radius_ratios": [
+            0.920863309352518
+          ]
+        }
+      ],
+      "cation_fractions": {
+        "Bi": 0.2,
+        "K": 0.1,
+        "Ba": 0.1,
+        "Ti": 0.5,
+        "Ag": 0.1
+      },
+      "oxidation_states": {
+        "Ba": 2.0,
+        "Bi": 3.0,
+        "K": 1.0,
+        "Ti": 4.0,
+        "Ag": 1.0
+      },
+      "site_occupancy": {
+        "A": {
+          "K": 0.1,
+          "Ba": 0.1,
+          "Bi": 0.2,
+          "Ag": 0.1
+        },
+        "B": {
+          "Ti": 0.5
+        }
+      },
+      "oxygen_to_cation_ratio": 1.5,
+      "oxygen_vacancy_fraction": 0.0,
+      "cation_configurational_entropy_over_r": 1.3592367006650063,
+      "synthesizability_score": 0.8131037950515747,
+      "synthesizability_std": 0.10928595811128616
+    },
+    {
+      "composition_id": "heo_000007",
+      "composition": "Ti1 V1 Mn1 Ga1 Ge1 Sr5 O15",
+      "phase": "perovskite",
+      "template_composition": "O15 Ti1 V1 Mn1 Fe1 Co1 Sr5",
+      "template_formula": "Sr(Fe0.2Mn0.2Co0.2Ti0.2V0.2)O3",
+      "template_oxygen_to_cation_ratio": 1.5,
+      "substitutions": [
+        {
+          "kind": "isovalent",
+          "old_element": "Fe",
+          "old_oxidation_state": 3.0,
+          "new_elements": [
+            "Ga"
+          ],
+          "radius_ratios": [
+            0.9612403100775193
+          ]
+        },
+        {
+          "kind": "isovalent",
+          "old_element": "Co",
+          "old_oxidation_state": 4.0,
+          "new_elements": [
+            "Ge"
+          ],
+          "radius_ratios": [
+            1.0
+          ]
+        }
+      ],
+      "cation_fractions": {
+        "Sr": 0.5,
+        "Mn": 0.1,
+        "Ti": 0.1,
+        "V": 0.1,
+        "Ga": 0.1,
+        "Ge": 0.1
+      },
+      "oxidation_states": {
+        "Mn": 4.0,
+        "Sr": 2.0,
+        "Ti": 4.0,
+        "V": 5.0,
+        "Ga": 3.0,
+        "Ge": 4.0
+      },
+      "site_occupancy": {
+        "A": {
+          "Sr": 0.5
+        },
+        "B": {
+          "Ti": 0.1,
+          "V": 0.1,
+          "Mn": 0.1,
+          "Ga": 0.1,
+          "Ge": 0.1
+        }
+      },
+      "oxygen_to_cation_ratio": 1.5,
+      "oxygen_vacancy_fraction": 0.0,
+      "cation_configurational_entropy_over_r": 1.4978661367769954,
+      "synthesizability_score": 0.909878134727478,
+      "synthesizability_std": 0.06371399015188217
+    },
+    {
+      "composition_id": "heo_000008",
+      "composition": "Ti5 Ba1 La1 Nd1 Sm1 Eu1 O15",
+      "phase": "perovskite",
+      "template_composition": "O15 Ti5 Sr1 La1 Nd1 Sm1 Eu1",
+      "template_formula": "(Sr0.2La0.2Nd0.2Sm0.2Eu0.2)TiO3",
+      "template_oxygen_to_cation_ratio": 1.5,
+      "substitutions": [
+        {
+          "kind": "isovalent",
+          "old_element": "Sr",
+          "old_oxidation_state": 2.0,
+          "new_elements": [
+            "Ba"
+          ],
+          "radius_ratios": [
+            1.1180555555555556
+          ]
+        }
+      ],
+      "cation_fractions": {
+        "La": 0.1,
+        "Nd": 0.1,
+        "Sm": 0.1,
+        "Eu": 0.1,
+        "Ti": 0.5,
+        "Ba": 0.1
+      },
+      "oxidation_states": {
+        "Eu": 2.0,
+        "La": 3.0,
+        "Nd": 3.0,
+        "Sm": 3.0,
+        "Ti": 3.4,
+        "Ba": 2.0
+      },
+      "site_occupancy": {
+        "A": {
+          "La": 0.1,
+          "Eu": 0.1,
+          "Nd": 0.1,
+          "Sm": 0.1,
+          "Ba": 0.1
+        },
+        "B": {
+          "Ti": 0.5
+        }
+      },
+      "oxygen_to_cation_ratio": 1.5,
+      "oxygen_vacancy_fraction": 0.0,
+      "cation_configurational_entropy_over_r": 1.4978661367769954,
+      "synthesizability_score": 0.7689681053161621,
+      "synthesizability_std": 0.09511349350214005
+    },
+    {
+      "composition_id": "heo_000009",
+      "composition": "Ti250 Fe250 Zr62 Sn250 Ba1000 Ta125 W62 O2998",
+      "phase": "perovskite",
+      "template_composition": "O24 Ti2 Fe2 Nb1 Sn2 Ba8 Ta1",
+      "template_formula": "Ba32Ti8Sn8Nb4Ta4Fe8O96",
+      "template_oxygen_to_cation_ratio": 1.5,
+      "substitutions": [
+        {
+          "kind": "pair",
+          "old_element": "Nb",
+          "old_oxidation_state": 5.0,
+          "new_elements": [
+            "Zr",
+            "W"
+          ],
+          "radius_ratios": [
+            1.125,
+            0.9375
+          ]
+        }
+      ],
+      "cation_fractions": {
+        "Ba": 0.5,
+        "Ti": 0.125,
+        "Sn": 0.125,
+        "Ta": 0.0625,
+        "Fe": 0.125,
+        "Zr": 0.03125,
+        "W": 0.03125
+      },
+      "oxidation_states": {
+        "Ba": 2.0,
+        "Fe": 3.0,
+        "Sn": 4.0,
+        "Ta": 5.0,
+        "Ti": 4.0,
+        "Zr": 4.0,
+        "W": 6.0
+      },
+      "site_occupancy": {
+        "A": {
+          "Ba": 0.5
+        },
+        "B": {
+          "Sn": 0.125,
+          "Fe": 0.125,
+          "Ta": 0.0625,
+          "Ti": 0.125,
+          "Zr": 0.03125,
+          "W": 0.03125
+        }
+      },
+      "oxygen_to_cation_ratio": 1.5,
+      "oxygen_vacancy_fraction": 0.0,
+      "cation_configurational_entropy_over_r": 1.5162594574748802,
+      "synthesizability_score": 0.7874115109443665,
+      "synthesizability_std": 0.11738419532775879
+    },
+    {
+      "composition_id": "heo_000010",
+      "composition": "Na46 K10 Ca46 Ti250 Ag23 Ba46 Ce10 Sm23 Bi46 O750",
+      "phase": "perovskite",
+      "template_composition": "O600 Na37 K8 Ca37 Ti200 Sr37 Ba37 Ce8 Bi36",
+      "template_formula": "Ce0.04K0.04Bi0.184Na0.184Ba0.184Sr0.184Ca0.184TiO3",
+      "template_oxygen_to_cation_ratio": 1.5,
+      "substitutions": [
+        {
+          "kind": "pair",
+          "old_element": "Sr",
+          "old_oxidation_state": 2.0,
+          "new_elements": [
+            "Ag",
+            "Sm"
+          ],
+          "radius_ratios": [
+            0.888888888888889,
+            0.8611111111111112
+          ]
+        }
+      ],
+      "cation_fractions": {
+        "Ce": 0.02,
+        "K": 0.02,
+        "Bi": 0.092,
+        "Na": 0.092,
+        "Ba": 0.092,
+        "Ca": 0.092,
+        "Ti": 0.5,
+        "Ag": 0.046,
+        "Sm": 0.046
+      },
+      "oxidation_states": {
+        "Ba": 2.0,
+        "Bi": 3.0,
+        "Ca": 2.0,
+        "Ce": 3.0,
+        "K": 1.0,
+        "Na": 1.0,
+        "Ti": 4.0,
+        "Ag": 1.0,
+        "Sm": 3.0
+      },
+      "site_occupancy": {
+        "A": {
+          "K": 0.02,
+          "Ba": 0.092,
+          "Na": 0.092,
+          "Ca": 0.092,
+          "Ce": 0.02,
+          "Bi": 0.092,
+          "Ag": 0.046,
+          "Sm": 0.046
+        },
+        "B": {
+          "Ti": 0.49999999999999994
+        }
+      },
+      "oxygen_to_cation_ratio": 1.5,
+      "oxygen_vacancy_fraction": 0.0,
+      "cation_configurational_entropy_over_r": 1.664368733997838,
+      "synthesizability_score": 0.8450872898101807,
+      "synthesizability_std": 0.06637897342443466
+    }
+  ],
+  "structures": [
+    {
+      "structure_id": "heo_000001_perovskite",
+      "composition_id": "heo_000001",
+      "phase": "perovskite",
+      "num_atoms": 135,
+      "lattice_parameter": 3.906611971104231,
+      "realized_site_occupancy": {
+        "A": {
+          "K": 5,
+          "Ba": 6,
+          "Bi": 6,
+          "Eu": 5,
+          "Sr": 5
+        }
+      },
+      "sqs_objective": 0.3005241288778962,
+      "sqs_generator": "icet",
+      "supercell_transformation": [
+        [
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          3
+        ]
+      ],
+      "random_seed": 0,
+      "cif_path": "/workspace/grafico-runs/heo-ti-perovskite-design-20261126-1/output/structures/heo_000001/perovskite.cif",
+      "metadata_path": "/workspace/grafico-runs/heo-ti-perovskite-design-20261126-1/output/structures/heo_000001/perovskite_sqs.json"
+    },
+    {
+      "structure_id": "heo_000002_perovskite",
+      "composition_id": "heo_000002",
+      "phase": "perovskite",
+      "num_atoms": 135,
+      "lattice_parameter": 3.7880514963880283,
+      "realized_site_occupancy": {
+        "A": {
+          "Sr": 5,
+          "La": 5,
+          "Ho": 6,
+          "Na": 3,
+          "Pr": 3,
+          "Y": 5
+        }
+      },
+      "sqs_objective": 0.5378714584904941,
+      "sqs_generator": "icet",
+      "supercell_transformation": [
+        [
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          3
+        ]
+      ],
+      "random_seed": 10003,
+      "cif_path": "/workspace/grafico-runs/heo-ti-perovskite-design-20261126-1/output/structures/heo_000002/perovskite.cif",
+      "metadata_path": "/workspace/grafico-runs/heo-ti-perovskite-design-20261126-1/output/structures/heo_000002/perovskite_sqs.json"
+    },
+    {
+      "structure_id": "heo_000003_perovskite",
+      "composition_id": "heo_000003",
+      "phase": "perovskite",
+      "num_atoms": 135,
+      "lattice_parameter": 3.9518479102167174,
+      "realized_site_occupancy": {
+        "B": {
+          "Ta": 3,
+          "Ti": 7,
+          "Zn": 3,
+          "Hf": 4,
+          "Zr": 7,
+          "Ru": 3
+        }
+      },
+      "sqs_objective": 0.5321778575376671,
+      "sqs_generator": "icet",
+      "supercell_transformation": [
+        [
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          3
+        ]
+      ],
+      "random_seed": 20006,
+      "cif_path": "/workspace/grafico-runs/heo-ti-perovskite-design-20261126-1/output/structures/heo_000003/perovskite.cif",
+      "metadata_path": "/workspace/grafico-runs/heo-ti-perovskite-design-20261126-1/output/structures/heo_000003/perovskite_sqs.json"
+    },
+    {
+      "structure_id": "heo_000004_perovskite",
+      "composition_id": "heo_000004",
+      "phase": "perovskite",
+      "num_atoms": 135,
+      "lattice_parameter": 3.833448632610939,
+      "realized_site_occupancy": {
+        "A": {
+          "K": 4,
+          "Na": 10,
+          "Y": 9,
+          "Sr": 4
+        },
+        "B": {
+          "Ti": 21,
+          "Zr": 3,
+          "W": 3
+        }
+      },
+      "sqs_objective": 0.30235898536188593,
+      "sqs_generator": "icet",
+      "supercell_transformation": [
+        [
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          3
+        ]
+      ],
+      "random_seed": 30009,
+      "cif_path": "/workspace/grafico-runs/heo-ti-perovskite-design-20261126-1/output/structures/heo_000004/perovskite.cif",
+      "metadata_path": "/workspace/grafico-runs/heo-ti-perovskite-design-20261126-1/output/structures/heo_000004/perovskite_sqs.json"
+    },
+    {
+      "structure_id": "heo_000005_perovskite",
+      "composition_id": "heo_000005",
+      "phase": "perovskite",
+      "num_atoms": 135,
+      "lattice_parameter": 3.8469690402476777,
+      "realized_site_occupancy": {
+        "A": {
+          "Ba": 6,
+          "Sr": 5,
+          "Ag": 6,
+          "Bi": 5,
+          "Ca": 5
+        }
+      },
+      "sqs_objective": 0.26535313278948996,
+      "sqs_generator": "icet",
+      "supercell_transformation": [
+        [
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          3
+        ]
+      ],
+      "random_seed": 40012,
+      "cif_path": "/workspace/grafico-runs/heo-ti-perovskite-design-20261126-1/output/structures/heo_000005/perovskite.cif",
+      "metadata_path": "/workspace/grafico-runs/heo-ti-perovskite-design-20261126-1/output/structures/heo_000005/perovskite_sqs.json"
+    },
+    {
+      "structure_id": "heo_000006_perovskite",
+      "composition_id": "heo_000006",
+      "phase": "perovskite",
+      "num_atoms": 135,
+      "lattice_parameter": 3.8518049535603716,
+      "realized_site_occupancy": {
+        "A": {
+          "K": 5,
+          "Ba": 5,
+          "Bi": 11,
+          "Ag": 6
+        }
+      },
+      "sqs_objective": 0.20370370370370375,
+      "sqs_generator": "icet",
+      "supercell_transformation": [
+        [
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          3
+        ]
+      ],
+      "random_seed": 50015,
+      "cif_path": "/workspace/grafico-runs/heo-ti-perovskite-design-20261126-1/output/structures/heo_000006/perovskite.cif",
+      "metadata_path": "/workspace/grafico-runs/heo-ti-perovskite-design-20261126-1/output/structures/heo_000006/perovskite_sqs.json"
+    },
+    {
+      "structure_id": "heo_000007_perovskite",
+      "composition_id": "heo_000007",
+      "phase": "perovskite",
+      "num_atoms": 135,
+      "lattice_parameter": 3.8727605779153764,
+      "realized_site_occupancy": {
+        "B": {
+          "Ti": 5,
+          "V": 5,
+          "Mn": 5,
+          "Ga": 6,
+          "Ge": 6
+        }
+      },
+      "sqs_objective": 0.24970886289879007,
+      "sqs_generator": "icet",
+      "supercell_transformation": [
+        [
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          3
+        ]
+      ],
+      "random_seed": 60018,
+      "cif_path": "/workspace/grafico-runs/heo-ti-perovskite-design-20261126-1/output/structures/heo_000007/perovskite.cif",
+      "metadata_path": "/workspace/grafico-runs/heo-ti-perovskite-design-20261126-1/output/structures/heo_000007/perovskite_sqs.json"
+    },
+    {
+      "structure_id": "heo_000008_perovskite",
+      "composition_id": "heo_000008",
+      "phase": "perovskite",
+      "num_atoms": 135,
+      "lattice_parameter": 3.8767905056759546,
+      "realized_site_occupancy": {
+        "A": {
+          "La": 5,
+          "Eu": 6,
+          "Nd": 5,
+          "Sm": 5,
+          "Ba": 6
+        }
+      },
+      "sqs_objective": 0.28736127011478213,
+      "sqs_generator": "icet",
+      "supercell_transformation": [
+        [
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          3
+        ]
+      ],
+      "random_seed": 70021,
+      "cif_path": "/workspace/grafico-runs/heo-ti-perovskite-design-20261126-1/output/structures/heo_000008/perovskite.cif",
+      "metadata_path": "/workspace/grafico-runs/heo-ti-perovskite-design-20261126-1/output/structures/heo_000008/perovskite_sqs.json"
+    },
+    {
+      "structure_id": "heo_000009_perovskite",
+      "composition_id": "heo_000009",
+      "phase": "perovskite",
+      "num_atoms": 135,
+      "lattice_parameter": 4.0762719298245615,
+      "realized_site_occupancy": {
+        "B": {
+          "Sn": 7,
+          "Fe": 7,
+          "Ta": 3,
+          "Ti": 7,
+          "Zr": 1,
+          "W": 2
+        }
+      },
+      "sqs_objective": 0.443507053489138,
+      "sqs_generator": "icet",
+      "supercell_transformation": [
+        [
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          3
+        ]
+      ],
+      "random_seed": 80024,
+      "cif_path": "/workspace/grafico-runs/heo-ti-perovskite-design-20261126-1/output/structures/heo_000009/perovskite.cif",
+      "metadata_path": "/workspace/grafico-runs/heo-ti-perovskite-design-20261126-1/output/structures/heo_000009/perovskite_sqs.json"
+    },
+    {
+      "structure_id": "heo_000010_perovskite",
+      "composition_id": "heo_000010",
+      "phase": "perovskite",
+      "num_atoms": 135,
+      "lattice_parameter": 3.844454365325077,
+      "realized_site_occupancy": {
+        "A": {
+          "K": 1,
+          "Ba": 5,
+          "Na": 5,
+          "Ca": 5,
+          "Ce": 1,
+          "Bi": 5,
+          "Ag": 3,
+          "Sm": 2
+        }
+      },
+      "sqs_objective": 0.967701460667079,
+      "sqs_generator": "icet",
+      "supercell_transformation": [
+        [
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          3
+        ]
+      ],
+      "random_seed": 90027,
+      "cif_path": "/workspace/grafico-runs/heo-ti-perovskite-design-20261126-1/output/structures/heo_000010/perovskite.cif",
+      "metadata_path": "/workspace/grafico-runs/heo-ti-perovskite-design-20261126-1/output/structures/heo_000010/perovskite_sqs.json"
+    }
+  ]
+}

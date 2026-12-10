@@ -1,0 +1,1552 @@
+[
+ {
+  "group": "high",
+  "composition": {
+   "Hf": 22,
+   "Nb": 10,
+   "Ta": 34,
+   "Ti": 22,
+   "V": 12
+  },
+  "score": 0.9227867722511292,
+  "id": "high_000"
+ },
+ {
+  "group": "high",
+  "composition": {
+   "Cu": 32,
+   "Ni": 12,
+   "Ti": 26,
+   "W": 8,
+   "Zr": 22
+  },
+  "score": 0.9192972779273987,
+  "id": "high_001"
+ },
+ {
+  "group": "high",
+  "composition": {
+   "Hf": 8,
+   "Mo": 26,
+   "Nb": 18,
+   "V": 32,
+   "W": 16
+  },
+  "score": 0.9187375903129578,
+  "id": "high_002"
+ },
+ {
+  "group": "high",
+  "composition": {
+   "Hf": 32,
+   "Mo": 8,
+   "Nb": 6,
+   "Ta": 10,
+   "Ti": 6,
+   "V": 8,
+   "Zr": 30
+  },
+  "score": 0.9159877300262451,
+  "id": "high_003"
+ },
+ {
+  "group": "high",
+  "composition": {
+   "Mo": 16,
+   "Nb": 26,
+   "Ta": 28,
+   "Ti": 24,
+   "Zr": 6
+  },
+  "score": 0.9156956672668457,
+  "id": "high_004"
+ },
+ {
+  "group": "high",
+  "composition": {
+   "Cr": 14,
+   "Hf": 32,
+   "Nb": 26,
+   "Ta": 16,
+   "Zr": 12
+  },
+  "score": 0.9152485728263855,
+  "id": "high_005"
+ },
+ {
+  "group": "high",
+  "composition": {
+   "Hf": 24,
+   "Mo": 24,
+   "Nb": 14,
+   "Ta": 20,
+   "Zr": 18
+  },
+  "score": 0.914568305015564,
+  "id": "high_006"
+ },
+ {
+  "group": "high",
+  "composition": {
+   "Hf": 28,
+   "Nb": 14,
+   "Ti": 26,
+   "V": 10,
+   "Zr": 22
+  },
+  "score": 0.9127987027168274,
+  "id": "high_007"
+ },
+ {
+  "group": "high",
+  "composition": {
+   "Al": 18,
+   "Hf": 18,
+   "Mo": 8,
+   "Nb": 30,
+   "Ta": 26
+  },
+  "score": 0.9114540815353394,
+  "id": "high_008"
+ },
+ {
+  "group": "high",
+  "composition": {
+   "Co": 30,
+   "Cr": 26,
+   "Fe": 12,
+   "Nb": 8,
+   "Ni": 24
+  },
+  "score": 0.9114538431167603,
+  "id": "high_009"
+ },
+ {
+  "group": "high",
+  "composition": {
+   "Hf": 10,
+   "Mo": 12,
+   "Nb": 28,
+   "Ti": 30,
+   "V": 20
+  },
+  "score": 0.9086737632751465,
+  "id": "high_010"
+ },
+ {
+  "group": "high",
+  "composition": {
+   "Mn": 6,
+   "Mo": 30,
+   "Nb": 8,
+   "Ta": 26,
+   "V": 24,
+   "W": 6
+  },
+  "score": 0.9078527092933655,
+  "id": "high_011"
+ },
+ {
+  "group": "high",
+  "composition": {
+   "Al": 12,
+   "Mo": 32,
+   "Nb": 24,
+   "Ta": 8,
+   "W": 24
+  },
+  "score": 0.9074129462242126,
+  "id": "high_012"
+ },
+ {
+  "group": "high",
+  "composition": {
+   "Al": 14,
+   "Mo": 20,
+   "Nb": 18,
+   "Ta": 26,
+   "W": 22
+  },
+  "score": 0.907052218914032,
+  "id": "high_013"
+ },
+ {
+  "group": "high",
+  "composition": {
+   "Mo": 16,
+   "Nb": 14,
+   "Ta": 18,
+   "Ti": 18,
+   "V": 10,
+   "Zr": 24
+  },
+  "score": 0.9066712260246277,
+  "id": "high_014"
+ },
+ {
+  "group": "high",
+  "composition": {
+   "Co": 26,
+   "Fe": 18,
+   "Mn": 18,
+   "Ni": 26,
+   "V": 12
+  },
+  "score": 0.906180739402771,
+  "id": "high_015"
+ },
+ {
+  "group": "high",
+  "composition": {
+   "Hf": 8,
+   "Mo": 20,
+   "Nb": 26,
+   "Ta": 10,
+   "Ti": 18,
+   "V": 18
+  },
+  "score": 0.9056457281112671,
+  "id": "high_016"
+ },
+ {
+  "group": "high",
+  "composition": {
+   "Al": 6,
+   "Hf": 12,
+   "Nb": 14,
+   "Ta": 14,
+   "Ti": 26,
+   "Zr": 28
+  },
+  "score": 0.9051461815834045,
+  "id": "high_017"
+ },
+ {
+  "group": "high",
+  "composition": {
+   "Fe": 12,
+   "Hf": 24,
+   "Nb": 22,
+   "Ta": 26,
+   "Ti": 16
+  },
+  "score": 0.9048078060150146,
+  "id": "high_018"
+ },
+ {
+  "group": "high",
+  "composition": {
+   "Fe": 6,
+   "Hf": 28,
+   "Mo": 8,
+   "Nb": 8,
+   "Ta": 26,
+   "V": 8,
+   "Zr": 16
+  },
+  "score": 0.9045910835266113,
+  "id": "high_019"
+ },
+ {
+  "group": "high",
+  "composition": {
+   "Hf": 26,
+   "Nb": 24,
+   "Ta": 10,
+   "V": 22,
+   "W": 18
+  },
+  "score": 0.9041210412979126,
+  "id": "high_020"
+ },
+ {
+  "group": "high",
+  "composition": {
+   "Al": 14,
+   "Hf": 26,
+   "Nb": 14,
+   "Ta": 6,
+   "Ti": 18,
+   "V": 12,
+   "Zr": 10
+  },
+  "score": 0.9040560126304626,
+  "id": "high_021"
+ },
+ {
+  "group": "high",
+  "composition": {
+   "Cr": 8,
+   "Mo": 8,
+   "Nb": 22,
+   "Ta": 30,
+   "Ti": 12,
+   "W": 20
+  },
+  "score": 0.9014454483985901,
+  "id": "high_022"
+ },
+ {
+  "group": "high",
+  "composition": {
+   "Hf": 30,
+   "Nb": 18,
+   "V": 14,
+   "W": 14,
+   "Zr": 24
+  },
+  "score": 0.9011845588684082,
+  "id": "high_023"
+ },
+ {
+  "group": "high",
+  "composition": {
+   "Cr": 18,
+   "Mo": 20,
+   "Nb": 30,
+   "Ta": 16,
+   "W": 16
+  },
+  "score": 0.90105801820755,
+  "id": "high_024"
+ },
+ {
+  "group": "high",
+  "composition": {
+   "Hf": 10,
+   "Nb": 16,
+   "Ta": 18,
+   "V": 32,
+   "Zr": 24
+  },
+  "score": 0.9002348184585571,
+  "id": "high_025"
+ },
+ {
+  "group": "high",
+  "composition": {
+   "Al": 22,
+   "Hf": 32,
+   "Nb": 6,
+   "Ta": 12,
+   "V": 16,
+   "Zr": 12
+  },
+  "score": 0.8983969688415527,
+  "id": "high_026"
+ },
+ {
+  "group": "high",
+  "composition": {
+   "Al": 10,
+   "Co": 14,
+   "Fe": 24,
+   "Mn": 14,
+   "Ni": 30,
+   "V": 8
+  },
+  "score": 0.8981340527534485,
+  "id": "high_027"
+ },
+ {
+  "group": "high",
+  "composition": {
+   "Al": 16,
+   "Hf": 30,
+   "Mo": 14,
+   "Ta": 26,
+   "Ti": 6,
+   "V": 8
+  },
+  "score": 0.8964171409606934,
+  "id": "high_028"
+ },
+ {
+  "group": "high",
+  "composition": {
+   "Hf": 8,
+   "Mn": 6,
+   "Mo": 12,
+   "Nb": 22,
+   "Ti": 22,
+   "V": 14,
+   "Zr": 16
+  },
+  "score": 0.895475447177887,
+  "id": "high_029"
+ },
+ {
+  "group": "high",
+  "composition": {
+   "Cr": 10,
+   "Mo": 30,
+   "Ta": 12,
+   "Ti": 28,
+   "V": 20
+  },
+  "score": 0.8949652910232544,
+  "id": "high_030"
+ },
+ {
+  "group": "high",
+  "composition": {
+   "Al": 6,
+   "Hf": 16,
+   "Mo": 10,
+   "Nb": 18,
+   "Ti": 20,
+   "W": 6,
+   "Zr": 24
+  },
+  "score": 0.894582211971283,
+  "id": "high_031"
+ },
+ {
+  "group": "high",
+  "composition": {
+   "Hf": 6,
+   "Mo": 14,
+   "Nb": 26,
+   "Ta": 16,
+   "Ti": 10,
+   "W": 12,
+   "Zr": 16
+  },
+  "score": 0.8944905996322632,
+  "id": "high_032"
+ },
+ {
+  "group": "high",
+  "composition": {
+   "Hf": 18,
+   "Nb": 30,
+   "Ta": 22,
+   "W": 24,
+   "Zr": 6
+  },
+  "score": 0.8941524624824524,
+  "id": "high_033"
+ },
+ {
+  "group": "high",
+  "composition": {
+   "Al": 14,
+   "Hf": 18,
+   "Nb": 22,
+   "Ti": 6,
+   "V": 6,
+   "Zr": 34
+  },
+  "score": 0.8939999938011169,
+  "id": "high_034"
+ },
+ {
+  "group": "high",
+  "composition": {
+   "Co": 34,
+   "Cr": 10,
+   "Mn": 14,
+   "Ni": 26,
+   "V": 16
+  },
+  "score": 0.8939208984375,
+  "id": "high_035"
+ },
+ {
+  "group": "high",
+  "composition": {
+   "Al": 12,
+   "Hf": 24,
+   "Ta": 30,
+   "V": 14,
+   "W": 8,
+   "Zr": 12
+  },
+  "score": 0.8937984704971313,
+  "id": "high_036"
+ },
+ {
+  "group": "high",
+  "composition": {
+   "Cr": 14,
+   "Hf": 24,
+   "Nb": 10,
+   "Ta": 6,
+   "Ti": 12,
+   "V": 28,
+   "Zr": 6
+  },
+  "score": 0.893513023853302,
+  "id": "high_037"
+ },
+ {
+  "group": "high",
+  "composition": {
+   "Al": 6,
+   "Hf": 22,
+   "Mo": 10,
+   "Nb": 26,
+   "Ta": 8,
+   "V": 12,
+   "W": 16
+  },
+  "score": 0.8930960297584534,
+  "id": "high_038"
+ },
+ {
+  "group": "high",
+  "composition": {
+   "Al": 6,
+   "Hf": 20,
+   "Nb": 6,
+   "Ta": 12,
+   "V": 32,
+   "W": 24
+  },
+  "score": 0.8927397727966309,
+  "id": "high_039"
+ },
+ {
+  "group": "low",
+  "composition": {
+   "Co": 24,
+   "Cu": 22,
+   "Hf": 10,
+   "W": 34,
+   "Zr": 10
+  },
+  "score": 0.0012820601696148515,
+  "id": "low_040"
+ },
+ {
+  "group": "low",
+  "composition": {
+   "Cu": 34,
+   "Fe": 18,
+   "Mn": 8,
+   "Ta": 6,
+   "W": 26,
+   "Zr": 8
+  },
+  "score": 0.001336065586656332,
+  "id": "low_041"
+ },
+ {
+  "group": "low",
+  "composition": {
+   "Cu": 16,
+   "Fe": 22,
+   "Hf": 14,
+   "Ni": 8,
+   "Ta": 6,
+   "W": 28,
+   "Zr": 6
+  },
+  "score": 0.0019118478521704674,
+  "id": "low_042"
+ },
+ {
+  "group": "low",
+  "composition": {
+   "Cu": 30,
+   "Fe": 6,
+   "Mn": 10,
+   "Mo": 8,
+   "Nb": 18,
+   "Ti": 6,
+   "W": 22
+  },
+  "score": 0.002761388197541237,
+  "id": "low_043"
+ },
+ {
+  "group": "low",
+  "composition": {
+   "Co": 14,
+   "Cu": 28,
+   "Fe": 8,
+   "Mo": 14,
+   "Ta": 30,
+   "W": 6
+  },
+  "score": 0.003242401173338294,
+  "id": "low_044"
+ },
+ {
+  "group": "low",
+  "composition": {
+   "Al": 12,
+   "Cu": 20,
+   "Fe": 8,
+   "Mn": 12,
+   "Nb": 6,
+   "W": 32,
+   "Zr": 10
+  },
+  "score": 0.003419637680053711,
+  "id": "low_045"
+ },
+ {
+  "group": "low",
+  "composition": {
+   "Cu": 34,
+   "Fe": 12,
+   "Mn": 14,
+   "Mo": 10,
+   "Nb": 8,
+   "Ta": 22
+  },
+  "score": 0.0035710313823074102,
+  "id": "low_046"
+ },
+ {
+  "group": "low",
+  "composition": {
+   "Co": 8,
+   "Cu": 12,
+   "Fe": 6,
+   "Hf": 14,
+   "Mn": 8,
+   "Ni": 10,
+   "Ta": 14,
+   "W": 28
+  },
+  "score": 0.004208041820675135,
+  "id": "low_047"
+ },
+ {
+  "group": "low",
+  "composition": {
+   "Co": 8,
+   "Cu": 18,
+   "Hf": 8,
+   "Mn": 6,
+   "Nb": 14,
+   "Ni": 14,
+   "W": 24,
+   "Zr": 8
+  },
+  "score": 0.00440168147906661,
+  "id": "low_048"
+ },
+ {
+  "group": "low",
+  "composition": {
+   "Co": 20,
+   "Cu": 26,
+   "Mo": 10,
+   "Nb": 8,
+   "Ni": 8,
+   "Ta": 10,
+   "W": 12,
+   "Zr": 6
+  },
+  "score": 0.0049753338098526,
+  "id": "low_049"
+ },
+ {
+  "group": "low",
+  "composition": {
+   "Co": 8,
+   "Cu": 26,
+   "Mn": 20,
+   "Mo": 32,
+   "W": 14
+  },
+  "score": 0.005107141099870205,
+  "id": "low_050"
+ },
+ {
+  "group": "low",
+  "composition": {
+   "Al": 6,
+   "Co": 8,
+   "Cu": 18,
+   "Fe": 18,
+   "Mn": 6,
+   "Mo": 6,
+   "Ta": 22,
+   "W": 16
+  },
+  "score": 0.0065867844969034195,
+  "id": "low_051"
+ },
+ {
+  "group": "low",
+  "composition": {
+   "Al": 10,
+   "Cu": 28,
+   "Fe": 16,
+   "Mn": 16,
+   "Ta": 24,
+   "W": 6
+  },
+  "score": 0.0069530862383544445,
+  "id": "low_052"
+ },
+ {
+  "group": "low",
+  "composition": {
+   "Co": 14,
+   "Cu": 28,
+   "Fe": 22,
+   "Ta": 28,
+   "W": 8
+  },
+  "score": 0.0070273615419864655,
+  "id": "low_053"
+ },
+ {
+  "group": "low",
+  "composition": {
+   "Co": 6,
+   "Cu": 30,
+   "Hf": 8,
+   "Mn": 6,
+   "Ta": 22,
+   "V": 6,
+   "W": 22
+  },
+  "score": 0.007453791331499815,
+  "id": "low_054"
+ },
+ {
+  "group": "low",
+  "composition": {
+   "Cu": 26,
+   "Fe": 6,
+   "Hf": 12,
+   "Nb": 12,
+   "Ni": 12,
+   "Ta": 14,
+   "W": 18
+  },
+  "score": 0.007512797601521015,
+  "id": "low_055"
+ },
+ {
+  "group": "low",
+  "composition": {
+   "Cu": 32,
+   "Fe": 6,
+   "Mo": 20,
+   "Nb": 14,
+   "Ti": 10,
+   "W": 18
+  },
+  "score": 0.007566667161881924,
+  "id": "low_056"
+ },
+ {
+  "group": "low",
+  "composition": {
+   "Co": 10,
+   "Cu": 18,
+   "Fe": 10,
+   "Hf": 18,
+   "Mn": 20,
+   "Mo": 12,
+   "W": 6,
+   "Zr": 6
+  },
+  "score": 0.007807393558323383,
+  "id": "low_057"
+ },
+ {
+  "group": "low",
+  "composition": {
+   "Al": 10,
+   "Cu": 32,
+   "Fe": 16,
+   "Hf": 10,
+   "Mo": 14,
+   "Ta": 6,
+   "V": 6,
+   "W": 6
+  },
+  "score": 0.008414199575781822,
+  "id": "low_058"
+ },
+ {
+  "group": "low",
+  "composition": {
+   "Cr": 6,
+   "Cu": 24,
+   "Fe": 16,
+   "Mn": 10,
+   "Mo": 8,
+   "W": 30,
+   "Zr": 6
+  },
+  "score": 0.008441676385700703,
+  "id": "low_059"
+ },
+ {
+  "group": "low",
+  "composition": {
+   "Co": 12,
+   "Cr": 6,
+   "Cu": 28,
+   "Fe": 6,
+   "Mn": 10,
+   "Mo": 6,
+   "Nb": 6,
+   "Ta": 26
+  },
+  "score": 0.008476616814732552,
+  "id": "low_060"
+ },
+ {
+  "group": "low",
+  "composition": {
+   "Cu": 32,
+   "Mo": 14,
+   "Ti": 10,
+   "W": 30,
+   "Zr": 14
+  },
+  "score": 0.008573777973651886,
+  "id": "low_061"
+ },
+ {
+  "group": "low",
+  "composition": {
+   "Al": 12,
+   "Cu": 22,
+   "Mn": 6,
+   "Ta": 20,
+   "W": 34,
+   "Zr": 6
+  },
+  "score": 0.008956638164818287,
+  "id": "low_062"
+ },
+ {
+  "group": "low",
+  "composition": {
+   "Al": 8,
+   "Co": 10,
+   "Cr": 8,
+   "Cu": 22,
+   "Hf": 6,
+   "Mn": 8,
+   "W": 24,
+   "Zr": 14
+  },
+  "score": 0.009051189757883549,
+  "id": "low_063"
+ },
+ {
+  "group": "low",
+  "composition": {
+   "Co": 6,
+   "Cu": 16,
+   "Fe": 26,
+   "Hf": 6,
+   "Mn": 6,
+   "Ta": 14,
+   "W": 26
+  },
+  "score": 0.009189414791762829,
+  "id": "low_064"
+ },
+ {
+  "group": "low",
+  "composition": {
+   "Cu": 12,
+   "Hf": 22,
+   "Mn": 34,
+   "Ni": 12,
+   "W": 20
+  },
+  "score": 0.009229486808180809,
+  "id": "low_065"
+ },
+ {
+  "group": "low",
+  "composition": {
+   "Co": 8,
+   "Cu": 16,
+   "Fe": 12,
+   "Mn": 10,
+   "Mo": 22,
+   "Ti": 6,
+   "W": 14,
+   "Zr": 12
+  },
+  "score": 0.009487144649028778,
+  "id": "low_066"
+ },
+ {
+  "group": "low",
+  "composition": {
+   "Co": 8,
+   "Cu": 30,
+   "Fe": 26,
+   "Hf": 16,
+   "Ta": 20
+  },
+  "score": 0.00967609602957964,
+  "id": "low_067"
+ },
+ {
+  "group": "low",
+  "composition": {
+   "Co": 16,
+   "Cu": 22,
+   "Hf": 12,
+   "Mn": 22,
+   "Mo": 16,
+   "V": 6,
+   "W": 6
+  },
+  "score": 0.0097415242344141,
+  "id": "low_068"
+ },
+ {
+  "group": "low",
+  "composition": {
+   "Cu": 14,
+   "Fe": 22,
+   "Hf": 18,
+   "Ni": 6,
+   "Ti": 6,
+   "W": 34
+  },
+  "score": 0.010492184199392796,
+  "id": "low_069"
+ },
+ {
+  "group": "low",
+  "composition": {
+   "Co": 10,
+   "Cu": 18,
+   "Mn": 28,
+   "Mo": 8,
+   "Nb": 14,
+   "Ta": 8,
+   "W": 8,
+   "Zr": 6
+  },
+  "score": 0.01057311613112688,
+  "id": "low_070"
+ },
+ {
+  "group": "low",
+  "composition": {
+   "Al": 22,
+   "Cu": 28,
+   "Fe": 6,
+   "Mn": 12,
+   "Ta": 14,
+   "W": 18
+  },
+  "score": 0.01090221293270588,
+  "id": "low_071"
+ },
+ {
+  "group": "low",
+  "composition": {
+   "Cu": 18,
+   "Fe": 18,
+   "Hf": 12,
+   "Mn": 12,
+   "V": 10,
+   "W": 30
+  },
+  "score": 0.011304937303066254,
+  "id": "low_072"
+ },
+ {
+  "group": "low",
+  "composition": {
+   "Cu": 18,
+   "Fe": 10,
+   "Mn": 24,
+   "Mo": 16,
+   "Nb": 16,
+   "Ta": 6,
+   "W": 10
+  },
+  "score": 0.011488493531942368,
+  "id": "low_073"
+ },
+ {
+  "group": "low",
+  "composition": {
+   "Cu": 12,
+   "Fe": 16,
+   "Hf": 12,
+   "Mn": 24,
+   "Mo": 6,
+   "Ta": 18,
+   "W": 12
+  },
+  "score": 0.013023593463003635,
+  "id": "low_074"
+ },
+ {
+  "group": "low",
+  "composition": {
+   "Cu": 28,
+   "Mn": 22,
+   "Ta": 18,
+   "V": 14,
+   "W": 18
+  },
+  "score": 0.013201797381043434,
+  "id": "low_075"
+ },
+ {
+  "group": "low",
+  "composition": {
+   "Cu": 28,
+   "Hf": 20,
+   "Mn": 24,
+   "Mo": 16,
+   "Ni": 12
+  },
+  "score": 0.01336353924125433,
+  "id": "low_076"
+ },
+ {
+  "group": "low",
+  "composition": {
+   "Co": 22,
+   "Cu": 30,
+   "Hf": 18,
+   "Mo": 8,
+   "Ta": 22
+  },
+  "score": 0.014223980717360973,
+  "id": "low_077"
+ },
+ {
+  "group": "low",
+  "composition": {
+   "Al": 8,
+   "Co": 6,
+   "Cu": 26,
+   "Fe": 16,
+   "Hf": 12,
+   "V": 10,
+   "W": 22
+  },
+  "score": 0.014340934343636036,
+  "id": "low_078"
+ },
+ {
+  "group": "low",
+  "composition": {
+   "Co": 6,
+   "Cr": 6,
+   "Cu": 28,
+   "Mn": 8,
+   "Nb": 10,
+   "Ta": 10,
+   "Ti": 10,
+   "W": 22
+  },
+  "score": 0.014348039403557777,
+  "id": "low_079"
+ },
+ {
+  "group": "reported",
+  "composition": {
+   "Al": 13,
+   "Cr": 13,
+   "Fe": 13,
+   "Co": 13,
+   "Ni": 12,
+   "Y": 12,
+   "Hf": 12,
+   "Ta": 12
+  },
+  "score": 0.45375293493270874,
+  "id": "reported_080"
+ },
+ {
+  "group": "reported",
+  "composition": {
+   "Sc": 20,
+   "Gd": 20,
+   "Tb": 20,
+   "Dy": 20,
+   "Ho": 20
+  },
+  "score": 0.8370263576507568,
+  "id": "reported_081"
+ },
+ {
+  "group": "reported",
+  "composition": {
+   "Cr": 18,
+   "Mn": 20,
+   "Fe": 35,
+   "Co": 21,
+   "Ni": 6
+  },
+  "score": 0.9051893353462219,
+  "id": "reported_082"
+ },
+ {
+  "group": "reported",
+  "composition": {
+   "Ti": 23,
+   "Cr": 11,
+   "Zr": 22,
+   "Nb": 22,
+   "Mo": 11,
+   "Hf": 11
+  },
+  "score": 0.8920358419418335,
+  "id": "reported_083"
+ },
+ {
+  "group": "reported",
+  "composition": {
+   "Ti": 20,
+   "V": 20,
+   "Fe": 20,
+   "Cu": 20,
+   "Zr": 20
+  },
+  "score": 0.7482203841209412,
+  "id": "reported_084"
+ },
+ {
+  "group": "reported",
+  "composition": {
+   "Cr": 19,
+   "Fe": 26,
+   "Co": 25,
+   "Ni": 25,
+   "Pd": 5
+  },
+  "score": 0.9115512371063232,
+  "id": "reported_085"
+ },
+ {
+  "group": "reported",
+  "composition": {
+   "V": 28,
+   "Cr": 18,
+   "Fe": 18,
+   "Co": 18,
+   "Ni": 18
+  },
+  "score": 0.8661240935325623,
+  "id": "reported_086"
+ },
+ {
+  "group": "reported",
+  "composition": {
+   "Cr": 25,
+   "Mn": 15,
+   "Fe": 10,
+   "Co": 35,
+   "Ni": 15
+  },
+  "score": 0.9153956770896912,
+  "id": "reported_087"
+ },
+ {
+  "group": "reported",
+  "composition": {
+   "Cr": 20,
+   "Co": 20,
+   "Ni": 20,
+   "Ag": 20,
+   "W": 20
+  },
+  "score": 0.13512729108333588,
+  "id": "reported_088"
+ },
+ {
+  "group": "reported",
+  "composition": {
+   "Al": 20,
+   "Ti": 20,
+   "Fe": 20,
+   "Cu": 20,
+   "Zn": 20
+  },
+  "score": 0.37412968277931213,
+  "id": "reported_089"
+ },
+ {
+  "group": "reported",
+  "composition": {
+   "Ti": 8,
+   "V": 12,
+   "Zr": 27,
+   "Nb": 21,
+   "Mo": 19,
+   "Ta": 13
+  },
+  "score": 0.8985041975975037,
+  "id": "reported_090"
+ },
+ {
+  "group": "reported",
+  "composition": {
+   "Al": 15,
+   "Cr": 14,
+   "Fe": 14,
+   "Co": 14,
+   "Ni": 29,
+   "W": 14
+  },
+  "score": 0.8825199604034424,
+  "id": "reported_091"
+ },
+ {
+  "group": "reported",
+  "composition": {
+   "Ti": 20,
+   "V": 20,
+   "Cr": 20,
+   "Co": 20,
+   "Cu": 20
+  },
+  "score": 0.7339248657226562,
+  "id": "reported_092"
+ },
+ {
+  "group": "reported",
+  "composition": {
+   "Cr": 24,
+   "Fe": 24,
+   "Co": 23,
+   "Ni": 23,
+   "W": 6
+  },
+  "score": 0.9167327284812927,
+  "id": "reported_093"
+ },
+ {
+  "group": "reported",
+  "composition": {
+   "Ti": 34,
+   "Zr": 22,
+   "Nb": 22,
+   "Mo": 11,
+   "Ta": 11
+  },
+  "score": 0.9064617156982422,
+  "id": "reported_094"
+ },
+ {
+  "group": "reported",
+  "composition": {
+   "Al": 17,
+   "Ti": 8,
+   "Cr": 17,
+   "Fe": 17,
+   "Co": 16,
+   "Ni": 25
+  },
+  "score": 0.884346067905426,
+  "id": "reported_095"
+ },
+ {
+  "group": "reported",
+  "composition": {
+   "Al": 20,
+   "Ti": 20,
+   "Zr": 20,
+   "Hf": 20,
+   "Ta": 20
+  },
+  "score": 0.9037917852401733,
+  "id": "reported_096"
+ },
+ {
+  "group": "reported",
+  "composition": {
+   "Co": 20,
+   "Zn": 20,
+   "Pd": 20,
+   "Cd": 20,
+   "Pt": 20
+  },
+  "score": 0.27327674627304077,
+  "id": "reported_097"
+ },
+ {
+  "group": "reported",
+  "composition": {
+   "V": 20,
+   "Cr": 20,
+   "Nb": 20,
+   "Ta": 20,
+   "W": 20
+  },
+  "score": 0.863405168056488,
+  "id": "reported_098"
+ },
+ {
+  "group": "reported",
+  "composition": {
+   "Al": 17,
+   "Fe": 17,
+   "Co": 17,
+   "Ni": 17,
+   "Cu": 16,
+   "Y": 16
+  },
+  "score": 0.8208226561546326,
+  "id": "reported_099"
+ },
+ {
+  "group": "reported",
+  "composition": {
+   "V": 20,
+   "Cr": 20,
+   "Fe": 20,
+   "Ni": 20,
+   "Ta": 20
+  },
+  "score": 0.666252851486206,
+  "id": "reported_100"
+ },
+ {
+  "group": "reported",
+  "composition": {
+   "Ti": 9,
+   "Cr": 18,
+   "Fe": 18,
+   "Co": 28,
+   "Ni": 27
+  },
+  "score": 0.9099358320236206,
+  "id": "reported_101"
+ },
+ {
+  "group": "reported",
+  "composition": {
+   "Al": 26,
+   "Cr": 15,
+   "Fe": 15,
+   "Co": 15,
+   "Ni": 15,
+   "Cu": 14
+  },
+  "score": 0.8784517645835876,
+  "id": "reported_102"
+ },
+ {
+  "group": "reported",
+  "composition": {
+   "Al": 12,
+   "Ti": 31,
+   "Zr": 25,
+   "Nb": 16,
+   "Ta": 16
+  },
+  "score": 0.89122474193573,
+  "id": "reported_103"
+ },
+ {
+  "group": "reported",
+  "composition": {
+   "Al": 13,
+   "Ti": 13,
+   "Cr": 13,
+   "Fe": 13,
+   "Co": 12,
+   "Nb": 12,
+   "Mo": 12,
+   "Ta": 12
+  },
+  "score": 0.6523701548576355,
+  "id": "reported_104"
+ },
+ {
+  "group": "reported",
+  "composition": {
+   "Ti": 15,
+   "Cr": 9,
+   "Fe": 31,
+   "Ni": 30,
+   "Cu": 15
+  },
+  "score": 0.8761177062988281,
+  "id": "reported_105"
+ },
+ {
+  "group": "reported",
+  "composition": {
+   "Ti": 20,
+   "Cr": 20,
+   "Ni": 20,
+   "Nb": 20,
+   "Ta": 20
+  },
+  "score": 0.6130959987640381,
+  "id": "reported_106"
+ },
+ {
+  "group": "reported",
+  "composition": {
+   "Al": 19,
+   "Cr": 18,
+   "Mn": 18,
+   "Fe": 18,
+   "Ni": 18,
+   "W": 9
+  },
+  "score": 0.847901463508606,
+  "id": "reported_107"
+ },
+ {
+  "group": "reported",
+  "composition": {
+   "Al": 17,
+   "Ti": 17,
+   "Cr": 17,
+   "Zr": 17,
+   "Mo": 16,
+   "Ta": 16
+  },
+  "score": 0.7422904968261719,
+  "id": "reported_108"
+ },
+ {
+  "group": "reported",
+  "composition": {
+   "Cr": 23,
+   "Fe": 22,
+   "Co": 22,
+   "Ni": 22,
+   "Ta": 11
+  },
+  "score": 0.9012622237205505,
+  "id": "reported_109"
+ },
+ {
+  "group": "reported",
+  "composition": {
+   "Al": 23,
+   "Ti": 22,
+   "V": 22,
+   "Zr": 11,
+   "Nb": 22
+  },
+  "score": 0.9111661314964294,
+  "id": "reported_110"
+ },
+ {
+  "group": "reported",
+  "composition": {
+   "Ru": 19,
+   "Rh": 20,
+   "Re": 21,
+   "Os": 21,
+   "Ir": 19
+  },
+  "score": 0.9028621912002563,
+  "id": "reported_111"
+ },
+ {
+  "group": "reported",
+  "composition": {
+   "Cr": 17,
+   "Fe": 17,
+   "Co": 17,
+   "Ni": 17,
+   "Cu": 16,
+   "Zn": 16
+  },
+  "score": 0.8701900243759155,
+  "id": "reported_112"
+ },
+ {
+  "group": "reported",
+  "composition": {
+   "Al": 5,
+   "Cr": 19,
+   "Mn": 19,
+   "Fe": 19,
+   "Ni": 19,
+   "Cu": 19
+  },
+  "score": 0.8820411562919617,
+  "id": "reported_113"
+ },
+ {
+  "group": "reported",
+  "composition": {
+   "Al": 15,
+   "Cr": 15,
+   "Fe": 14,
+   "Co": 14,
+   "Ni": 14,
+   "Cu": 14,
+   "Au": 14
+  },
+  "score": 0.7652609944343567,
+  "id": "reported_114"
+ },
+ {
+  "group": "reported",
+  "composition": {
+   "Cr": 22,
+   "Fe": 22,
+   "Co": 11,
+   "Ni": 34,
+   "Cu": 11
+  },
+  "score": 0.9062246680259705,
+  "id": "reported_115"
+ },
+ {
+  "group": "reported",
+  "composition": {
+   "Al": 17,
+   "Mn": 17,
+   "Fe": 17,
+   "Co": 17,
+   "Ni": 16,
+   "Pt": 16
+  },
+  "score": 0.7537599205970764,
+  "id": "reported_116"
+ },
+ {
+  "group": "reported",
+  "composition": {
+   "Al": 20,
+   "Ti": 20,
+   "V": 20,
+   "Cr": 20,
+   "Cu": 20
+  },
+  "score": 0.753964364528656,
+  "id": "reported_117"
+ },
+ {
+  "group": "reported",
+  "composition": {
+   "Al": 13,
+   "Ti": 25,
+   "Zr": 25,
+   "Nb": 25,
+   "Ta": 12
+  },
+  "score": 0.8991854190826416,
+  "id": "reported_118"
+ },
+ {
+  "group": "reported",
+  "composition": {
+   "Ti": 17,
+   "Ni": 17,
+   "Cu": 17,
+   "Zr": 16,
+   "Hf": 33
+  },
+  "score": 0.8958662152290344,
+  "id": "reported_119"
+ }
+]

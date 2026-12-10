@@ -1,0 +1,34 @@
+{
+  "Entr\u00f3pico (ours)": {
+    "valid_hem_only_llm_pn": 0.9083969465648855,
+    "chart_heo": 1.0,
+    "hea_holdout_positives": 0.9327731092436975,
+    "fresh_hea_random": 0.018,
+    "heo_holdout_positives": 0.9550561797752809,
+    "fresh_heo_random": 0.05
+  },
+  "Yoon et al. Qwen3-14B": {
+    "valid_hem_only_llm_pn": 0.9083969465648855,
+    "chart_heo": 1.0,
+    "hea_holdout_positives": 0.9859943977591037,
+    "heo_holdout_positives": 1.0,
+    "fresh_hea_random": 0.974,
+    "fresh_heo_random": 0.958
+  },
+  "Yoon et al. DeepSeek-R1-14B": {
+    "valid_hem_only_llm_pn": 0.9083969465648855,
+    "chart_heo": 1.0,
+    "hea_holdout_positives": 0.9943977591036415,
+    "heo_holdout_positives": 1.0,
+    "fresh_hea_random": 0.902,
+    "fresh_heo_random": 0.936
+  },
+  "Yoon et al. gpt-oss-20B": {
+    "valid_hem_only_llm_pn": 0.8969465648854962,
+    "chart_heo": 1.0,
+    "hea_holdout_positives": 0.938375350140056,
+    "heo_holdout_positives": 0.9101123595505618,
+    "fresh_hea_random": 0.402,
+    "fresh_heo_random": 0.368
+  }
+}

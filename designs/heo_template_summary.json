@@ -1,0 +1,276 @@
+{
+ "gold_positives": 443,
+ "templates": 259,
+ "templates_by_phase": {
+  "fluorite": 36,
+  "perovskite": 105,
+  "pyrochlore": 27,
+  "rock_salt": 8,
+  "spinel": 83
+ },
+ "cations_per_template": {
+  "fluorite": [
+   5,
+   6.0,
+   9
+  ],
+  "perovskite": [
+   5,
+   6.0,
+   10
+  ],
+  "pyrochlore": [
+   5,
+   6.0,
+   10
+  ],
+  "rock_salt": [
+   5,
+   5.0,
+   7
+  ],
+  "spinel": [
+   5,
+   5.0,
+   10
+  ]
+ },
+ "most_common_cation_states": [
+  [
+   "Ni2",
+   89
+  ],
+  [
+   "La3",
+   85
+  ],
+  [
+   "Fe3",
+   81
+  ],
+  [
+   "Cr3",
+   67
+  ],
+  [
+   "Ti4",
+   62
+  ],
+  [
+   "Mn4",
+   60
+  ],
+  [
+   "Zr4",
+   53
+  ],
+  [
+   "Sr2",
+   50
+  ],
+  [
+   "Y3",
+   48
+  ],
+  [
+   "Gd3",
+   48
+  ],
+  [
+   "Ba2",
+   47
+  ],
+  [
+   "Zn2",
+   45
+  ],
+  [
+   "Nd3",
+   43
+  ],
+  [
+   "Cu2",
+   42
+  ],
+  [
+   "Sm3",
+   41
+  ],
+  [
+   "Mg2",
+   34
+  ],
+  [
+   "Co2",
+   33
+  ],
+  [
+   "Yb3",
+   32
+  ],
+  [
+   "Bi3",
+   32
+  ],
+  [
+   "Ca2",
+   31
+  ],
+  [
+   "Mn2",
+   29
+  ],
+  [
+   "Fe2",
+   28
+  ],
+  [
+   "Ce4",
+   25
+  ],
+  [
+   "Dy3",
+   24
+  ],
+  [
+   "Hf4",
+   23
+  ]
+ ],
+ "distinct_cations": 47,
+ "source_phase_labels_top": [
+  [
+   "perovskite",
+   143
+  ],
+  [
+   "spinel",
+   104
+  ],
+  [
+   "fluorite",
+   48
+  ],
+  [
+   "pyrochlore",
+   33
+  ],
+  [
+   "multiphase",
+   31
+  ],
+  [
+   "O3-type layered",
+   26
+  ],
+  [
+   "Others",
+   18
+  ],
+  [
+   "monoclinic",
+   14
+  ],
+  [
+   "amorphous",
+   10
+  ],
+  [
+   "rock salt",
+   10
+  ],
+  [
+   "magnetoplumbite",
+   7
+  ]
+ ],
+ "designs": {
+  "n": 3000,
+  "by_phase": {
+   "spinel": 921,
+   "perovskite": 1227,
+   "fluorite": 436,
+   "pyrochlore": 329,
+   "rock_salt": 87
+  },
+  "substitution_kind": {
+   "pair": 1313,
+   "isovalent": 4288
+  },
+  "substitutions_per_design": {
+   "1": 1057,
+   "2": 1285,
+   "3": 658
+  },
+  "n_cations": {
+   "5": 566,
+   "6": 1368,
+   "7": 744,
+   "8": 179,
+   "9": 72,
+   "10": 48,
+   "11": 20,
+   "12": 3
+  },
+  "radius_ratio": [
+   0.8669117647058823,
+   0.991869918699187,
+   1.140495867768595
+  ],
+  "distinct_cations": 49,
+  "new_cations_vs_templates": [
+   "Pd",
+   "Ru"
+  ],
+  "top_moves": [
+   [
+    "Mn->Ti",
+    122
+   ],
+   [
+    "Ti->Sn",
+    85
+   ],
+   [
+    "Ba->Pb",
+    81
+   ],
+   [
+    "Ti->V",
+    75
+   ],
+   [
+    "Ni->Mg",
+    67
+   ],
+   [
+    "Cr->Al",
+    65
+   ],
+   [
+    "Mn->V",
+    65
+   ],
+   [
+    "Ni->Cu",
+    64
+   ],
+   [
+    "Ca->Eu",
+    58
+   ],
+   [
+    "Fe->Mn",
+    58
+   ],
+   [
+    "Sr->Eu",
+    57
+   ],
+   [
+    "Fe->Ga",
+    57
+   ]
+  ]
+ }
+}

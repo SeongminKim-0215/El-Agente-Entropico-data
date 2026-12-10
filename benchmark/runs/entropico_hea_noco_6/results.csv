@@ -1,0 +1,16 @@
+composition,synthesizability_score,structure_file
+Al6Cr16Cu8Hf24Mn12Nb8Ti20Zr6,0.6903631687164307,grafico-runs/entropico-hea-al-no-co-ni-5-20261127-001/output/structures/comp_000001/bcc.cif
+Al6Cr16Cu8Hf24Mn12Nb8Ti20Zr6,0.6903631687164307,grafico-runs/entropico-hea-al-no-co-ni-5-20261127-001/output/structures/comp_000001/fcc.cif
+Al6Cr16Cu8Hf24Mn12Nb8Ti20Zr6,0.6903631687164307,grafico-runs/entropico-hea-al-no-co-ni-5-20261127-001/output/structures/comp_000001/hcp.cif
+Al10Fe16Mn32Mo18Nb24,0.2100020051002502,grafico-runs/entropico-hea-al-no-co-ni-5-20261127-001/output/structures/comp_000002/bcc.cif
+Al10Fe16Mn32Mo18Nb24,0.2100020051002502,grafico-runs/entropico-hea-al-no-co-ni-5-20261127-001/output/structures/comp_000002/fcc.cif
+Al10Fe16Mn32Mo18Nb24,0.2100020051002502,grafico-runs/entropico-hea-al-no-co-ni-5-20261127-001/output/structures/comp_000002/hcp.cif
+Al24Cu18Mo8Nb30V20,0.4726485311985016,grafico-runs/entropico-hea-al-no-co-ni-5-20261127-001/output/structures/comp_000003/bcc.cif
+Al24Cu18Mo8Nb30V20,0.4726485311985016,grafico-runs/entropico-hea-al-no-co-ni-5-20261127-001/output/structures/comp_000003/fcc.cif
+Al24Cu18Mo8Nb30V20,0.4726485311985016,grafico-runs/entropico-hea-al-no-co-ni-5-20261127-001/output/structures/comp_000003/hcp.cif
+Al6Cr20Cu8Hf22Mn10Mo6Ti12W16,0.5180717706680298,grafico-runs/entropico-hea-al-no-co-ni-5-20261127-001/output/structures/comp_000004/bcc.cif
+Al6Cr20Cu8Hf22Mn10Mo6Ti12W16,0.5180717706680298,grafico-runs/entropico-hea-al-no-co-ni-5-20261127-001/output/structures/comp_000004/fcc.cif
+Al6Cr20Cu8Hf22Mn10Mo6Ti12W16,0.5180717706680298,grafico-runs/entropico-hea-al-no-co-ni-5-20261127-001/output/structures/comp_000004/hcp.cif
+Al14Cu10Fe22Mn14Mo6Ta16Ti8V10,0.3945204615592957,grafico-runs/entropico-hea-al-no-co-ni-5-20261127-001/output/structures/comp_000005/bcc.cif
+Al14Cu10Fe22Mn14Mo6Ta16Ti8V10,0.3945204615592957,grafico-runs/entropico-hea-al-no-co-ni-5-20261127-001/output/structures/comp_000005/fcc.cif
+Al14Cu10Fe22Mn14Mo6Ta16Ti8V10,0.3945204615592957,grafico-runs/entropico-hea-al-no-co-ni-5-20261127-001/output/structures/comp_000005/hcp.cif

@@ -1,0 +1,100 @@
+[
+ {
+  "id": "NbMoTaW",
+  "group": "reference",
+  "composition": {
+   "Nb": 25,
+   "Mo": 25,
+   "Ta": 25,
+   "W": 25
+  },
+  "score": 0.9323703050613403,
+  "score_std": 0.05578124523162842
+ },
+ {
+  "id": "VNbMoTaW",
+  "group": "reference",
+  "composition": {
+   "V": 20,
+   "Nb": 20,
+   "Mo": 20,
+   "Ta": 20,
+   "W": 20
+  },
+  "score": 0.9218467473983765,
+  "score_std": 0.06746114045381546
+ },
+ {
+  "id": "HfNbTaTiZr",
+  "group": "reference",
+  "composition": {
+   "Hf": 20,
+   "Nb": 20,
+   "Ta": 20,
+   "Ti": 20,
+   "Zr": 20
+  },
+  "score": 0.9182193279266357,
+  "score_std": 0.05595172569155693
+ },
+ {
+  "id": "R1",
+  "group": "design",
+  "composition": {
+   "Hf": 12,
+   "Mo": 28,
+   "Nb": 8,
+   "V": 22,
+   "W": 30
+  },
+  "score": 0.9212654232978821
+ },
+ {
+  "id": "R2",
+  "group": "design",
+  "composition": {
+   "Hf": 12,
+   "Mo": 22,
+   "Ta": 10,
+   "V": 22,
+   "W": 34
+  },
+  "score": 0.9193534255027771
+ },
+ {
+  "id": "R3",
+  "group": "design",
+  "composition": {
+   "Hf": 10,
+   "Mo": 30,
+   "Nb": 10,
+   "V": 20,
+   "W": 30
+  },
+  "score": 0.9227363467216492
+ },
+ {
+  "id": "R4",
+  "group": "design",
+  "composition": {
+   "Hf": 14,
+   "Mo": 20,
+   "Nb": 12,
+   "V": 20,
+   "W": 34
+  },
+  "score": 0.9184743762016296
+ },
+ {
+  "id": "R5",
+  "group": "design",
+  "composition": {
+   "Hf": 12,
+   "Mo": 28,
+   "Nb": 12,
+   "V": 18,
+   "W": 30
+  },
+  "score": 0.9215914011001587
+ }
+]

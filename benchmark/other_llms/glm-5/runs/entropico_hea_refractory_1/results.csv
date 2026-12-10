@@ -1,0 +1,6 @@
+composition,synthesizability_score,structure_file
+Hf16Mo28Nb12Ti30V14,0.9043928384780884,runs/hea-refractory/output/structures/comp_000001/bcc.cif
+Hf28Mo10Nb20Ti10W20Zr12,0.8772221207618713,runs/hea-refractory/output/structures/comp_000002/bcc.cif
+Hf26Mo16Nb18Ti14Zr26,0.9128755927085876,runs/hea-refractory/output/structures/comp_000003/bcc.cif
+Hf28Mo12Nb10Ta24W10Zr16,0.9104328751564026,runs/hea-refractory/output/structures/comp_000004/bcc.cif
+Nb18Ti26V12W14Zr30,0.8873217701911926,runs/hea-refractory/output/structures/comp_000005/bcc.cif

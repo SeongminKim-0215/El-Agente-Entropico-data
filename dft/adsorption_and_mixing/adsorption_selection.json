@@ -1,0 +1,242 @@
+[
+ {
+  "name": "Pt_111_H_0",
+  "clean": "Pt_111_r0_clean",
+  "alloy": "Pt",
+  "facet": "111",
+  "adsorbate": "H",
+  "realization": 0,
+  "dE_mlip_logged": -0.3688316345214844,
+  "dE_mlip_recomputed": -0.3682212829589844
+ },
+ {
+  "name": "Pt_111_H_1",
+  "clean": "Pt_111_r0_clean",
+  "alloy": "Pt",
+  "facet": "111",
+  "adsorbate": "H",
+  "realization": 0,
+  "dE_mlip_logged": -0.3478050231933594,
+  "dE_mlip_recomputed": -0.3472862243652344
+ },
+ {
+  "name": "Pt_111_H_2",
+  "clean": "Pt_111_r0_clean",
+  "alloy": "Pt",
+  "facet": "111",
+  "adsorbate": "H",
+  "realization": 0,
+  "dE_mlip_logged": -0.3930015563964844,
+  "dE_mlip_recomputed": -0.3920555114746094
+ },
+ {
+  "name": "Pt_111_OH_0",
+  "clean": "Pt_111_r0_clean",
+  "alloy": "Pt",
+  "facet": "111",
+  "adsorbate": "OH",
+  "realization": 0,
+  "dE_mlip_logged": 1.030888557434082,
+  "dE_mlip_recomputed": 1.031468391418457
+ },
+ {
+  "name": "Pt_111_OH_2",
+  "clean": "Pt_111_r0_clean",
+  "alloy": "Pt",
+  "facet": "111",
+  "adsorbate": "OH",
+  "realization": 0,
+  "dE_mlip_logged": 1.508671760559082,
+  "dE_mlip_recomputed": 1.509434700012207
+ },
+ {
+  "name": "Pt_211_H_0",
+  "clean": "Pt_211_r0_clean",
+  "alloy": "Pt",
+  "facet": "211",
+  "adsorbate": "H",
+  "realization": 0,
+  "dE_mlip_logged": -0.4155082702636719,
+  "dE_mlip_recomputed": -0.4155845642089844
+ },
+ {
+  "name": "Pt_211_H_2",
+  "clean": "Pt_211_r0_clean",
+  "alloy": "Pt",
+  "facet": "211",
+  "adsorbate": "H",
+  "realization": 0,
+  "dE_mlip_logged": -0.20498275756835938,
+  "dE_mlip_recomputed": -0.20505905151367188
+ },
+ {
+  "name": "design_C_111_H_0",
+  "clean": "design_C_111_r0_clean",
+  "alloy": "design_C",
+  "facet": "111",
+  "adsorbate": "H",
+  "realization": 0,
+  "dE_mlip_logged": -0.4313926696777344,
+  "dE_mlip_recomputed": -0.4314537048339844
+ },
+ {
+  "name": "design_C_111_H_1",
+  "clean": "design_C_111_r0_clean",
+  "alloy": "design_C",
+  "facet": "111",
+  "adsorbate": "H",
+  "realization": 0,
+  "dE_mlip_logged": -0.3194541931152344,
+  "dE_mlip_recomputed": -0.3193931579589844
+ },
+ {
+  "name": "design_C_111_H_2",
+  "clean": "design_C_111_r1_clean",
+  "alloy": "design_C",
+  "facet": "111",
+  "adsorbate": "H",
+  "realization": 1,
+  "dE_mlip_logged": -0.3579673767089844,
+  "dE_mlip_recomputed": -0.3578758239746094
+ },
+ {
+  "name": "design_C_111_OH_0",
+  "clean": "design_C_111_r2_clean",
+  "alloy": "design_C",
+  "facet": "111",
+  "adsorbate": "OH",
+  "realization": 2,
+  "dE_mlip_logged": 0.671422004699707,
+  "dE_mlip_recomputed": 0.671391487121582
+ },
+ {
+  "name": "design_C_111_OH_1",
+  "clean": "design_C_111_r1_clean",
+  "alloy": "design_C",
+  "facet": "111",
+  "adsorbate": "OH",
+  "realization": 1,
+  "dE_mlip_logged": 0.06271839141845703,
+  "dE_mlip_recomputed": 0.06287097930908203
+ },
+ {
+  "name": "design_C_111_OH_2",
+  "clean": "design_C_111_r2_clean",
+  "alloy": "design_C",
+  "facet": "111",
+  "adsorbate": "OH",
+  "realization": 2,
+  "dE_mlip_logged": 0.38882923126220703,
+  "dE_mlip_recomputed": 0.38882923126220703
+ },
+ {
+  "name": "design_C_211_H_0",
+  "clean": "design_C_211_r1_clean",
+  "alloy": "design_C",
+  "facet": "211",
+  "adsorbate": "H",
+  "realization": 1,
+  "dE_mlip_logged": -0.3495750427246094,
+  "dE_mlip_recomputed": -0.3495750427246094
+ },
+ {
+  "name": "design_C_211_H_1",
+  "clean": "design_C_211_r0_clean",
+  "alloy": "design_C",
+  "facet": "211",
+  "adsorbate": "H",
+  "realization": 0,
+  "dE_mlip_logged": -0.3395195007324219,
+  "dE_mlip_recomputed": -0.3395195007324219
+ },
+ {
+  "name": "design_C_211_H_2",
+  "clean": "design_C_211_r2_clean",
+  "alloy": "design_C",
+  "facet": "211",
+  "adsorbate": "H",
+  "realization": 2,
+  "dE_mlip_logged": -0.2809410095214844,
+  "dE_mlip_recomputed": -0.2809257507324219
+ },
+ {
+  "name": "design_C_211_OH_0",
+  "clean": "design_C_211_r1_clean",
+  "alloy": "design_C",
+  "facet": "211",
+  "adsorbate": "OH",
+  "realization": 1,
+  "dE_mlip_logged": 0.32973194122314453,
+  "dE_mlip_recomputed": 0.32973194122314453
+ },
+ {
+  "name": "design_C_211_OH_1",
+  "clean": "design_C_211_r0_clean",
+  "alloy": "design_C",
+  "facet": "211",
+  "adsorbate": "OH",
+  "realization": 0,
+  "dE_mlip_logged": 0.14644336700439453,
+  "dE_mlip_recomputed": 0.14644336700439453
+ },
+ {
+  "name": "design_C_211_OH_2",
+  "clean": "design_C_211_r2_clean",
+  "alloy": "design_C",
+  "facet": "211",
+  "adsorbate": "OH",
+  "realization": 2,
+  "dE_mlip_logged": 0.19125843048095703,
+  "dE_mlip_recomputed": 0.19127368927001953
+ },
+ {
+  "name": "IrPdPtRhRu_111_H_0",
+  "clean": "IrPdPtRhRu_111_r0_clean",
+  "alloy": "IrPdPtRhRu",
+  "facet": "111",
+  "adsorbate": "H",
+  "realization": 0,
+  "dE_mlip_logged": -0.3140525817871094,
+  "dE_mlip_recomputed": -0.3139915466308594
+ },
+ {
+  "name": "IrPdPtRhRu_111_H_1",
+  "clean": "IrPdPtRhRu_111_r0_clean",
+  "alloy": "IrPdPtRhRu",
+  "facet": "111",
+  "adsorbate": "H",
+  "realization": 0,
+  "dE_mlip_logged": -0.3506736755371094,
+  "dE_mlip_recomputed": -0.3506126403808594
+ },
+ {
+  "name": "IrPdPtRhRu_111_H_2",
+  "clean": "IrPdPtRhRu_111_r1_clean",
+  "alloy": "IrPdPtRhRu",
+  "facet": "111",
+  "adsorbate": "H",
+  "realization": 1,
+  "dE_mlip_logged": -0.3335838317871094,
+  "dE_mlip_recomputed": -0.3338279724121094
+ },
+ {
+  "name": "IrPdPtRhRu_111_OH_0",
+  "clean": "IrPdPtRhRu_111_r2_clean",
+  "alloy": "IrPdPtRhRu",
+  "facet": "111",
+  "adsorbate": "OH",
+  "realization": 2,
+  "dE_mlip_logged": 0.771092414855957,
+  "dE_mlip_recomputed": 0.771214485168457
+ },
+ {
+  "name": "IrPdPtRhRu_111_OH_1",
+  "clean": "IrPdPtRhRu_111_r1_clean",
+  "alloy": "IrPdPtRhRu",
+  "facet": "111",
+  "adsorbate": "OH",
+  "realization": 1,
+  "dE_mlip_logged": 0.37363147735595703,
+  "dE_mlip_recomputed": 0.37357044219970703
+ }
+]

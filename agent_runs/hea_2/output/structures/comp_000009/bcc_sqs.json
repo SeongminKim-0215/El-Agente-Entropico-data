@@ -1,0 +1,50 @@
+{
+  "structure_id": "comp_000009_bcc",
+  "composition_id": "comp_000009",
+  "lattice": "BCC",
+  "num_atoms": 100,
+  "requested_composition_percent": {
+    "Cr": 16,
+    "Fe": 18,
+    "Ni": 8,
+    "Ta": 22,
+    "V": 12,
+    "W": 16,
+    "Zn": 8
+  },
+  "realized_composition_percent": {
+    "Cr": 16,
+    "Fe": 18,
+    "Ni": 8,
+    "Ta": 22,
+    "V": 12,
+    "W": 16,
+    "Zn": 8
+  },
+  "sqs_objective": 0.7763792055626575,
+  "sqs_generator": "icet",
+  "composition_grid_percent": 2,
+  "supercell_shape": "most_isotropic",
+  "supercell_transformation": [
+    [
+      -2,
+      2,
+      3
+    ],
+    [
+      4,
+      1,
+      4
+    ],
+    [
+      2,
+      5,
+      1
+    ]
+  ],
+  "random_seed": 80024,
+  "cif_path": "/workspace/grafico-runs/hea_zrcr_design_001/output/structures/comp_000009/bcc.cif",
+  "metadata_path": "/workspace/grafico-runs/hea_zrcr_design_001/output/structures/comp_000009/bcc_sqs.json",
+  "sqs_steps": 2000,
+  "sqs_pair_shells": 4
+}

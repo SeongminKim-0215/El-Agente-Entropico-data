@@ -1,0 +1,315 @@
+{
+ "status": "complete",
+ "material_class": "HEO",
+ "synthesizability_model": {
+  "material_class": "HEO",
+  "model": "stoi-CGNF transfer, epoch-selected",
+  "package": "HEO_synthesizability_model",
+  "n_models": 100,
+  "selected_epochs": 108
+ },
+ "compositions_csv": "/workspace/grafico-runs/heo-ti-perovskite-20261126-1/output/heo_compositions.csv",
+ "summary_json": "/workspace/grafico-runs/heo-ti-perovskite-20261126-1/output/heo_generation_summary.json",
+ "candidates": [
+  {
+   "composition_id": "heo_000001",
+   "phase": "perovskite",
+   "composition": "K1 Ti5 Sr1 Ba1 Eu1 Bi1 O15",
+   "cation_fractions": {
+    "Bi": 0.1,
+    "K": 0.1,
+    "Ba": 0.1,
+    "Ti": 0.5,
+    "Eu": 0.1,
+    "Sr": 0.1
+   },
+   "oxidation_states": {
+    "Ba": 2.0,
+    "Bi": 3.0,
+    "K": 1.0,
+    "Ti": 4.0,
+    "Eu": 2.0,
+    "Sr": 2.0
+   },
+   "substitutions": [
+    "Sr->Eu (isovalent)",
+    "Ca->Sr (isovalent)"
+   ],
+   "template_formula": "(Bi0.2K0.2Ba0.2Ca0.2Sr0.2)TiO3",
+   "synthesizability_score": 0.8987435102462769,
+   "synthesizability_std": 0.05377743020653725,
+   "cif_path": "/workspace/grafico-runs/heo-ti-perovskite-20261126-1/output/structures/heo_000001/perovskite.cif"
+  },
+  {
+   "composition_id": "heo_000002",
+   "phase": "perovskite",
+   "composition": "Na1 Ti10 Sr2 Y2 La2 Pr1 Ho2 O30",
+   "cation_fractions": {
+    "Sr": 0.1,
+    "La": 0.1,
+    "Ti": 0.5,
+    "Ho": 0.1,
+    "Na": 0.05,
+    "Pr": 0.05,
+    "Y": 0.1
+   },
+   "oxidation_states": {
+    "La": 3.0,
+    "Sr": 2.0,
+    "Ti": 3.4,
+    "Ho": 3.0,
+    "Na": 1.0,
+    "Pr": 3.0,
+    "Y": 3.0
+   },
+   "substitutions": [
+    "Nd->Ho (isovalent)",
+    "Eu->Na+Pr (pair)",
+    "Sm->Y (isovalent)"
+   ],
+   "template_formula": "(Sr0.2La0.2Nd0.2Sm0.2Eu0.2)TiO3",
+   "synthesizability_score": 0.6488056778907776,
+   "synthesizability_std": 0.14448235929012299,
+   "cif_path": "/workspace/grafico-runs/heo-ti-perovskite-20261126-1/output/structures/heo_000002/perovskite.cif"
+  },
+  {
+   "composition_id": "heo_000003",
+   "phase": "perovskite",
+   "composition": "Ti2 Zn1 Sr8 Zr2 Ru1 Hf1 Ta1 O24",
+   "cation_fractions": {
+    "Sr": 0.5,
+    "Ti": 0.125,
+    "Ta": 0.0625,
+    "Zn": 0.0625,
+    "Hf": 0.0625,
+    "Zr": 0.125,
+    "Ru": 0.0625
+   },
+   "oxidation_states": {
+    "Sr": 2.0,
+    "Ta": 5.0,
+    "Ti": 4.0,
+    "Zn": 2.0,
+    "Hf": 4.0,
+    "Zr": 4.0,
+    "Ru": 5.0
+   },
+   "substitutions": [
+    "Fe->Zn+Hf (pair)",
+    "Sn->Zr (isovalent)",
+    "Nb->Ru (isovalent)"
+   ],
+   "template_formula": "Sr32Ti8Sn8Nb4Ta4Fe8O96",
+   "synthesizability_score": 0.8868177533149719,
+   "synthesizability_std": 0.060856688767671585,
+   "cif_path": "/workspace/grafico-runs/heo-ti-perovskite-20261126-1/output/structures/heo_000003/perovskite.cif"
+  },
+  {
+   "composition_id": "heo_000004",
+   "phase": "perovskite",
+   "composition": "Na380 K155 Ti775 Sr155 Y310 Zr112 W112 O2998",
+   "cation_fractions": {
+    "K": 0.0775,
+    "Na": 0.19,
+    "Ti": 0.3875,
+    "Y": 0.155,
+    "Sr": 0.0775,
+    "Zr": 0.0563,
+    "W": 0.0563
+   },
+   "oxidation_states": {
+    "K": 1.0,
+    "Na": 1.0,
+    "Ti": 4.0,
+    "Y": 3.0,
+    "Sr": 2.0,
+    "Zr": 4.0,
+    "W": 6.0
+   },
+   "substitutions": [
+    "Bi->Y (isovalent)",
+    "Ba->Sr (isovalent)",
+    "Nb->Zr+W (pair)"
+   ],
+   "template_formula": "Bi0.31Ba0.155K0.155Na0.38Ti0.775Nb0.225O3",
+   "synthesizability_score": 0.707659900188446,
+   "synthesizability_std": 0.10240717232227325,
+   "cif_path": "/workspace/grafico-runs/heo-ti-perovskite-20261126-1/output/structures/heo_000004/perovskite.cif"
+  },
+  {
+   "composition_id": "heo_000005",
+   "phase": "perovskite",
+   "composition": "Ca1 Ti5 Sr1 Ag1 Ba1 Bi1 O15",
+   "cation_fractions": {
+    "Bi": 0.1,
+    "Ag": 0.1,
+    "Ba": 0.1,
+    "Sr": 0.1,
+    "Ti": 0.5,
+    "Ca": 0.1
+   },
+   "oxidation_states": {
+    "Ag": 1.0,
+    "Ba": 2.0,
+    "Bi": 3.0,
+    "Sr": 2.0,
+    "Ti": 4.0,
+    "Ca": 2.0
+   },
+   "substitutions": [
+    "Pb->Ca (isovalent)"
+   ],
+   "template_formula": "Bi0.2Ag0.2Ba0.2Sr0.2Pb0.2TiO3",
+   "synthesizability_score": 0.8872938752174377,
+   "synthesizability_std": 0.06113818660378456,
+   "cif_path": "/workspace/grafico-runs/heo-ti-perovskite-20261126-1/output/structures/heo_000005/perovskite.cif"
+  },
+  {
+   "composition_id": "heo_000006",
+   "phase": "perovskite",
+   "composition": "K1 Ti5 Ag1 Ba1 Bi2 O15",
+   "cation_fractions": {
+    "Bi": 0.2,
+    "K": 0.1,
+    "Ba": 0.1,
+    "Ti": 0.5,
+    "Ag": 0.1
+   },
+   "oxidation_states": {
+    "Ba": 2.0,
+    "Bi": 3.0,
+    "K": 1.0,
+    "Ti": 4.0,
+    "Ag": 1.0
+   },
+   "substitutions": [
+    "Na->Ag (isovalent)"
+   ],
+   "template_formula": "Bi0.4Na0.2K0.2Ba0.2TiO3",
+   "synthesizability_score": 0.8131037950515747,
+   "synthesizability_std": 0.10928595811128616,
+   "cif_path": "/workspace/grafico-runs/heo-ti-perovskite-20261126-1/output/structures/heo_000006/perovskite.cif"
+  },
+  {
+   "composition_id": "heo_000007",
+   "phase": "perovskite",
+   "composition": "Ti1 V1 Mn1 Ga1 Ge1 Sr5 O15",
+   "cation_fractions": {
+    "Sr": 0.5,
+    "Mn": 0.1,
+    "Ti": 0.1,
+    "V": 0.1,
+    "Ga": 0.1,
+    "Ge": 0.1
+   },
+   "oxidation_states": {
+    "Mn": 4.0,
+    "Sr": 2.0,
+    "Ti": 4.0,
+    "V": 5.0,
+    "Ga": 3.0,
+    "Ge": 4.0
+   },
+   "substitutions": [
+    "Fe->Ga (isovalent)",
+    "Co->Ge (isovalent)"
+   ],
+   "template_formula": "Sr(Fe0.2Mn0.2Co0.2Ti0.2V0.2)O3",
+   "synthesizability_score": 0.909878134727478,
+   "synthesizability_std": 0.06371399015188217,
+   "cif_path": "/workspace/grafico-runs/heo-ti-perovskite-20261126-1/output/structures/heo_000007/perovskite.cif"
+  },
+  {
+   "composition_id": "heo_000008",
+   "phase": "perovskite",
+   "composition": "Ti5 Ba1 La1 Nd1 Sm1 Eu1 O15",
+   "cation_fractions": {
+    "La": 0.1,
+    "Nd": 0.1,
+    "Sm": 0.1,
+    "Eu": 0.1,
+    "Ti": 0.5,
+    "Ba": 0.1
+   },
+   "oxidation_states": {
+    "Eu": 2.0,
+    "La": 3.0,
+    "Nd": 3.0,
+    "Sm": 3.0,
+    "Ti": 3.4,
+    "Ba": 2.0
+   },
+   "substitutions": [
+    "Sr->Ba (isovalent)"
+   ],
+   "template_formula": "(Sr0.2La0.2Nd0.2Sm0.2Eu0.2)TiO3",
+   "synthesizability_score": 0.7689681053161621,
+   "synthesizability_std": 0.09511349350214005,
+   "cif_path": "/workspace/grafico-runs/heo-ti-perovskite-20261126-1/output/structures/heo_000008/perovskite.cif"
+  },
+  {
+   "composition_id": "heo_000009",
+   "phase": "perovskite",
+   "composition": "Ti250 Fe250 Zr62 Sn250 Ba1000 Ta125 W62 O2998",
+   "cation_fractions": {
+    "Ba": 0.5,
+    "Ti": 0.125,
+    "Sn": 0.125,
+    "Ta": 0.0625,
+    "Fe": 0.125,
+    "Zr": 0.0312,
+    "W": 0.0312
+   },
+   "oxidation_states": {
+    "Ba": 2.0,
+    "Fe": 3.0,
+    "Sn": 4.0,
+    "Ta": 5.0,
+    "Ti": 4.0,
+    "Zr": 4.0,
+    "W": 6.0
+   },
+   "substitutions": [
+    "Nb->Zr+W (pair)"
+   ],
+   "template_formula": "Ba32Ti8Sn8Nb4Ta4Fe8O96",
+   "synthesizability_score": 0.7874115109443665,
+   "synthesizability_std": 0.11738419532775879,
+   "cif_path": "/workspace/grafico-runs/heo-ti-perovskite-20261126-1/output/structures/heo_000009/perovskite.cif"
+  },
+  {
+   "composition_id": "heo_000010",
+   "phase": "perovskite",
+   "composition": "Na46 K10 Ca46 Ti250 Ag23 Ba46 Ce10 Sm23 Bi46 O750",
+   "cation_fractions": {
+    "Ce": 0.02,
+    "K": 0.02,
+    "Bi": 0.092,
+    "Na": 0.092,
+    "Ba": 0.092,
+    "Ca": 0.092,
+    "Ti": 0.5,
+    "Ag": 0.046,
+    "Sm": 0.046
+   },
+   "oxidation_states": {
+    "Ba": 2.0,
+    "Bi": 3.0,
+    "Ca": 2.0,
+    "Ce": 3.0,
+    "K": 1.0,
+    "Na": 1.0,
+    "Ti": 4.0,
+    "Ag": 1.0,
+    "Sm": 3.0
+   },
+   "substitutions": [
+    "Sr->Ag+Sm (pair)"
+   ],
+   "template_formula": "Ce0.04K0.04Bi0.184Na0.184Ba0.184Sr0.184Ca0.184TiO3",
+   "synthesizability_score": 0.8450872898101807,
+   "synthesizability_std": 0.06637897342443466,
+   "cif_path": "/workspace/grafico-runs/heo-ti-perovskite-20261126-1/output/structures/heo_000010/perovskite.cif"
+  }
+ ]
+}

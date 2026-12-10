@@ -1,0 +1,1200 @@
+charge_balanced,class,formula,known_composition,known_system,n_cations,o_to_cation,predicted_positive,score,source,structure,structure_consistent,structure_supported
+,hea,Co20Cr20Fe20Mn20Ni20,True,True,5,,True,0.916124701499939,Bare LLM (claude-sonnet-4-6),FCC,,
+,hea,Co15Cr20Fe25Mn15Ni25,False,True,5,,True,0.9193211197853088,Bare LLM (claude-sonnet-4-6),FCC,,
+,hea,Al5Co20Cr20Fe20Mn15Ni20,False,True,6,,True,0.9093104004859924,Bare LLM (claude-sonnet-4-6),FCC,,
+,hea,Co15Cr20Fe20Ni25Cu20,False,True,5,,True,0.890373706817627,Bare LLM (claude-sonnet-4-6),FCC,,
+,hea,Co15Cr15Fe20Mn15Ni25Cu10,False,True,6,,True,0.9061969518661499,Bare LLM (claude-sonnet-4-6),FCC,,
+,hea,Co20Cr20Fe20Ni20Mo10Cu10,False,True,6,,True,0.8999111652374268,Bare LLM (claude-sonnet-4-6),FCC,,
+,hea,Cr15Fe20Mn15Ni25Co15Cu10,False,True,6,,True,0.9061969518661499,Bare LLM (claude-sonnet-4-6),FCC,,
+,hea,Al8Co17Cr17Fe17Mn17Ni17Cu7,False,True,7,,True,0.8957058787345886,Bare LLM (claude-sonnet-4-6),FCC,,
+,hea,Mo20Nb20Ta20W20V20,True,True,5,,True,0.9218467473983765,Bare LLM (claude-sonnet-4-6),BCC,,
+,hea,Cr20Mo20Nb20Ta20W20,True,True,5,,True,0.8983415365219116,Bare LLM (claude-sonnet-4-6),BCC,,
+,hea,Mo20Nb25Ta20W15V20,False,True,5,,True,0.9161591529846191,Bare LLM (claude-sonnet-4-6),BCC,,
+,hea,Cr15Mo20Nb20Ta20W15V10,False,True,6,,True,0.9042109847068787,Bare LLM (claude-sonnet-4-6),BCC,,
+,hea,Al20Mo20Nb20Ta20W20,True,True,5,,True,0.8880985379219055,Bare LLM (claude-sonnet-4-6),BCC,,
+,hea,Cr20Fe20Mo20Nb20W20,False,False,5,,True,0.7786133289337158,Bare LLM (claude-sonnet-4-6),BCC,,
+,hea,Al15Cr15Mo20Nb20Ta15W15,False,False,6,,True,0.8809049725532532,Bare LLM (claude-sonnet-4-6),BCC,,
+,hea,Hf20Mo15Nb25Ta20W20,False,True,5,,True,0.9003217220306396,Bare LLM (claude-sonnet-4-6),BCC,,
+,hea,Co20Cr20Fe20Mn20Ni10W10,False,True,6,,True,0.8838527798652649,Bare LLM (claude-sonnet-4-6),BCC,,
+,hea,Ti25Zr25Hf25Nb15Ta10,False,True,5,,True,0.9237477779388428,Bare LLM (claude-sonnet-4-6),HCP,,
+,hea,Ti20Zr20Hf20Nb20Ta20,True,True,5,,True,0.9182193279266357,Bare LLM (claude-sonnet-4-6),HCP,,
+,hea,Ti20Zr20Hf20Sc20Y20,False,False,5,,True,0.7621095776557922,Bare LLM (claude-sonnet-4-6),HCP,,
+,hea,Co20Cr20Fe20Mn20Ni20,True,True,5,,True,0.916124701499939,Bare LLM (claude-sonnet-4-6),FCC,,
+,hea,Co15Cr20Fe25Mn15Ni25,False,True,5,,True,0.9193211197853088,Bare LLM (claude-sonnet-4-6),FCC,,
+,hea,Al5Co20Cr20Fe20Ni25Cu10,False,True,6,,True,0.903861403465271,Bare LLM (claude-sonnet-4-6),FCC,,
+,hea,Co20Cr15Fe20Mn15Ni20Cu10,False,True,6,,True,0.9054169654846191,Bare LLM (claude-sonnet-4-6),FCC,,
+,hea,Co15Cr20Fe20Mn10Ni20Cu15,False,True,6,,True,0.8979438543319702,Bare LLM (claude-sonnet-4-6),FCC,,
+,hea,Ni25Co20Fe20Cu20Pd15,False,True,5,,True,0.8907006978988647,Bare LLM (claude-sonnet-4-6),FCC,,
+,hea,Co15Cr15Fe20Mn15Ni20Cu10Ge5,False,False,7,,True,0.8986770510673523,Bare LLM (claude-sonnet-4-6),FCC,,
+,hea,Cr20Fe25Mn20Co20Ni15,False,True,5,,True,0.9138861298561096,Bare LLM (claude-sonnet-4-6),FCC,,
+,hea,Mo20Nb20Ta20W20V20,True,True,5,,True,0.9218467473983765,Bare LLM (claude-sonnet-4-6),BCC,,
+,hea,Cr20Mo20Nb20Ta20W20,True,True,5,,True,0.8983415365219116,Bare LLM (claude-sonnet-4-6),BCC,,
+,hea,Hf20Mo20Nb20Ta20W20,True,True,5,,True,0.8982642292976379,Bare LLM (claude-sonnet-4-6),BCC,,
+,hea,Mo15Nb25Ta25W20V15,False,True,5,,True,0.9178792834281921,Bare LLM (claude-sonnet-4-6),BCC,,
+,hea,Cr15Mo20Nb20Ta20W15V10,False,True,6,,True,0.9042109847068787,Bare LLM (claude-sonnet-4-6),BCC,,
+,hea,Al20Mo20Nb20Ta20W20,True,True,5,,True,0.8880985379219055,Bare LLM (claude-sonnet-4-6),BCC,,
+,hea,Hf15Mo15Nb25Ta25W20,False,True,5,,True,0.9083352088928223,Bare LLM (claude-sonnet-4-6),BCC,,
+,hea,Cr15Nb20Re20Ta20W15V10,False,False,6,,True,0.8440577983856201,Bare LLM (claude-sonnet-4-6),BCC,,
+,hea,Ti25Zr25Hf25Nb25,False,False,4,,True,0.9187868237495422,Bare LLM (claude-sonnet-4-6),BCC,,
+,hea,Ti20Zr20Hf20Nb20V20,True,True,5,,True,0.903978168964386,Bare LLM (claude-sonnet-4-6),BCC,,
+,hea,Co15Cr20Fe15Mn15Mo10Ni15Ti10,False,False,7,,True,0.8443808555603027,Bare LLM (claude-sonnet-4-6),HCP,,
+,hea,Ti20Zr20Hf20Co20Re20,False,False,5,,False,0.3674757480621338,Bare LLM (claude-sonnet-4-6),HCP,,
+,hea,Co20Cr20Fe20Mn20Ni20,True,True,5,,True,0.916124701499939,Bare LLM (claude-sonnet-4-6),FCC,,
+,hea,Co15Cr20Fe25Mn15Ni25,False,True,5,,True,0.9193211197853088,Bare LLM (claude-sonnet-4-6),FCC,,
+,hea,Al5Co20Cr20Fe20Ni25Cu10,False,True,6,,True,0.903861403465271,Bare LLM (claude-sonnet-4-6),FCC,,
+,hea,Co20Cr15Fe20Mn15Ni20Cu10,False,True,6,,True,0.9054169654846191,Bare LLM (claude-sonnet-4-6),FCC,,
+,hea,Ni25Co20Fe20Cu20Pd15,False,True,5,,True,0.8907006978988647,Bare LLM (claude-sonnet-4-6),FCC,,
+,hea,Co15Cr15Fe15Mn15Ni15Cu15Ge10,False,False,7,,True,0.88062584400177,Bare LLM (claude-sonnet-4-6),FCC,,
+,hea,Co20Cr20Fe20Ni20Rh10Pd10,False,False,6,,True,0.8622755408287048,Bare LLM (claude-sonnet-4-6),FCC,,
+,hea,Mo20Nb20Ta20W20V20,True,True,5,,True,0.9218467473983765,Bare LLM (claude-sonnet-4-6),BCC,,
+,hea,Cr20Mo20Nb20Ta20W20,True,True,5,,True,0.8983415365219116,Bare LLM (claude-sonnet-4-6),BCC,,
+,hea,Hf15Mo20Nb20Ta20W15V10,False,False,6,,True,0.9104229807853699,Bare LLM (claude-sonnet-4-6),BCC,,
+,hea,Mo15Nb20Ta20Ti20W15V10,False,True,6,,True,0.9055946469306946,Bare LLM (claude-sonnet-4-6),BCC,,
+,hea,Cr15Mo15Nb20Ta20W15Zr15,False,False,6,,True,0.8617327213287354,Bare LLM (claude-sonnet-4-6),BCC,,
+,hea,Mo15Nb20Re15Ta20W15V15,False,False,6,,True,0.9093774557113647,Bare LLM (claude-sonnet-4-6),BCC,,
+,hea,Hf15Mo15Nb20Ta20Ti15W15,False,False,6,,True,0.904528796672821,Bare LLM (claude-sonnet-4-6),BCC,,
+,hea,Nb20Ta20Ti20V20Zr20,True,True,5,,True,0.9049909710884094,Bare LLM (claude-sonnet-4-6),BCC,,
+,hea,Hf20Nb20Ti20V20Zr20,True,True,5,,True,0.903978168964386,Bare LLM (claude-sonnet-4-6),BCC,,
+,hea,Co15Hf15Nb20Re15Ti15W20,False,False,6,,False,0.47401201725006104,Bare LLM (claude-sonnet-4-6),HCP,,
+,hea,Hf20Mg15Sc20Ti20Zr15Y10,False,False,6,,True,0.6785693168640137,Bare LLM (claude-sonnet-4-6),HCP,,
+,hea,Co15Hf20Re15Ru20Ti15Zr15,False,False,6,,False,0.05508942902088165,Bare LLM (claude-sonnet-4-6),HCP,,
+,hea,Hf15Re15Ru20Sc15Ti20Zr15,False,False,6,,False,0.31362223625183105,Bare LLM (claude-sonnet-4-6),HCP,,
+,hea,Co20Cr20Fe20Mn20Ni20,True,True,5,,True,0.916124701499939,Bare LLM (claude-sonnet-4-6),FCC,,
+,hea,Co15Cr20Fe25Mn15Ni25,False,True,5,,True,0.9193211197853088,Bare LLM (claude-sonnet-4-6),FCC,,
+,hea,Al5Co20Cr20Fe20Ni25Cu10,False,True,6,,True,0.903861403465271,Bare LLM (claude-sonnet-4-6),FCC,,
+,hea,Co20Cr15Fe20Ni25Cu10Mn10,False,True,6,,True,0.9061002135276794,Bare LLM (claude-sonnet-4-6),FCC,,
+,hea,Ni30Co20Fe20Cu15Pd10Mn5,False,False,6,,True,0.8883563876152039,Bare LLM (claude-sonnet-4-6),FCC,,
+,hea,Co20Cr20Fe20Ni20V10Al10,False,True,6,,True,0.8964545726776123,Bare LLM (claude-sonnet-4-6),FCC,,
+,hea,Cr20Mo20Nb20Ti20V20,True,True,5,,True,0.8750563263893127,Bare LLM (claude-sonnet-4-6),BCC,,
+,hea,Mo25Nb20Ta20W20V15,False,True,5,,True,0.9280321002006531,Bare LLM (claude-sonnet-4-6),BCC,,
+,hea,Cr15Mo20Nb20Ta20W15V10,False,True,6,,True,0.9042109847068787,Bare LLM (claude-sonnet-4-6),BCC,,
+,hea,Al20Ti20V20Nb20Zr20,True,True,5,,True,0.8976719379425049,Bare LLM (claude-sonnet-4-6),BCC,,
+,hea,Cr20Fe20Mo15Nb20Ti15V10,False,False,6,,True,0.7201464176177979,Bare LLM (claude-sonnet-4-6),BCC,,
+,hea,Hf20Mo20Nb20Ta20W20,True,True,5,,True,0.8982642292976379,Bare LLM (claude-sonnet-4-6),BCC,,
+,hea,Al15Cr20Mo15Nb20Ti15V15,False,True,6,,True,0.8673425912857056,Bare LLM (claude-sonnet-4-6),BCC,,
+,hea,Mo20Nb20Re20Ta20W20,True,True,5,,True,0.8892396688461304,Bare LLM (claude-sonnet-4-6),BCC,,
+,hea,Ti25Zr25Hf25Nb15Ta10,False,True,5,,True,0.9237477779388428,Bare LLM (claude-sonnet-4-6),BCC,,
+,hea,Co15Cr20Fe15Mo15Ni15W10Al10,False,True,7,,True,0.8586890697479248,Bare LLM (claude-sonnet-4-6),FCC,,
+,hea,Ti30Zr25Hf25Nb10Ta10,False,True,5,,True,0.927307665348053,Bare LLM (claude-sonnet-4-6),HCP,,
+,hea,Mg25Ti25Zr25Hf15Sc10,False,False,5,,True,0.861813485622406,Bare LLM (claude-sonnet-4-6),HCP,,
+,hea,Co20Cr20Fe20Ni20Mo10Al10,True,True,6,,True,0.8959293365478516,Bare LLM (claude-sonnet-4-6),FCC,,
+,hea,Cr15Mo15Nb20Ta20W15V10Hf5,False,False,7,,True,0.900061845779419,Bare LLM (claude-sonnet-4-6),BCC,,
+,hea,Co20Cr20Fe20Mn20Ni20,True,True,5,,True,0.916124701499939,Bare LLM (claude-sonnet-4-6),FCC,,
+,hea,Co15Cr20Fe25Mn15Ni25,False,True,5,,True,0.9193211197853088,Bare LLM (claude-sonnet-4-6),FCC,,
+,hea,Al5Co20Cr20Fe20Mn15Ni20,False,True,6,,True,0.9093104004859924,Bare LLM (claude-sonnet-4-6),FCC,,
+,hea,Co20Cr15Fe20Mn15Ni20Cu10,False,True,6,,True,0.9054169654846191,Bare LLM (claude-sonnet-4-6),FCC,,
+,hea,Co15Cr20Fe20Ni25Cu10Mo10,False,True,6,,True,0.8988611698150635,Bare LLM (claude-sonnet-4-6),FCC,,
+,hea,Cr20Fe20Mn20Co20Ni10Cu10,False,True,6,,True,0.8978430032730103,Bare LLM (claude-sonnet-4-6),FCC,,
+,hea,Co15Cr20Fe20Mn15Ni20Ti10,False,True,6,,True,0.8862852454185486,Bare LLM (claude-sonnet-4-6),FCC,,
+,hea,Ni30Co20Cr15Fe20Cu15,False,True,5,,True,0.9008241295814514,Bare LLM (claude-sonnet-4-6),FCC,,
+,hea,Mo20Nb20Ta20W20V20,True,True,5,,True,0.9218467473983765,Bare LLM (claude-sonnet-4-6),BCC,,
+,hea,Cr20Mo20Nb20Ta20W20,True,True,5,,True,0.8983415365219116,Bare LLM (claude-sonnet-4-6),BCC,,
+,hea,Mo15Nb20Ta20Ti20W15V10,False,True,6,,True,0.9055946469306946,Bare LLM (claude-sonnet-4-6),BCC,,
+,hea,Nb20Ta20Ti20V20Zr20,True,True,5,,True,0.9049909710884094,Bare LLM (claude-sonnet-4-6),BCC,,
+,hea,Mo15Nb20Ta20Ti15V15Zr15,False,True,6,,True,0.9036507606506348,Bare LLM (claude-sonnet-4-6),BCC,,
+,hea,Cr15Mo20Nb20Ta20W15Hf10,False,False,6,,True,0.9009203910827637,Bare LLM (claude-sonnet-4-6),BCC,,
+,hea,Mo15Nb20Ta20Ti20W15Hf10,False,False,6,,True,0.90544593334198,Bare LLM (claude-sonnet-4-6),BCC,,
+,hea,Nb15Ta15Ti20V20Zr15Hf15,False,True,6,,True,0.9102444648742676,Bare LLM (claude-sonnet-4-6),BCC,,
+,hea,Co20Cr20Fe15Mn15Mo15W15,False,False,6,,True,0.8184919953346252,Bare LLM (claude-sonnet-4-6),BCC,,
+,hea,Hf20Nb20Ti20Zr20Mo20,True,True,5,,True,0.9123283624649048,Bare LLM (claude-sonnet-4-6),BCC,,
+,hea,Co15Cr15Fe15Mn15Ni15Ti15Zr10,False,True,7,,True,0.7746894955635071,Bare LLM (claude-sonnet-4-6),HCP,,
+,hea,Ti25Zr20Hf20Co15Cr10Fe10,False,False,6,,True,0.7144977450370789,Bare LLM (claude-sonnet-4-6),HCP,,
+,hea,Co22Cr18Fe20Mn18Ni22,False,True,5,,True,0.9178279042243958,Bare LLM (deepseek-v4.1-flash),FCC,,
+,hea,Co18Cr12Fe16Mn14Ni20Cu10Al5Ti5,False,False,8,,True,0.8903443217277527,Bare LLM (deepseek-v4.1-flash),FCC,,
+,hea,Co18Cr16Fe18Mn16Ni24Cu8,False,True,6,,True,0.9078884720802307,Bare LLM (deepseek-v4.1-flash),FCC,,
+,hea,Fe22Ni22Co20Cr14Mn14Cu8,False,True,6,,True,0.909226655960083,Bare LLM (deepseek-v4.1-flash),FCC,,
+,hea,Co20Ni22Fe20Cr14Mn14Al5Cu5,False,True,7,,True,0.9059296250343323,Bare LLM (deepseek-v4.1-flash),FCC,,
+,hea,Co18Fe18Ni26Mn16Cr14Cu8,False,True,6,,True,0.9083548188209534,Bare LLM (deepseek-v4.1-flash),FCC,,
+,hea,Ni24Co20Fe18Mn14Cr14V5Cu5,False,True,7,,True,0.9076149463653564,Bare LLM (deepseek-v4.1-flash),FCC,,
+,hea,Ti18Zr18Nb22Hf16Ta16V10,False,True,6,,True,0.9144514203071594,Bare LLM (deepseek-v4.1-flash),BCC,,
+,hea,Mo18Nb18Ta18W16V15Cr15,False,True,6,,True,0.9001932740211487,Bare LLM (deepseek-v4.1-flash),BCC,,
+,hea,Ti16Zr16Hf16Nb18Ta18Mo8V8,False,True,7,,True,0.9190654754638672,Bare LLM (deepseek-v4.1-flash),BCC,,
+,hea,Nb20Ta20Mo20W20V10Cr10,False,True,6,,True,0.91472989320755,Bare LLM (deepseek-v4.1-flash),BCC,,
+,hea,Ti20Zr15Hf15Nb20Ta15Mo10Cr5,False,False,7,,True,0.9143016338348389,Bare LLM (deepseek-v4.1-flash),BCC,,
+,hea,V22Nb18Ta18Mo16W16Cr10,False,True,6,,True,0.9014322757720947,Bare LLM (deepseek-v4.1-flash),BCC,,
+,hea,Ti16Zr14Hf14Nb16Ta14Mo10V8Cr8,False,True,8,,True,0.9046799540519714,Bare LLM (deepseek-v4.1-flash),BCC,,
+,hea,Gd16Tb16Dy17Ho17Er17Tm17,False,False,6,,True,0.9077573418617249,Bare LLM (deepseek-v4.1-flash),HCP,,
+,hea,Y17Gd17Tb16Dy16Ho17Er17,False,False,6,,True,0.8985442519187927,Bare LLM (deepseek-v4.1-flash),HCP,,
+,hea,Gd15Tb15Dy15Ho15Er15Tm15Lu10,False,False,7,,True,0.874521017074585,Bare LLM (deepseek-v4.1-flash),HCP,,
+,hea,Y14Gd14Tb14Dy14Ho14Er15Tm15,False,False,7,,True,0.885837733745575,Bare LLM (deepseek-v4.1-flash),HCP,,
+,hea,Gd14Tb14Dy14Ho14Er14Tm14Lu16,False,False,7,,True,0.8356293439865112,Bare LLM (deepseek-v4.1-flash),HCP,,
+,hea,Y12Gd12Tb12Dy12Ho12Er12Tm12Lu16,False,False,8,,True,0.754524827003479,Bare LLM (deepseek-v4.1-flash),HCP,,
+,hea,Co22Cr19Fe19Mn20Ni20,False,True,5,,True,0.9164273738861084,Bare LLM (deepseek-v4.1-flash),FCC,,
+,hea,Co22Cr18Fe20Ni20Cu20,False,True,5,,True,0.8917612433433533,Bare LLM (deepseek-v4.1-flash),FCC,,
+,hea,Co18Cr18Fe18Mn18Ni18Cu10,False,True,6,,True,0.9033772349357605,Bare LLM (deepseek-v4.1-flash),FCC,,
+,hea,Co20Cr20Fe20Ni20Mn10Cu10,False,True,6,,True,0.905749499797821,Bare LLM (deepseek-v4.1-flash),FCC,,
+,hea,Co18Cr18Fe18Ni18Cu14Mn14,False,True,6,,True,0.89818274974823,Bare LLM (deepseek-v4.1-flash),FCC,,
+,hea,Al5Co19Cr19Fe19Ni19Cu19,True,True,6,,True,0.890128493309021,Bare LLM (deepseek-v4.1-flash),FCC,,
+,hea,Co18Cr18Fe18Ni22Cu12Mn12,False,True,6,,True,0.9019591808319092,Bare LLM (deepseek-v4.1-flash),FCC,,
+,hea,Ti18Zr18Hf18Nb23Ta23,False,True,5,,True,0.920708179473877,Bare LLM (deepseek-v4.1-flash),BCC,,
+,hea,Ti18Zr18Hf18V23Nb23,False,True,5,,True,0.9093461036682129,Bare LLM (deepseek-v4.1-flash),BCC,,
+,hea,Ti18Zr18Hf18Mo23Nb23,False,True,5,,True,0.9143324494361877,Bare LLM (deepseek-v4.1-flash),BCC,,
+,hea,Ti18Zr18Hf18Ta23Mo23,False,True,5,,True,0.9126269817352295,Bare LLM (deepseek-v4.1-flash),BCC,,
+,hea,Cr18Mo18Nb18Ta23W23,False,True,5,,True,0.9032026529312134,Bare LLM (deepseek-v4.1-flash),BCC,,
+,hea,Ti15Zr15Hf15V15Nb15Ta15Mo10,False,True,7,,True,0.9153000116348267,Bare LLM (deepseek-v4.1-flash),BCC,,
+,hea,Ti13Zr13Hf13V13Nb13Ta13Mo11W11,False,True,8,,True,0.8967680931091309,Bare LLM (deepseek-v4.1-flash),BCC,,
+,hea,Gd21Tb21Dy21Ho21Er16,False,True,5,,True,0.9172389507293701,Bare LLM (deepseek-v4.1-flash),HCP,,
+,hea,Gd17Tb17Dy17Ho17Er16Tm16,False,False,6,,True,0.9084826111793518,Bare LLM (deepseek-v4.1-flash),HCP,,
+,hea,Gd15Tb15Dy15Ho15Er15Tm15Lu10,False,False,7,,True,0.874521017074585,Bare LLM (deepseek-v4.1-flash),HCP,,
+,hea,Y21Gd21Tb21Dy21Ho16,False,True,5,,True,0.8912404775619507,Bare LLM (deepseek-v4.1-flash),HCP,,
+,hea,Y17Gd17Tb17Dy17Ho16Er16,False,False,6,,True,0.8987036347389221,Bare LLM (deepseek-v4.1-flash),HCP,,
+,hea,Sc17Y17Gd17Tb17Dy16Ho16,False,False,6,,True,0.7598733305931091,Bare LLM (deepseek-v4.1-flash),HCP,,
+,hea,Co20Cr20Fe20Mn15Ni25,False,True,5,,True,0.9185551404953003,Bare LLM (deepseek-v4.1-flash),FCC,,
+,hea,Co18Cr18Fe18Mn18Ni28,False,True,5,,True,0.9184043407440186,Bare LLM (deepseek-v4.1-flash),FCC,,
+,hea,Co20Cr15Fe20Mn15Ni30,False,True,5,,True,0.9196646809577942,Bare LLM (deepseek-v4.1-flash),FCC,,
+,hea,Co18Cr18Fe18Mn18Ni18Cu10,False,True,6,,True,0.9033772349357605,Bare LLM (deepseek-v4.1-flash),FCC,,
+,hea,Co15Cr15Fe15Mn15Ni25Cu15,False,True,6,,True,0.8966353535652161,Bare LLM (deepseek-v4.1-flash),FCC,,
+,hea,Co16Cr16Fe16Mn16Ni26Cu10,False,True,6,,True,0.904440701007843,Bare LLM (deepseek-v4.1-flash),FCC,,
+,hea,Co20Cr10Fe20Mn20Ni20Cu10,False,True,6,,True,0.9061343669891357,Bare LLM (deepseek-v4.1-flash),FCC,,
+,hea,Co18Cr12Fe18Mn18Ni24Cu10,False,True,6,,True,0.9057430028915405,Bare LLM (deepseek-v4.1-flash),FCC,,
+,hea,Mo18Nb20Ta20V20W22,False,True,5,,True,0.9214935898780823,Bare LLM (deepseek-v4.1-flash),BCC,,
+,hea,Ti18Zr18Hf18Nb23Ta23,False,True,5,,True,0.920708179473877,Bare LLM (deepseek-v4.1-flash),BCC,,
+,hea,Ti22Zr18Hf18V20Nb22,False,True,5,,True,0.9064664244651794,Bare LLM (deepseek-v4.1-flash),BCC,,
+,hea,Mo18Nb22Ta18W22Ti20,False,True,5,,True,0.9033421277999878,Bare LLM (deepseek-v4.1-flash),BCC,,
+,hea,Mo16Nb16Ta16V16W16Cr10Ti5Zr5,False,True,8,,True,0.8968400359153748,Bare LLM (deepseek-v4.1-flash),BCC,,
+,hea,Ti15Zr15Hf15Nb20Ta20V15,False,True,6,,True,0.9162771105766296,Bare LLM (deepseek-v4.1-flash),BCC,,
+,hea,Nb20Ta20Mo20W20V10Ti10,False,True,6,,True,0.9159606099128723,Bare LLM (deepseek-v4.1-flash),BCC,,
+,hea,Nb15Ta15Mo15W15V20Ti20,False,True,6,,True,0.9023957252502441,Bare LLM (deepseek-v4.1-flash),BCC,,
+,hea,Mo22Nb18Ta20Ti20Zr20,False,True,5,,True,0.9118913412094116,Bare LLM (deepseek-v4.1-flash),BCC,,
+,hea,Hf18Nb22Ta20Ti18Zr22,False,True,5,,True,0.9178497195243835,Bare LLM (deepseek-v4.1-flash),BCC,,
+,hea,Gd18Tb20Dy18Ho22Er22,False,True,5,,True,0.9179744720458984,Bare LLM (deepseek-v4.1-flash),HCP,,
+,hea,Gd16Tb16Dy16Ho16Er16Y10Lu10,False,False,7,,True,0.8714283108711243,Bare LLM (deepseek-v4.1-flash),HCP,,
+,hea,Co20Cr20Fe20Ni20Cu20,True,True,5,,True,0.8909112811088562,Bare LLM (deepseek-v4.1-flash),FCC,,
+,hea,Co17Cr17Fe17Mn17Ni16Cu16,True,True,6,,True,0.8938307166099548,Bare LLM (deepseek-v4.1-flash),FCC,,
+,hea,Co17Cr17Fe17Ni17Cu16Pd16,False,False,6,,True,0.8723671436309814,Bare LLM (deepseek-v4.1-flash),FCC,,
+,hea,Co15Cr15Fe15Mn15Ni15Cu12Pd13,False,False,7,,True,0.8638851046562195,Bare LLM (deepseek-v4.1-flash),FCC,,
+,hea,Co14Cr14Fe14Mn14Ni14Cu15Pd15,False,False,7,,True,0.8507110476493835,Bare LLM (deepseek-v4.1-flash),FCC,,
+,hea,Co16Cr16Fe16Ni16Cu16Pd20,False,False,6,,True,0.8484385013580322,Bare LLM (deepseek-v4.1-flash),FCC,,
+,hea,Co15Cr15Fe15Ni15Cu15Pd15Mn10,False,False,7,,True,0.8591340780258179,Bare LLM (deepseek-v4.1-flash),FCC,,
+,hea,Co18Cr18Fe18Ni18Cu18Pd10,False,False,6,,True,0.8860587477684021,Bare LLM (deepseek-v4.1-flash),FCC,,
+,hea,Mo20Nb20Ta20V20W20,True,True,5,,True,0.921846866607666,Bare LLM (deepseek-v4.1-flash),BCC,,
+,hea,Cr20Mo20Nb20Ta20W20,True,True,5,,True,0.8983415365219116,Bare LLM (deepseek-v4.1-flash),BCC,,
+,hea,Ti20Zr20Hf20Nb20Ta20,True,True,5,,True,0.9182193279266357,Bare LLM (deepseek-v4.1-flash),BCC,,
+,hea,Ti20Zr20Hf20V20Nb20,True,True,5,,True,0.903978168964386,Bare LLM (deepseek-v4.1-flash),BCC,,
+,hea,Cr17Mo17Nb17Ta17V16W16,True,True,6,,True,0.8946549892425537,Bare LLM (deepseek-v4.1-flash),BCC,,
+,hea,Ti17Zr17Hf17Nb17Ta16V16,True,True,6,,True,0.9120875000953674,Bare LLM (deepseek-v4.1-flash),BCC,,
+,hea,Ti15Zr15Hf15Nb15Ta15V15Mo10,False,True,7,,True,0.9153000116348267,Bare LLM (deepseek-v4.1-flash),BCC,,
+,hea,Gd20Tb20Dy20Ho20Er20,True,True,5,,True,0.9175156950950623,Bare LLM (deepseek-v4.1-flash),HCP,,
+,hea,Y17Gd17Tb17Dy17Ho16Er16,False,False,6,,True,0.8987036347389221,Bare LLM (deepseek-v4.1-flash),HCP,,
+,hea,Sc17Y17Gd17Tb17Dy16Ho16,False,False,6,,True,0.7598733305931091,Bare LLM (deepseek-v4.1-flash),HCP,,
+,hea,Y15Gd15Tb15Dy15Ho15Er15Lu10,False,False,7,,True,0.8544963002204895,Bare LLM (deepseek-v4.1-flash),HCP,,
+,hea,Y13Gd13Tb13Dy13Ho13Er13Lu12Tm10,False,False,8,,True,0.8188963532447815,Bare LLM (deepseek-v4.1-flash),HCP,,
+,hea,Co21Cr19Fe20Mn20Ni20,False,True,5,,True,0.9165240526199341,Bare LLM (deepseek-v4.1-flash),FCC,,
+,hea,Co18Cr18Fe20Ni22Cu22,False,True,5,,True,0.8874433040618896,Bare LLM (deepseek-v4.1-flash),FCC,,
+,hea,Fe22Co22Ni22Cr17Mn17,True,True,5,,True,0.9185099601745605,Bare LLM (deepseek-v4.1-flash),FCC,,
+,hea,Co18Cr18Fe18Mn18Ni18Cu10,False,True,6,,True,0.9033772349357605,Bare LLM (deepseek-v4.1-flash),FCC,,
+,hea,Co15Cr15Fe20Mn20Ni20Cu10,False,True,6,,True,0.9051066637039185,Bare LLM (deepseek-v4.1-flash),FCC,,
+,hea,Co20Cr20Fe20Mn20Ni10Cu10,False,True,6,,True,0.8978430032730103,Bare LLM (deepseek-v4.1-flash),FCC,,
+,hea,Co18Cr18Fe18Ni18Cu18Mn10,False,True,6,,True,0.8921504020690918,Bare LLM (deepseek-v4.1-flash),FCC,,
+,hea,Mo22Nb18Ta20V18W22,False,True,5,,True,0.9263100624084473,Bare LLM (deepseek-v4.1-flash),BCC,,
+,hea,Mo18Nb22Ta18V22Ti20,False,True,5,,True,0.8984503149986267,Bare LLM (deepseek-v4.1-flash),BCC,,
+,hea,Hf18Nb22Ta18Ti22Zr20,False,True,5,,True,0.9162575006484985,Bare LLM (deepseek-v4.1-flash),BCC,,
+,hea,Mo15Nb15Ta15V15W15Ti15Zr10,False,True,7,,True,0.893502950668335,Bare LLM (deepseek-v4.1-flash),BCC,,
+,hea,Cr22Fe18V20Ti20Al20,False,True,5,,True,0.8045438528060913,Bare LLM (deepseek-v4.1-flash),BCC,,
+,hea,Al25Co20Cr20Fe20Ni15,False,True,5,,True,0.8874466419219971,Bare LLM (deepseek-v4.1-flash),BCC,,
+,hea,Al30Co20Cr20Fe20Ni10,False,True,5,,True,0.8751016855239868,Bare LLM (deepseek-v4.1-flash),BCC,,
+,hea,Mo18Nb18Ta18W18V18Ti10,False,True,6,,True,0.9120951890945435,Bare LLM (deepseek-v4.1-flash),BCC,,
+,hea,Nb22Ta18V20W18Ti22,False,True,5,,True,0.8964278697967529,Bare LLM (deepseek-v4.1-flash),BCC,,
+,hea,Ti22Zr18Hf20Sc20Y20,False,False,5,,True,0.7584375143051147,Bare LLM (deepseek-v4.1-flash),HCP,,
+,hea,Ti20Zr20Hf20Sc20Gd20,False,False,5,,True,0.6780374646186829,Bare LLM (deepseek-v4.1-flash),HCP,,
+,hea,Gd22Tb18Dy20Ho18Er22,False,True,5,,True,0.917246401309967,Bare LLM (deepseek-v4.1-flash),HCP,,
+,hea,Ti18Zr18Hf18Sc18Y18Gd10,False,False,6,,True,0.668134331703186,Bare LLM (deepseek-v4.1-flash),HCP,,
+,hea,Co20Cr20Fe20Mn20Ni20,True,True,5,,True,0.916124701499939,Bare LLM (glm-5),FCC,,
+,hea,Al10Co25Cr20Fe20Ni25,False,True,5,,True,0.9111374020576477,Bare LLM (glm-5),FCC,,
+,hea,Al15Co15Cr15Fe25Ni30,False,True,5,,True,0.9064227938652039,Bare LLM (glm-5),FCC,,
+,hea,Cr20Mo20Nb20Ta20W20,True,True,5,,True,0.8983415365219116,Bare LLM (glm-5),BCC,,
+,hea,Hf25Nb25Ta25Ti25,False,False,4,,True,0.932789146900177,Bare LLM (glm-5),BCC,,
+,hea,Al10Cr30Mo20Ti20V20,False,True,5,,True,0.8626269698143005,Bare LLM (glm-5),BCC,,
+,hea,Al5Co15Cr15Fe35Ni30,False,True,5,,True,0.9173070788383484,Bare LLM (glm-5),FCC,,
+,hea,Co20Cu20Fe20Ni20Zn20,True,True,5,,True,0.8888752460479736,Bare LLM (glm-5),FCC,,
+,hea,Al5Co25Cr25Fe20Ni25,False,True,5,,True,0.9164777398109436,Bare LLM (glm-5),FCC,,
+,hea,Cr20Fe20Mo20Nb20V20,False,False,5,,True,0.6814370155334473,Bare LLM (glm-5),BCC,,
+,hea,Hf20Mo20Ta20Ti20Zr20,True,True,5,,True,0.9123055338859558,Bare LLM (glm-5),BCC,,
+,hea,Al10Cr25Fe25Mo20Ti20,False,True,5,,True,0.7904570698738098,Bare LLM (glm-5),BCC,,
+,hea,Co25Cr25Fe25Ni25,False,False,4,,True,0.9231176972389221,Bare LLM (glm-5),FCC,,
+,hea,Al5Co20Cr20Fe20Mn15Ni20,False,True,6,,True,0.9093104004859924,Bare LLM (glm-5),FCC,,
+,hea,Nb25Ta25Ti25V25,False,False,4,,True,0.8970590233802795,Bare LLM (glm-5),BCC,,
+,hea,Al5Co25Cr20Fe25Mo5Ni20,False,True,6,,True,0.9103118777275085,Bare LLM (glm-5),FCC,,
+,hea,Cr20Fe20Mo20Ta20W20,False,False,5,,True,0.7634710073471069,Bare LLM (glm-5),BCC,,
+,hea,Al10Co20Cr20Fe20Ni30,False,True,5,,True,0.9116387367248535,Bare LLM (glm-5),FCC,,
+,hea,Hf25Mo25Ta25W25,False,False,4,,True,0.8633965253829956,Bare LLM (glm-5),BCC,,
+,hea,Al10Cr20Fe15Mo25Ti30,False,True,5,,True,0.7962720990180969,Bare LLM (glm-5),BCC,,
+,hea,Co20Cr20Fe20Mn20Ni20,True,True,5,,True,0.916124701499939,Bare LLM (glm-5),FCC,,
+,hea,Al15Co15Cr15Fe15Ni15Ti10V15,False,True,7,,True,0.8252871036529541,Bare LLM (glm-5),BCC,,
+,hea,Co25Cr25Fe25Mn25,False,False,4,,True,0.88893723487854,Bare LLM (glm-5),FCC,,
+,hea,Al10Co20Cr20Fe20Ni20Ti10,True,True,6,,True,0.8860325813293457,Bare LLM (glm-5),FCC,,
+,hea,Al20Co20Cr20Fe20Ni20,True,True,5,,True,0.8969751000404358,Bare LLM (glm-5),BCC,,
+,hea,Co20Cr15Fe15Mn15Ni15V10Zn10,False,False,7,,True,0.8690288662910461,Bare LLM (glm-5),FCC,,
+,hea,Al15Mo15Nb15Ta15Ti20V20,False,True,6,,True,0.893130362033844,Bare LLM (glm-5),BCC,,
+,hea,Co20Cr20Fe20Ni20V20,True,True,5,,True,0.8934160470962524,Bare LLM (glm-5),FCC,,
+,hea,Al20Co10Cr10Fe10Mo20Ni10Ti20,False,True,7,,True,0.7867181301116943,Bare LLM (glm-5),BCC,,
+,hea,Co25Fe25Mn25Ni25,False,False,4,,True,0.9229981303215027,Bare LLM (glm-5),FCC,,
+,hea,Al15Cu15Fe15Ni15Ti20V20,False,False,6,,True,0.8053826093673706,Bare LLM (glm-5),BCC,,
+,hea,Co15Cr15Cu15Fe15Mn15Ni15Ti10,False,True,7,,True,0.8677675724029541,Bare LLM (glm-5),FCC,,
+,hea,Cr20Fe20Mn20Ti20V20,True,True,5,,True,0.7825271487236023,Bare LLM (glm-5),BCC,,
+,hea,Co25Cr25Fe25Ni25,False,False,4,,True,0.9231176972389221,Bare LLM (glm-5),FCC,,
+,hea,Al20Co10Cr10Fe10Mo10Nb10Ni10V10W10,False,False,9,,True,0.7974240779876709,Bare LLM (glm-5),BCC,,
+,hea,Co20Cr20Fe20Mo10Ni10W20,False,True,6,,True,0.8684869408607483,Bare LLM (glm-5),FCC,,
+,hea,Al10Co20Cr20Fe20Mn10Ni20,False,True,6,,True,0.9030999541282654,Bare LLM (glm-5),FCC,,
+,hea,Hf20Mo20Nb20Ta20Ti20,True,True,5,,True,0.9267956018447876,Bare LLM (glm-5),BCC,,
+,hea,Co20Cr20Fe20Mn20V20,True,True,5,,True,0.8403699994087219,Bare LLM (glm-5),FCC,,
+,hea,Al10Cr20Fe20Mo20Ti10V20,False,False,6,,True,0.7915419936180115,Bare LLM (glm-5),BCC,,
+,hea,Co20Cr20Fe20Mn20Ni20,True,True,5,,True,0.916124701499939,Bare LLM (glm-5),FCC,,
+,hea,Al10Co25Cr20Fe20Ni25,False,True,5,,True,0.9111374020576477,Bare LLM (glm-5),FCC,,
+,hea,Cr20Mo20Nb20Ta20V20,False,True,5,,True,0.8679344058036804,Bare LLM (glm-5),BCC,,
+,hea,Co25Fe25Ni25Pd25,False,False,4,,True,0.8557940125465393,Bare LLM (glm-5),FCC,,
+,hea,Hf20Mo20Ta20Ti20W20,True,True,5,,True,0.8644235134124756,Bare LLM (glm-5),BCC,,
+,hea,Co20Cr20Fe20Mn20Ni15V5,False,True,6,,True,0.9044161438941956,Bare LLM (glm-5),FCC,,
+,hea,Cr25Mo25Nb25Ta25,False,False,4,,True,0.8818511366844177,Bare LLM (glm-5),BCC,,
+,hea,Al5Co25Cr25Fe25Ni20,False,True,5,,True,0.9156884551048279,Bare LLM (glm-5),FCC,,
+,hea,Mo20Nb20Ta20Ti20V20,True,True,5,,True,0.9008928537368774,Bare LLM (glm-5),BCC,,
+,hea,Co25Cr25Fe25Ni25,False,False,4,,True,0.9231176972389221,Bare LLM (glm-5),FCC,,
+,hea,Al15Cr20Fe20Mo20Ti25,False,True,5,,True,0.7971771955490112,Bare LLM (glm-5),BCC,,
+,hea,Co20Fe20Mn20Ni20Pd20,False,False,5,,True,0.8364495038986206,Bare LLM (glm-5),FCC,,
+,hea,Hf20Mo20Nb20Ta10Ti20V10,False,False,6,,True,0.916577160358429,Bare LLM (glm-5),BCC,,
+,hea,Cr20Fe20Mo20Nb20Ti20,True,True,5,,True,0.7324754595756531,Bare LLM (glm-5),BCC,,
+,hea,Co20Cr15Fe20Mn20Ni20V5,False,True,6,,True,0.9106132388114929,Bare LLM (glm-5),FCC,,
+,hea,Al10Co22.5Cr22.5Fe22.5Ni22.5,True,True,5,,True,0.909544050693512,Bare LLM (glm-5),FCC,,
+,hea,Hf25Mo25Nb25Ta25,False,False,4,,True,0.9233908653259277,Bare LLM (glm-5),BCC,,
+,hea,Co15Cr20Fe20Mn20Ni15V10,False,True,6,,True,0.8889634609222412,Bare LLM (glm-5),FCC,,
+,hea,Al10Cr25Mo25Ti25V15,False,True,5,,True,0.8696708679199219,Bare LLM (glm-5),BCC,,
+,hea,Co20Cr20Fe20Mn10Ni20V10,False,True,6,,True,0.905527651309967,Bare LLM (glm-5),FCC,,
+,hea,Co20Cr20Fe20Mn20Ni20,True,True,5,,True,0.916124701499939,Bare LLM (glm-5),FCC,,
+,hea,Al5Co29Cr29Fe29Ni8,False,True,5,,True,0.9102274179458618,Bare LLM (glm-5),FCC,,
+,hea,Al10Cr20Fe20Mn20Ni20Ti10,False,True,6,,True,0.8396611213684082,Bare LLM (glm-5),BCC,,
+,hea,Co25Cr25Fe25Ni25,False,False,4,,True,0.9231176972389221,Bare LLM (glm-5),FCC,,
+,hea,Al15Cr20Fe20Mo10Ti15V20,False,False,6,,True,0.8060411214828491,Bare LLM (glm-5),BCC,,
+,hea,Co20Cr20Fe20Mn20Ni20,True,True,5,,True,0.916124701499939,Bare LLM (glm-5),FCC,,
+,hea,Al5Co20Cr20Fe20Ni20Ti15,False,True,6,,True,0.8742706179618835,Bare LLM (glm-5),BCC,,
+,hea,Co20Cr25Fe25Mn20Ni10,False,True,5,,True,0.9059450626373291,Bare LLM (glm-5),FCC,,
+,hea,Hf20Mo20Nb20Ta20Ti20,True,True,5,,True,0.9267956018447876,Bare LLM (glm-5),BCC,,
+,hea,Al10Co15Cr15Fe15Mn15Ni15V15,False,True,7,,True,0.8611042499542236,Bare LLM (glm-5),FCC,,
+,hea,Co20Nb20Ta20Ti20V20,False,False,5,,True,0.7620265483856201,Bare LLM (glm-5),BCC,,
+,hea,Co20Cr20Fe20Mn15Ni20V5,False,True,6,,True,0.9107235670089722,Bare LLM (glm-5),FCC,,
+,hea,Al5Co10Cr20Fe20Mn20Ni20V5,False,True,7,,True,0.8950811624526978,Bare LLM (glm-5),FCC,,
+,hea,Cr20Fe20Mo10Nb20Ta20V10,False,False,6,,True,0.6174551844596863,Bare LLM (glm-5),BCC,,
+,hea,Al10Co10Cr20Fe20Mn20Ni20,False,True,6,,True,0.8957491517066956,Bare LLM (glm-5),FCC,,
+,hea,Mo20Nb20Ta20V10W30,False,True,5,,True,0.9302182197570801,Bare LLM (glm-5),BCC,,
+,hea,Al5Cr25Fe25Mn25Ni20,False,True,5,,True,0.8958410024642944,Bare LLM (glm-5),FCC,,
+,hea,Co25Cr25Fe25Ni20Zr5,False,True,5,,True,0.9122191071510315,Bare LLM (glm-5),FCC,,
+,hea,Al15Nb20Ta20Ti20V10Zr15,False,True,6,,True,0.9052871465682983,Bare LLM (glm-5),BCC,,
+,hea,Co20Cr10Cu20Fe20Mn10Ni20,False,True,6,,True,0.8923414349555969,Bare LLM (glm-5),FCC,,
+,hea,Co20Cr20Fe20Mn20Ni20,True,True,5,,True,0.916124701499939,Bare LLM (glm-5),FCC,,
+,hea,Al10Co25Cr20Fe20Ni25,False,True,5,,True,0.9111374020576477,Bare LLM (glm-5),FCC,,
+,hea,Al20Co10Cr20Fe20Ni30,False,True,5,,True,0.8982223272323608,Bare LLM (glm-5),BCC,,
+,hea,Co20Cr20Fe20Ni20V20,True,True,5,,True,0.8934160470962524,Bare LLM (glm-5),FCC,,
+,hea,Al10Co10Cr10Fe10Ni10Ti50,False,True,6,,True,0.7355427742004395,Bare LLM (glm-5),BCC,,
+,hea,Co10Cr10Fe10Mn10Ni10V10W20Zr20,False,False,8,,False,0.395934522151947,Bare LLM (glm-5),BCC,,
+,hea,Hf20Mo20Nb20Ta20W20,True,True,5,,True,0.8982642292976379,Bare LLM (glm-5),BCC,,
+,hea,Co20Cr20Fe20Mo20Ni20,True,True,5,,True,0.8949503302574158,Bare LLM (glm-5),FCC,,
+,hea,Co20Cu20Fe20Mn20Ni20,True,True,5,,True,0.8959493041038513,Bare LLM (glm-5),FCC,,
+,hea,Cr20Mo20Nb20Ta20V20,False,True,5,,True,0.8679344058036804,Bare LLM (glm-5),BCC,,
+,hea,Al10Cr20Fe10Mo20Nb20Ti20,False,False,6,,True,0.8033111095428467,Bare LLM (glm-5),BCC,,
+,hea,Co20Cr15Fe15Mn15Ni15V20,False,True,6,,True,0.872170090675354,Bare LLM (glm-5),FCC,,
+,hea,Al15Co15Cr15Fe15Ni15Ti25,False,True,6,,True,0.8116347789764404,Bare LLM (glm-5),BCC,,
+,hea,Co33Fe33Ni33Zr1,False,False,4,,True,0.9229677319526672,Bare LLM (glm-5),FCC,,
+,hea,Mo25Nb25Ta25W25,False,False,4,,True,0.9323703646659851,Bare LLM (glm-5),BCC,,
+,hea,Co25Cr25Fe25Ni25,False,False,4,,True,0.9231176972389221,Bare LLM (glm-5),FCC,,
+,hea,Al10Cr10Fe10Mn10Ni10Ti10V10W10Zn10,False,False,9,,True,0.6409124135971069,Bare LLM (glm-5),BCC,,
+,hea,Co20Fe20Mn20Ni20Zn20,True,True,5,,True,0.8743441104888916,Bare LLM (glm-5),FCC,,
+,hea,Al20Cr20Fe20Mo20Ti20,True,True,5,,True,0.7985414266586304,Bare LLM (glm-5),BCC,,
+,hea,Cu20Ni20Pd20Pt20Zr20,False,False,5,,False,0.4897958040237427,Bare LLM (glm-5),FCC,,
+,hea,Co20Cr20Fe20Mn20Ni20,True,True,5,,True,0.916124701499939,Bare LLM (gpt-5.4),FCC,,
+,hea,Co18Cr17Fe20Mn22Ni23,False,True,5,,True,0.9175790548324585,Bare LLM (gpt-5.4),FCC,,
+,hea,Co16Cr18Fe18Mn24Ni24,False,True,5,,True,0.9167687892913818,Bare LLM (gpt-5.4),FCC,,
+,hea,Al16Co17Cr17Fe17Ni17Ti16,True,True,6,,True,0.8479810953140259,Bare LLM (gpt-5.4),BCC,,
+,hea,Al18Co16Cr16Fe16Ni18Ti16,False,True,6,,True,0.8467761874198914,Bare LLM (gpt-5.4),BCC,,
+,hea,Al14Co14Cr14Fe14Ni14Ti15V15,True,True,7,,True,0.8047954440116882,Bare LLM (gpt-5.4),BCC,,
+,hea,Al15Cr15Fe14Mo14Ti14V14W14,False,False,7,,True,0.8413379192352295,Bare LLM (gpt-5.4),BCC,,
+,hea,Cr15Fe15Mo14Nb14Ta14Ti14V14,False,False,7,,True,0.7903786301612854,Bare LLM (gpt-5.4),BCC,,
+,hea,Cr14Hf14Nb15Ta15Ti14Zr14V14,True,True,7,,True,0.891966700553894,Bare LLM (gpt-5.4),BCC,,
+,hea,Hf14Mo14Nb14Ta15Ti15V14Zr14,True,True,7,,True,0.9136210680007935,Bare LLM (gpt-5.4),BCC,,
+,hea,Co17Cr16Cu16Fe17Ni17Pd17,False,False,6,,True,0.869605302810669,Bare LLM (gpt-5.4),FCC,,
+,hea,Co14Cr14Cu14Fe15Mn14Ni15Pd14,False,False,7,,True,0.8594666123390198,Bare LLM (gpt-5.4),FCC,,
+,hea,Ag17Au17Cu16Ni17Pd16Pt17,False,False,6,,True,0.9311563372612,Bare LLM (gpt-5.4),FCC,,
+,hea,Co17Ir16Ni17Pd16Pt17Rh17,False,False,6,,True,0.9080628156661987,Bare LLM (gpt-5.4),FCC,,
+,hea,Co14Cr14Fe15Ni15Pd14Pt14Rh14,False,False,7,,True,0.8084508776664734,Bare LLM (gpt-5.4),FCC,,
+,hea,Co14Cr14Fe14Mn15Ni15Pd14Pt14,False,False,7,,True,0.6630022525787354,Bare LLM (gpt-5.4),FCC,,
+,hea,Co20Os20Re20Ru20Tc20,False,False,5,,True,0.5988206267356873,Bare LLM (gpt-5.4),HCP,,
+,hea,Hf17Sc16Ti17Y16Zr17Lu17,False,False,6,,True,0.6341230869293213,Bare LLM (gpt-5.4),HCP,,
+,hea,Dy14Er14Gd14Ho15Tb14Tm14Y15,False,False,7,,True,0.8849166631698608,Bare LLM (gpt-5.4),HCP,,
+,hea,Gd17Tb17Dy16Ho16Y17Er17,False,False,6,,True,0.8987544775009155,Bare LLM (gpt-5.4),HCP,,
+,hea,Co20Cr20Fe20Mn20Ni20,True,True,5,,True,0.916124701499939,Bare LLM (gpt-5.4),FCC,,
+,hea,Co20Cr20Fe20Ni20Pd20,True,True,5,,True,0.8414222598075867,Bare LLM (gpt-5.4),FCC,,
+,hea,Co20Fe20Ni20Cu20Pd20,True,True,5,,True,0.8870196342468262,Bare LLM (gpt-5.4),FCC,,
+,hea,Co20Fe20Ni20Rh20Pd20,False,False,5,,True,0.8752331733703613,Bare LLM (gpt-5.4),FCC,,
+,hea,Al20Cr20Mo20Ti20V20,True,True,5,,True,0.8787345886230469,Bare LLM (gpt-5.4),BCC,,
+,hea,Cr20Hf20Nb20Ta20Ti20,True,True,5,,True,0.8982188701629639,Bare LLM (gpt-5.4),BCC,,
+,hea,Hf20Mo20Nb20Ta20Zr20,True,True,5,,True,0.9193980693817139,Bare LLM (gpt-5.4),BCC,,
+,hea,Cr20Mo20Nb20Ta20V20,False,True,5,,True,0.8679344058036804,Bare LLM (gpt-5.4),BCC,,
+,hea,Co16Cr17Fe17Mn17Ni17Pd16,False,True,6,,True,0.8463878035545349,Bare LLM (gpt-5.4),FCC,,
+,hea,Co16Fe17Ni17Rh17Pd17Pt16,False,True,6,,True,0.8944947123527527,Bare LLM (gpt-5.4),FCC,,
+,hea,Cr14Hf14Mo15Nb15Ta14Ti14V14Zr14,True,True,8,,True,0.8878078460693359,Bare LLM (gpt-5.4),BCC,,
+,hea,Al14Cr14Mo14Nb15Ti14V15Zr14Y14,False,False,8,,True,0.612561821937561,Bare LLM (gpt-5.4),BCC,,
+,hea,Co14Cr14Fe14Mn15Ni14Pd14Pt15Cu14,False,False,8,,True,0.7141091823577881,Bare LLM (gpt-5.4),FCC,,
+,hea,Co14Fe14Ni14Rh15Pd14Pt15Cu14Ag14,False,False,8,,True,0.9142459630966187,Bare LLM (gpt-5.4),FCC,,
+,hea,Gd20Ho20Tb20Y20Yb20,False,False,5,,False,0.45625850558280945,Bare LLM (gpt-5.4),HCP,,
+,hea,Dy20Gd20Ho20Tb20Y20,True,True,5,,True,0.8932279348373413,Bare LLM (gpt-5.4),HCP,,
+,hea,Dy16Er17Gd17Ho17Tb17Y16,False,False,6,,True,0.9004552364349365,Bare LLM (gpt-5.4),HCP,,
+,hea,Er14Gd14Ho14Lu15Tb14Tm15Y14Yb14,False,False,8,,False,0.42000916600227356,Bare LLM (gpt-5.4),HCP,,
+,hea,Co17Cr17Fe16Ni17Pd16Pt17,False,False,6,,True,0.759337842464447,Bare LLM (gpt-5.4),FCC,,
+,hea,Cr17Mo16Nb17Ta17Ti16V17,False,True,6,,True,0.8811198472976685,Bare LLM (gpt-5.4),BCC,,
+,hea,Co20Cr20Fe20Mn20Ni20,True,True,5,,True,0.916124701499939,Bare LLM (gpt-5.4),FCC,,
+,hea,Co20Cr20Fe20Ni20Pd20,True,True,5,,True,0.8414222598075867,Bare LLM (gpt-5.4),FCC,,
+,hea,Co20Fe20Ni20Cu20Pd20,True,True,5,,True,0.8870196342468262,Bare LLM (gpt-5.4),FCC,,
+,hea,Co20Fe20Ni20Rh20Pd20,False,False,5,,True,0.8752331733703613,Bare LLM (gpt-5.4),FCC,,
+,hea,Al20Cr20Fe20Ni20Ti20,True,True,5,,True,0.8207271695137024,Bare LLM (gpt-5.4),BCC,,
+,hea,Al20Cr20Mo20Ti20V20,True,True,5,,True,0.8787345886230469,Bare LLM (gpt-5.4),BCC,,
+,hea,Cr20Mo20Nb20Ta20V20,False,True,5,,True,0.8679344058036804,Bare LLM (gpt-5.4),BCC,,
+,hea,Hf20Nb20Ta20Ti20Zr20,True,True,5,,True,0.9182193279266357,Bare LLM (gpt-5.4),BCC,,
+,hea,Mo20Nb20Ta20Ti20W20,True,True,5,,True,0.9037020802497864,Bare LLM (gpt-5.4),BCC,,
+,hea,Cr20Nb20Ta20Ti20V20,True,True,5,,True,0.8749463558197021,Bare LLM (gpt-5.4),BCC,,
+,hea,Co25Cr15Fe20Mn20Ni20,False,True,5,,True,0.917632520198822,Bare LLM (gpt-5.4),FCC,,
+,hea,Co15Cr15Fe20Mn25Ni25,False,True,5,,True,0.9184609055519104,Bare LLM (gpt-5.4),FCC,,
+,hea,Al15Co20Cr20Fe20Ni25,False,True,5,,True,0.9049314260482788,Bare LLM (gpt-5.4),BCC,,
+,hea,Al15Cr20Fe20Ni25Ti20,False,True,5,,True,0.8265290260314941,Bare LLM (gpt-5.4),BCC,,
+,hea,Hf15Nb20Ta20Ti25Zr20,False,True,5,,True,0.9136722683906555,Bare LLM (gpt-5.4),BCC,,
+,hea,Nb15Ta20Ti25V20Zr20,False,True,5,,True,0.9036615490913391,Bare LLM (gpt-5.4),BCC,,
+,hea,Co15Cr15Fe15Mn15Ni20Pd20,False,True,6,,True,0.8055969476699829,Bare LLM (gpt-5.4),FCC,,
+,hea,Co15Fe15Ni20Rh15Pd20Pt15,False,True,6,,True,0.8904146552085876,Bare LLM (gpt-5.4),FCC,,
+,hea,Cr15Mo15Nb15Ta20Ti20V15,False,True,6,,True,0.886881947517395,Bare LLM (gpt-5.4),BCC,,
+,hea,Hf15Mo10Nb15Ta15Ti20W10Zr15,False,False,7,,True,0.9127477407455444,Bare LLM (gpt-5.4),BCC,,
+,hea,Co20Cr20Fe20Mn20Ni20,True,True,5,,True,0.916124701499939,Bare LLM (gpt-5.4),FCC,,
+,hea,Co20Fe20Ni20Pd20Pt20,True,True,5,,True,0.8748428821563721,Bare LLM (gpt-5.4),FCC,,
+,hea,Co20Cr20Fe20Ni20Pd20,True,True,5,,True,0.8414222598075867,Bare LLM (gpt-5.4),FCC,,
+,hea,Co16Cr17Fe17Mn17Ni17Cu16,True,True,6,,True,0.8941083550453186,Bare LLM (gpt-5.4),FCC,,
+,hea,Co16Fe17Ni17Cu16Pd17Pt17,False,False,6,,True,0.8870320320129395,Bare LLM (gpt-5.4),FCC,,
+,hea,Cr20Mo20Nb20Ta20V20,False,True,5,,True,0.8679344058036804,Bare LLM (gpt-5.4),BCC,,
+,hea,Hf20Nb20Ta20Ti20Zr20,True,True,5,,True,0.9182193279266357,Bare LLM (gpt-5.4),BCC,,
+,hea,Mo20Nb20Ta20Ti20V20,True,True,5,,True,0.9008928537368774,Bare LLM (gpt-5.4),BCC,,
+,hea,Cr17Hf16Mo17Nb17Ta17V16,False,False,6,,True,0.8918054103851318,Bare LLM (gpt-5.4),BCC,,
+,hea,Hf16Mo17Nb17Ta17Ti16Zr17,True,True,6,,True,0.9214573502540588,Bare LLM (gpt-5.4),BCC,,
+,hea,Mo14Nb14Ta14Ti15V14W15Zr14,True,True,7,,True,0.8872249126434326,Bare LLM (gpt-5.4),BCC,,
+,hea,Cr14Mo14Nb14Ta15Ti14V14W15,False,False,7,,True,0.8901906609535217,Bare LLM (gpt-5.4),BCC,,
+,hea,Hf14Mo14Nb15Ta14Ti14V14Zr15,True,True,7,,True,0.9134835004806519,Bare LLM (gpt-5.4),BCC,,
+,hea,Co14Cr14Fe14Mn15Ni14Pd14Pt15,False,False,7,,True,0.6494494080543518,Bare LLM (gpt-5.4),FCC,,
+,hea,Co14Cu14Fe14Ni15Pd14Pt14Rh15,False,False,7,,True,0.8979785442352295,Bare LLM (gpt-5.4),FCC,,
+,hea,Ir20Os20Re20Rh20Ru20,True,True,5,,True,0.9061306118965149,Bare LLM (gpt-5.4),HCP,,
+,hea,Co20Os20Re20Ru20Tc20,False,False,5,,True,0.5988206267356873,Bare LLM (gpt-5.4),HCP,,
+,hea,Co16Os17Re17Ru17Rh16Ir17,False,False,6,,True,0.8963211178779602,Bare LLM (gpt-5.4),HCP,,
+,hea,Hf16Sc17Ti17Y16Zr17Gd17,False,False,6,,True,0.6116756200790405,Bare LLM (gpt-5.4),HCP,,
+,hea,Dy20Gd20Ho20Tb20Y20,True,True,5,,True,0.8932279348373413,Bare LLM (gpt-5.4),HCP,,
+,hea,Co20Cr20Fe20Mn20Ni20,True,True,5,,True,0.916124701499939,Bare LLM (gpt-5.4),FCC,,
+,hea,Co20Cr20Fe20Ni20Pd20,True,True,5,,True,0.8414222598075867,Bare LLM (gpt-5.4),FCC,,
+,hea,Co20Cr20Fe20Ni20Pt20,True,True,5,,True,0.8231971263885498,Bare LLM (gpt-5.4),FCC,,
+,hea,Co20Fe20Mn20Ni20Cu20,True,True,5,,True,0.8959493041038513,Bare LLM (gpt-5.4),FCC,,
+,hea,Co20Fe20Ni20Pd20Pt20,True,True,5,,True,0.8748428821563721,Bare LLM (gpt-5.4),FCC,,
+,hea,Co17Cr17Fe17Mn16Ni16Pd17,False,True,6,,True,0.8380669355392456,Bare LLM (gpt-5.4),FCC,,
+,hea,Co17Cr17Fe17Ni16Pd16Pt17,False,False,6,,True,0.7521986961364746,Bare LLM (gpt-5.4),FCC,,
+,hea,Co15Cr15Fe15Mn14Ni14Pd13Pt14,False,False,7,,True,0.664038896560669,Bare LLM (gpt-5.4),FCC,,
+,hea,Co15Fe15Mn14Ni14Cu14Pd14Pt14,False,False,7,,True,0.8136532306671143,Bare LLM (gpt-5.4),FCC,,
+,hea,Cr20Mo20Nb20Ta20V20,False,True,5,,True,0.8679344058036804,Bare LLM (gpt-5.4),BCC,,
+,hea,Cr20Mo20Nb20Ti20V20,True,True,5,,True,0.8750563263893127,Bare LLM (gpt-5.4),BCC,,
+,hea,Hf20Nb20Ta20Ti20Zr20,True,True,5,,True,0.9182193279266357,Bare LLM (gpt-5.4),BCC,,
+,hea,Mo20Nb20Ta20V20W20,True,True,5,,True,0.921846866607666,Bare LLM (gpt-5.4),BCC,,
+,hea,Cr17Mo17Nb17Ta16V16W17,True,True,6,,True,0.89505934715271,Bare LLM (gpt-5.4),BCC,,
+,hea,Hf17Mo17Nb17Ta16Ti16Zr17,True,True,6,,True,0.921273410320282,Bare LLM (gpt-5.4),BCC,,
+,hea,Cr15Mo15Nb14Ta14Ti14V14W14,False,False,7,,True,0.8887388110160828,Bare LLM (gpt-5.4),BCC,,
+,hea,Hf15Mo14Nb14Ta14Ti14V14Zr15,True,True,7,,True,0.9141013622283936,Bare LLM (gpt-5.4),BCC,,
+,hea,Co18Os16Re16Ru18Tc16Ti16,False,False,6,,False,0.33735138177871704,Bare LLM (gpt-5.4),HCP,,
+,hea,Hf17Mg16Sc17Ti17Y16Zr17,False,False,6,,True,0.5777526497840881,Bare LLM (gpt-5.4),HCP,,
+,hea,Co20Cr20Fe20Mn20Ni20,True,True,5,,True,0.916124701499939,Bare LLM (kimi-k2.5),FCC,,
+,hea,Al10Co20Cr20Fe20Ni30,False,True,5,,True,0.9116387367248535,Bare LLM (kimi-k2.5),FCC,,
+,hea,Co15Cr15Fe20Mn25Ni25,False,True,5,,True,0.9184609055519104,Bare LLM (kimi-k2.5),FCC,,
+,hea,Co20Cr15Fe25Mn20Ni20,False,True,5,,True,0.9181966185569763,Bare LLM (kimi-k2.5),FCC,,
+,hea,Al5Co20Cr20Fe25Mn15Ni15,False,True,6,,True,0.9075824022293091,Bare LLM (kimi-k2.5),FCC,,
+,hea,Cr20Fe20Mn20Ni20Co20,True,True,5,,True,0.916124701499939,Bare LLM (kimi-k2.5),FCC,,
+,hea,Al15Co25Cr20Fe20Ni20,False,True,5,,True,0.9039223194122314,Bare LLM (kimi-k2.5),FCC,,
+,hea,Co20Cr20Fe20Ni20Ti20,True,True,5,,True,0.8552929162979126,Bare LLM (kimi-k2.5),FCC,,
+,hea,Al10Cr20Fe20Mn20Ni30,False,True,5,,True,0.8990589380264282,Bare LLM (kimi-k2.5),FCC,,
+,hea,Co15Cr25Fe20Mn20Ni20,False,True,5,,True,0.9130115509033203,Bare LLM (kimi-k2.5),FCC,,
+,hea,Al20Ti20V20Cr20Ni20,True,True,5,,True,0.8185319304466248,Bare LLM (kimi-k2.5),BCC,,
+,hea,Al10Ti15V25Cr20Fe15Mo15,False,False,6,,True,0.8017392158508301,Bare LLM (kimi-k2.5),BCC,,
+,hea,Al15Ti20Nb20Ta20V25,False,True,5,,True,0.8956748843193054,Bare LLM (kimi-k2.5),BCC,,
+,hea,Al20Cr20Mo20Nb20Ti20,True,True,5,,True,0.8578221201896667,Bare LLM (kimi-k2.5),BCC,,
+,hea,Al10V20Cr20Mo20W20Nb10,False,True,6,,True,0.867877721786499,Bare LLM (kimi-k2.5),BCC,,
+,hea,Ti20Zr20Hf20Nb20Ta20,True,True,5,,True,0.9182193279266357,Bare LLM (kimi-k2.5),BCC,,
+,hea,Al20Ti20V20Nb20Ta20,True,True,5,,True,0.9041661024093628,Bare LLM (kimi-k2.5),BCC,,
+,hea,Co20Fe20Ni20Ti20Al20,True,True,5,,True,0.8376458883285522,Bare LLM (kimi-k2.5),BCC,,
+,hea,Al15Cr15Fe15Mn15Ni20Ti20,False,True,6,,True,0.8005463480949402,Bare LLM (kimi-k2.5),BCC,,
+,hea,Re20W20Mo20Ta20Ti20,False,False,5,,True,0.8082469701766968,Bare LLM (kimi-k2.5),BCC,,
+,hea,Co20Cr20Fe20Mn20Ni20,True,True,5,,True,0.916124701499939,Bare LLM (kimi-k2.5),FCC,,
+,hea,Al10Co20Cr20Fe20Ni20Cu10,True,True,6,,True,0.8995538353919983,Bare LLM (kimi-k2.5),FCC,,
+,hea,Co15Cr15Fe15Mn15Ni15Mo15Ti10,False,False,7,,True,0.8316907286643982,Bare LLM (kimi-k2.5),FCC,,
+,hea,Ti20Zr20Hf20Nb20Ta20,True,True,5,,True,0.9182193279266357,Bare LLM (kimi-k2.5),BCC,,
+,hea,V20Nb20Mo20Ta20W20,True,True,5,,True,0.921846866607666,Bare LLM (kimi-k2.5),BCC,,
+,hea,Cr20Mn20Fe20Co20Ni20,True,True,5,,True,0.916124701499939,Bare LLM (kimi-k2.5),FCC,,
+,hea,Al15Co15Cr15Fe15Ni15Mo15Ti10,False,True,7,,True,0.8395061492919922,Bare LLM (kimi-k2.5),FCC,,
+,hea,Nb20Ta20Mo20W20Ti20,True,True,5,,True,0.9037020802497864,Bare LLM (kimi-k2.5),BCC,,
+,hea,Co20Ni20Cu20Zn20Mn20,False,False,5,,True,0.8796145915985107,Bare LLM (kimi-k2.5),FCC,,
+,hea,Ti15Zr15Hf15Nb15Ta15V15V15Mo10,False,True,7,,True,0.9063579440116882,Bare LLM (kimi-k2.5),BCC,,
+,hea,Fe20Co20Ni20Cr20Mo20,True,True,5,,True,0.8949503302574158,Bare LLM (kimi-k2.5),FCC,,
+,hea,Al10Ti10V10Nb10Ta10Cr10Mo20W20,False,False,8,,True,0.8934105038642883,Bare LLM (kimi-k2.5),BCC,,
+,hea,Cu20Ni20Co20Fe20Mn20,True,True,5,,True,0.8959493041038513,Bare LLM (kimi-k2.5),FCC,,
+,hea,Re20W20Mo20Ta20Nb20,True,True,5,,True,0.8892396688461304,Bare LLM (kimi-k2.5),BCC,,
+,hea,Co20Cr20Fe20Ni20Cu20,True,True,5,,True,0.8909112811088562,Bare LLM (kimi-k2.5),FCC,,
+,hea,Ti20V20Cr20Mn20Fe20,True,True,5,,True,0.7825270891189575,Bare LLM (kimi-k2.5),BCC,,
+,hea,Zr20Hf20Nb20Ta20Mo20,True,True,5,,True,0.9193980693817139,Bare LLM (kimi-k2.5),BCC,,
+,hea,Ni20Cu20Co20Fe20Cr20,True,True,5,,True,0.8909112811088562,Bare LLM (kimi-k2.5),FCC,,
+,hea,Al20Co20Fe20Ni20Cu20,True,True,5,,True,0.8705554008483887,Bare LLM (kimi-k2.5),FCC,,
+,hea,V10Cr10Mn10Fe10Co10Ni10Cu10Ti20V20,False,True,8,,True,0.759694516658783,Bare LLM (kimi-k2.5),FCC,,
+,hea,Co20Cr20Fe20Mn20Ni20,True,True,5,,True,0.916124701499939,Bare LLM (kimi-k2.5),FCC,,
+,hea,Al15Co20Cr20Fe20Ni25,False,True,5,,True,0.9049314260482788,Bare LLM (kimi-k2.5),BCC,,
+,hea,Co15Cr15Fe25Mn20Ni25,False,True,5,,True,0.9197640419006348,Bare LLM (kimi-k2.5),FCC,,
+,hea,Al20Co20Cr15Fe25Ni20,False,True,5,,True,0.8981029391288757,Bare LLM (kimi-k2.5),BCC,,
+,hea,Co20Cr25Fe20Mn15Ni20,False,True,5,,True,0.9160120487213135,Bare LLM (kimi-k2.5),FCC,,
+,hea,Al10Co25Cr20Fe25Ni20,False,True,5,,True,0.9093250036239624,Bare LLM (kimi-k2.5),BCC,,
+,hea,Co18Cr18Fe22Mn22Ni20,False,True,5,,True,0.9164409041404724,Bare LLM (kimi-k2.5),FCC,,
+,hea,Al15Co25Cr20Fe20Ni20,False,True,5,,True,0.9039223194122314,Bare LLM (kimi-k2.5),BCC,,
+,hea,Co20Cr20Fe18Mn22Ni20,False,True,5,,True,0.9152410626411438,Bare LLM (kimi-k2.5),FCC,,
+,hea,Al20Co15Cr25Fe20Ni20,False,True,5,,True,0.8928001523017883,Bare LLM (kimi-k2.5),BCC,,
+,hea,Co22Cr18Fe20Mn20Ni20,False,True,5,,True,0.9168646931648254,Bare LLM (kimi-k2.5),FCC,,
+,hea,Al12Co22Cr22Fe22Ni22,True,True,5,,True,0.9069132804870605,Bare LLM (kimi-k2.5),BCC,,
+,hea,Co20Cr20Fe20Mn18Ni22,False,True,5,,True,0.9173006415367126,Bare LLM (kimi-k2.5),FCC,,
+,hea,Al18Co20Cr20Fe22Ni20,False,True,5,,True,0.8990172743797302,Bare LLM (kimi-k2.5),BCC,,
+,hea,Co20Cr22Fe18Mn20Ni20,False,True,5,,True,0.9150639176368713,Bare LLM (kimi-k2.5),FCC,,
+,hea,Al20Co20Cr18Fe22Ni20,False,True,5,,True,0.8975257277488708,Bare LLM (kimi-k2.5),BCC,,
+,hea,V15Co20Cr20Fe20Mn15Ni10,False,True,6,,True,0.8788983821868896,Bare LLM (kimi-k2.5),BCC,,
+,hea,Mo10Co20Cr20Fe25Mn15Ni10,False,True,6,,True,0.8889784812927246,Bare LLM (kimi-k2.5),BCC,,
+,hea,V10Co15Cr25Fe20Mn15Ni15,False,True,6,,True,0.8891990780830383,Bare LLM (kimi-k2.5),BCC,,
+,hea,Ti10Co20Cr20Fe20Mn15Ni15,False,True,6,,True,0.8848838806152344,Bare LLM (kimi-k2.5),HCP,,
+,hea,Co20Cr20Fe20Mn20Ni20,True,True,5,,True,0.916124701499939,Bare LLM (kimi-k2.5),FCC,,
+,hea,Al10Co20Cr20Fe20Ni30,False,True,5,,True,0.9116387367248535,Bare LLM (kimi-k2.5),FCC,,
+,hea,Co15Cr15Fe25Mn20Ni25,False,True,5,,True,0.9197640419006348,Bare LLM (kimi-k2.5),FCC,,
+,hea,Cr20Fe20Mn20Ni20Mo20,True,True,5,,True,0.8341005444526672,Bare LLM (kimi-k2.5),FCC,,
+,hea,Co25Cr25Fe25Ni25,False,False,4,,True,0.9231176972389221,Bare LLM (kimi-k2.5),FCC,,
+,hea,Al15Co15Cr20Fe25Ni25,False,True,5,,True,0.9033905863761902,Bare LLM (kimi-k2.5),FCC,,
+,hea,Cr20Fe20Mn20Ni20Cu20,True,True,5,,True,0.8856818675994873,Bare LLM (kimi-k2.5),FCC,,
+,hea,Co20Cr25Fe25Ni30,False,False,4,,True,0.9232417345046997,Bare LLM (kimi-k2.5),FCC,,
+,hea,Al10Cr20Fe30Mn20Ni20,False,True,5,,True,0.8934715986251831,Bare LLM (kimi-k2.5),FCC,,
+,hea,Co20Fe30Mn20Ni20V10,False,True,5,,True,0.9098362922668457,Bare LLM (kimi-k2.5),FCC,,
+,hea,Al20Cr20Fe20Mo20Ti20,True,True,5,,True,0.7985414862632751,Bare LLM (kimi-k2.5),BCC,,
+,hea,Al20Cr20Fe20Nb20Ti20,True,True,5,,True,0.7024475932121277,Bare LLM (kimi-k2.5),BCC,,
+,hea,Al15Cr25Fe25Mo15Ti20,False,True,5,,True,0.7912167906761169,Bare LLM (kimi-k2.5),BCC,,
+,hea,Al20Cr20Fe20Ta20Ti20,False,False,5,,True,0.651053786277771,Bare LLM (kimi-k2.5),BCC,,
+,hea,Al20Cr20Mo20Nb20Ti20,True,True,5,,True,0.8578221201896667,Bare LLM (kimi-k2.5),BCC,,
+,hea,Al20Fe25Mo25Ti15V15,False,False,5,,True,0.7231442928314209,Bare LLM (kimi-k2.5),BCC,,
+,hea,Al25Cr30Fe20Mo15Ti10,False,True,5,,True,0.7998915314674377,Bare LLM (kimi-k2.5),BCC,,
+,hea,Al20Cr20Fe20Hf20Ti20,False,False,5,,True,0.557528018951416,Bare LLM (kimi-k2.5),BCC,,
+,hea,Al15Cr20Fe20Nb20Ti25,False,True,5,,True,0.7235462665557861,Bare LLM (kimi-k2.5),BCC,,
+,hea,Al20Cr25Mo20Ti25V10,False,True,5,,True,0.8670678734779358,Bare LLM (kimi-k2.5),BCC,,
+,hea,Co20Cr20Fe20Mn20Ni20,True,True,5,,True,0.916124701499939,Bare LLM (kimi-k2.5),FCC,,
+,hea,Co18Cr18Fe18Mn18Ni18Ti10,True,True,6,,True,0.8843100070953369,Bare LLM (kimi-k2.5),FCC,,
+,hea,Co15Cr15Fe15Mn15Ni15Al15V10,False,True,7,,True,0.8652559518814087,Bare LLM (kimi-k2.5),FCC,,
+,hea,Cr20Fe20Mn20Ni20Cu20,True,True,5,,True,0.8856818675994873,Bare LLM (kimi-k2.5),FCC,,
+,hea,Co20Cr20Fe20Ni20Cu20,True,True,5,,True,0.8909112811088562,Bare LLM (kimi-k2.5),FCC,,
+,hea,Fe20Mn20Co20Ni20Pd20,False,False,5,,True,0.8364494442939758,Bare LLM (kimi-k2.5),FCC,,
+,hea,Co18Cr18Fe18Ni18Cu18Mo10,False,True,6,,True,0.8858585953712463,Bare LLM (kimi-k2.5),FCC,,
+,hea,Cr16Mn16Fe16Co16Ni16Cu16V8,False,True,7,,True,0.8832882642745972,Bare LLM (kimi-k2.5),FCC,,
+,hea,Al20Cr20Fe20Mn20Ni20,True,True,5,,True,0.867734432220459,Bare LLM (kimi-k2.5),BCC,,
+,hea,Ti20V20Cr20Mn20Fe20,True,True,5,,True,0.7825270891189575,Bare LLM (kimi-k2.5),BCC,,
+,hea,Al18Cr18Fe18Mn18Ti18Mo10,False,False,6,,True,0.748188316822052,Bare LLM (kimi-k2.5),BCC,,
+,hea,Ti15V15Cr15Mn15Fe15Mo15Ni10,False,False,7,,True,0.7389024496078491,Bare LLM (kimi-k2.5),BCC,,
+,hea,Nb20Mo20Ta20W20V20,True,True,5,,True,0.9218467473983765,Bare LLM (kimi-k2.5),BCC,,
+,hea,Al20Ti20V20Cr20Nb20,True,True,5,,True,0.8836459517478943,Bare LLM (kimi-k2.5),BCC,,
+,hea,W18Mo18Ta18Nb18V18Ti10,False,True,6,,True,0.9120951890945435,Bare LLM (kimi-k2.5),BCC,,
+,hea,Al18Ti18V18Cr18Fe18Nb10,False,False,6,,True,0.791382908821106,Bare LLM (kimi-k2.5),BCC,,
+,hea,Re20Os20Ru20Ir20Rh20,True,True,5,,True,0.9061306715011597,Bare LLM (kimi-k2.5),HCP,,
+,hea,Ti20Zr20Hf20Re20Ru20,False,False,5,,False,0.33097684383392334,Bare LLM (kimi-k2.5),HCP,,
+,hea,Co20Re20Os20Ru20Rh20,False,False,5,,True,0.8447482585906982,Bare LLM (kimi-k2.5),HCP,,
+,hea,Ti18Zr18Hf18Re18Ru18Os10,False,False,6,,False,0.14042159914970398,Bare LLM (kimi-k2.5),HCP,,
+,hea,Al14Co16Cr6Mn18Nb8Ta6V32,False,False,7,,True,0.5995088815689087,Entrópico,,,
+,hea,Al32Co6Cu6Mn26Nb10Ti6W6Zr8,False,False,8,,False,0.18810386955738068,Entrópico,,,
+,hea,Cr10Fe26Mn14Nb34W16,False,False,5,,False,0.4087619483470917,Entrópico,,,
+,hea,Co8Cu22Hf24Ni6Ta24W16,False,False,6,,False,0.02423868142068386,Entrópico,,,
+,hea,Hf26Mn12Mo12Nb14Ta30Zr6,False,False,6,,True,0.8878277540206909,Entrópico,,,
+,hea,Co26Fe10Hf24Mo6Nb8Ni26,False,False,6,,True,0.5797634124755859,Entrópico,,,
+,hea,Al8Cr30Hf22Mn24Mo8V8,False,False,6,,True,0.7054404616355896,Entrópico,,,
+,hea,Co18Fe28Mo6Ni6Ta28W8Zr6,False,False,7,,False,0.21545268595218658,Entrópico,,,
+,hea,Al8Hf24Mn8Mo22Ta6Ti12Zr20,False,False,7,,True,0.8531143665313721,Entrópico,,,
+,hea,Co12Cu18Mn14Mo28Ti14V14,False,False,6,,False,0.21496747434139252,Entrópico,,,
+,hea,Cu6Fe6Hf10Mn10Nb10Ta16Ti8W34,False,False,8,,True,0.5287386178970337,Entrópico,,,
+,hea,Al20Cr34Fe10Mn6Nb22Zr8,False,False,6,,True,0.6636689901351929,Entrópico,,,
+,hea,Mn10Nb8Ni16Ta16Ti16V6W12Zr16,False,False,8,,False,0.44020476937294006,Entrópico,,,
+,hea,Al8Co6Cr16Hf34Mo8Ni28,False,False,6,,True,0.643445611000061,Entrópico,,,
+,hea,Co10Cu28Mn18Ni20W24,False,False,5,,True,0.5622748732566833,Entrópico,,,
+,hea,Co6Fe6Mo16Ta10Ti20V28W6Zr8,False,False,8,,True,0.836986243724823,Entrópico,,,
+,hea,Al34Cr10Hf16Nb6Ti28Zr6,False,False,6,,True,0.879953920841217,Entrópico,,,
+,hea,Cr12Cu12Hf18Nb10Ni14Ta18Zr16,False,False,7,,False,0.31502440571784973,Entrópico,,,
+,hea,Al16Hf20Mo12Nb12Ta28Ti12,False,False,6,,True,0.9098289608955383,Entrópico,,,
+,hea,Co10Cu10Hf14Ni8Ta24Ti18V10Zr6,False,False,8,,False,0.4864349365234375,Entrópico,,,
+,hea,Co10Cu8Hf14Mn14Ta6Ti22W20Zr6,False,False,8,,False,0.2522928714752197,Entrópico,,,
+,hea,Al18Cr18Hf18Nb6Ta14Ti10V6Zr10,False,False,8,,True,0.8278530836105347,Entrópico,,,
+,hea,Al16Cu22Fe12V18W14Zr18,False,False,6,,False,0.1813507080078125,Entrópico,,,
+,hea,Al32Hf20Mo22Ni14Ta6Ti6,False,False,6,,False,0.14633864164352417,Entrópico,,,
+,hea,Al18Co20Hf6Mo22Nb6Ni8Ti8W12,False,False,8,,True,0.6165753602981567,Entrópico,,,
+,hea,Fe32Mo12Nb18Ti12V12Zr14,False,False,6,,True,0.5485618710517883,Entrópico,,,
+,hea,Co14Hf18Mn6Mo16W32Zr14,False,False,6,,True,0.5368553996086121,Entrópico,,,
+,hea,Cr26Ta24Ti10V14Zr26,False,True,5,,True,0.838234543800354,Entrópico,,,
+,hea,Co16Cr16Cu16Mn10Mo8Ni12Ti8Zr14,False,False,8,,True,0.6352101564407349,Entrópico,,,
+,hea,Al16Co22Hf6Mo10Nb12Ti22V12,False,False,7,,True,0.5952311158180237,Entrópico,,,
+,hea,Co14Cu22Ti8V34Zr22,False,False,5,,True,0.595166027545929,Entrópico,,,
+,hea,Cr22Fe26Mn14Ta10V12W10Zr6,False,False,7,,True,0.6581059098243713,Entrópico,,,
+,hea,Al18Cr10Fe26Ti12V34,False,True,5,,True,0.7824075222015381,Entrópico,,,
+,hea,Co6Cu12Fe28Mo12Ni10Ti24Zr8,False,False,7,,True,0.7244679927825928,Entrópico,,,
+,hea,Co14Cr10Cu20Nb24Ti32,False,False,5,,True,0.6080006957054138,Entrópico,,,
+,hea,Cr12Cu16Fe6Mo12Nb6V14Zr34,False,False,7,,False,0.37558960914611816,Entrópico,,,
+,hea,Co30Cu24Mn12Mo14Nb10W10,False,False,6,,False,0.12386319786310196,Entrópico,,,
+,hea,Cr22Cu18Hf6Ta10Ti10V34,False,False,6,,True,0.6666629314422607,Entrópico,,,
+,hea,Al12Co12Cr20Mn10Nb6Ta20Zr20,False,False,7,,False,0.43250811100006104,Entrópico,,,
+,hea,Al18Fe12Hf6Mo22Ta14Zr28,False,False,6,,False,0.2937587797641754,Entrópico,,,
+,hea,Al32Co10Fe12Hf14Mn6Mo26,False,False,6,,False,0.1822117269039154,Entrópico,,,
+,hea,Al6Co12Cr14Mn22Ni10Ti8W28,False,False,7,,True,0.6912380456924438,Entrópico,,,
+,hea,Al20Cr14Fe12Hf10Mo18Ta6Ti14V6,False,False,8,,True,0.7161008715629578,Entrópico,,,
+,hea,Al8Co16Cr28Hf6Ta28W14,False,False,6,,True,0.6710298657417297,Entrópico,,,
+,hea,Al8Co26Fe18Mo8Nb28Zr12,False,False,6,,False,0.35325008630752563,Entrópico,,,
+,hea,Co20Cu14Fe6Mo20Ta12Ti6V22,False,False,7,,False,0.35521161556243896,Entrópico,,,
+,hea,Cr28Fe22Hf16Ni24Ta10,False,False,5,,True,0.7701975107192993,Entrópico,,,
+,hea,Co22Fe8Mo12Nb8Ta26Ti6Zr18,False,False,7,,False,0.2553577423095703,Entrópico,,,
+,hea,Co6Cu18Fe6Mn8Mo22Nb12V16W12,False,False,8,,False,0.1786305010318756,Entrópico,,,
+,hea,Co14Cu6Hf10Mo6Ni28Ti26Zr10,False,False,7,,True,0.7969403862953186,Entrópico,,,
+,hea,Co20Cr10Fe6Hf10Mn26Ta8Ti12W8,False,False,8,,True,0.6230646967887878,Entrópico,,,
+,hea,Al8Fe16Hf24Ti34V6Zr12,False,False,6,,True,0.82167649269104,Entrópico,,,
+,hea,Al8Co10Cr14Fe32Ti8V8W10Zr10,False,False,8,,True,0.7669306397438049,Entrópico,,,
+,hea,Mn22Nb16Ta10V18Zr34,False,False,5,,True,0.7232143878936768,Entrópico,,,
+,hea,Al6Cr14Fe16Mo10Ni10Ta10V14W20,False,False,8,,True,0.7543206214904785,Entrópico,,,
+,hea,Co14Cr8Cu6Fe10Mn20Mo18Nb14Ta10,False,False,8,,False,0.27935487031936646,Entrópico,,,
+,hea,Cr8Cu6Hf8Mn18Mo26Nb6V16Zr12,False,False,8,,True,0.5727381110191345,Entrópico,,,
+,hea,Al16Cu26Fe14Mn8Ni10V14W12,False,False,7,,True,0.6069667935371399,Entrópico,,,
+,hea,Cu12Mn6Mo8Ta6Ti28V28Zr12,False,False,7,,True,0.7558662295341492,Entrópico,,,
+,hea,Al8Co8Cu8Mn16Mo8Nb24Ta8W20,False,False,8,,False,0.21930184960365295,Entrópico,,,
+,hea,Al26Cr20Cu10Ni30V14,False,True,5,,True,0.8356826305389404,Entrópico,,,
+,hea,Co10Cu12Fe8Nb32Ti6V6W14Zr12,False,False,8,,False,0.26209861040115356,Entrópico,,,
+,hea,Cu10Hf6Mo18Nb26Ta12V6W22,False,False,7,,True,0.8433644771575928,Entrópico,,,
+,hea,Co14Fe30Mn12Mo12Ta12W20,False,False,6,,True,0.5267508029937744,Entrópico,,,
+,hea,Cu14Fe32Mo14V14Zr26,False,False,5,,False,0.17575909197330475,Entrópico,,,
+,hea,Cr20Cu28Mo8Ni28Zr16,False,False,5,,False,0.46402233839035034,Entrópico,,,
+,hea,Al6Cr12Cu16Mn20Nb10Ni18V6Zr12,False,False,8,,True,0.5560125112533569,Entrópico,,,
+,hea,Cr6Cu14Hf26Mo20Nb16Ta18,False,False,6,,True,0.6769739389419556,Entrópico,,,
+,hea,Al24Co30Fe6Hf22V8Zr10,False,False,6,,False,0.315868079662323,Entrópico,,,
+,hea,Al10Co16Fe18Mn32Mo10V6W8,False,False,7,,True,0.7300031185150146,Entrópico,,,
+,hea,Al6Cu14Mn6Mo30Ta6Ti30Zr8,False,False,7,,False,0.4523494839668274,Entrópico,,,
+,hea,Co14Cu16Fe6Hf12Ni18Ta14Ti20,False,False,7,,True,0.6780784726142883,Entrópico,,,
+,hea,Al18Cr18Fe8Mn8Mo14Ta8Ti16V10,False,False,8,,True,0.8012327551841736,Entrópico,,,
+,hea,Co16Cu8Hf8Mn18Nb6Ni20V6W18,False,False,8,,False,0.3291028141975403,Entrópico,,,
+,hea,Co10Cr8Fe20Mn20Ni30Ti6V6,False,False,7,,True,0.8964061141014099,Entrópico,,,
+,hea,Cr10Cu32Mn14Mo10Ni14Ta20,False,False,6,,False,0.018596069887280464,Entrópico,,,
+,hea,Cr10Cu12Fe10Mo12Ti30W12Zr14,False,False,7,,True,0.5079051852226257,Entrópico,,,
+,hea,Cu6Hf22Mo24W16Zr32,False,False,5,,True,0.7391551733016968,Entrópico,,,
+,hea,Co32Cu10Hf22Ni14W10Zr12,False,False,6,,False,0.31086453795433044,Entrópico,,,
+,hea,Hf12Ni8Ta30Ti26W24,False,False,5,,True,0.8207816481590271,Entrópico,,,
+,hea,Al22Co12Cr6Cu18Fe6Mo30Ni6,False,True,7,,True,0.5512091517448425,Entrópico,,,
+,hea,Co16Cr18Mn12Nb16Ta18Zr20,False,False,6,,False,0.4441176950931549,Entrópico,,,
+,hea,Al34Hf6Mn10Ni16Ti8V6Zr20,False,False,7,,False,0.35263827443122864,Entrópico,,,
+,hea,Co28Hf8Mn8Ni6W16Zr34,False,False,6,,False,0.13414502143859863,Entrópico,,,
+,hea,Co8Cr8Hf16Nb10Ni6Ti10V20W22,False,False,8,,True,0.7763434052467346,Entrópico,,,
+,hea,Al22Cr8Fe32Hf8Mo12V18,False,False,6,,True,0.740256667137146,Entrópico,,,
+,hea,Al22Cr10Cu14Mo18Ni8W28,False,False,6,,False,0.41524481773376465,Entrópico,,,
+,hea,Al18Cu8Nb24Ti24W14Zr12,False,False,6,,True,0.6837452054023743,Entrópico,,,
+,hea,Cu20Hf18Mn8Mo6Ni6Ta26V16,False,False,7,,False,0.17242678999900818,Entrópico,,,
+,hea,Cr6Cu6Mn8Mo18Ni18Ta12V8W24,False,False,8,,False,0.47473692893981934,Entrópico,,,
+,hea,Al30Co24Cr16Hf8Ta22,False,False,5,,False,0.4371267557144165,Entrópico,,,
+,hea,Al6Co14Cr12Cu10Ni12Ta6V32Zr8,False,False,8,,True,0.6746902465820312,Entrópico,,,
+,hea,Cr20Fe20Hf8Mo22Ni8Ti14Zr8,False,False,7,,True,0.6613204479217529,Entrópico,,,
+,hea,Al12Cr18Cu8Fe12Hf10Mn30Ti10,False,False,7,,True,0.6564680337905884,Entrópico,,,
+,hea,Co22Fe14Mo12Nb12Ni12V18W10,False,False,7,,True,0.7478946447372437,Entrópico,,,
+,hea,Co12Cu26Hf6Mo18V32Zr6,False,False,6,,False,0.14586618542671204,Entrópico,,,
+,hea,Al10Hf8Ni14Ta22V18W18Zr10,False,False,7,,True,0.6119751334190369,Entrópico,,,
+,hea,Al6Cr6Cu6Mo24Ni18W8Zr32,False,False,7,,False,0.16329002380371094,Entrópico,,,
+,hea,Cr20Cu24Fe8Mn10Ni6W32,False,False,6,,False,0.20263850688934326,Entrópico,,,
+,hea,Co22Cr14Fe6Mo8Ta32W18,False,False,6,,True,0.6172668933868408,Entrópico,,,
+True,heo,Mg0.2Co0.2Ni0.2Cu0.2Zn0.2O1,True,True,5,1.0,True,0.8997907042503357,Bare LLM (claude-sonnet-4-6),rock_salt,True,True
+True,heo,Mg0.2Co0.2Ni0.2Fe0.2Mn0.2O1,False,True,5,1.0,True,0.8195215463638306,Bare LLM (claude-sonnet-4-6),rock_salt,True,True
+True,heo,Ce0.2Zr0.2Hf0.2Sn0.2Ti0.2O2,False,False,5,2.0,True,0.6820741295814514,Bare LLM (claude-sonnet-4-6),fluorite,True,True
+True,heo,Ce0.2Zr0.2Hf0.2Th0.2U0.2O2,False,False,5,2.0,True,0.8427232503890991,Bare LLM (claude-sonnet-4-6),fluorite,True,True
+False,heo,La0.2Nd0.2Sm0.2Eu0.2Gd0.2Al0.2O3,False,False,6,2.5,False,0.07228419184684753,Bare LLM (claude-sonnet-4-6),perovskite,False,True
+False,heo,La0.2Pr0.2Nd0.2Sm0.2Gd0.2Fe0.2O3,False,False,6,2.5,False,0.0138532854616642,Bare LLM (claude-sonnet-4-6),perovskite,False,True
+False,heo,Ba0.2Sr0.2Ca0.2La0.2Nd0.2Ti0.2O3,False,False,6,2.5,False,0.0951882004737854,Bare LLM (claude-sonnet-4-6),perovskite,False,True
+True,heo,Mg0.1Co0.1Ni0.1Fe0.1Mn0.1Cr0.1Al0.1Zn0.1Cu0.1Li0.1O1,False,False,10,1.0,True,0.8879220485687256,Bare LLM (claude-sonnet-4-6),rock_salt,True,True
+False,heo,Co0.2Fe0.2Mn0.2Ni0.2Cr0.2Al0.8O4,False,True,6,2.2222,True,0.6493911147117615,Bare LLM (claude-sonnet-4-6),spinel,False,True
+False,heo,Mg0.2Fe0.2Co0.2Ni0.2Mn0.2Al0.8O4,False,True,6,2.2222,False,0.3827572166919708,Bare LLM (claude-sonnet-4-6),spinel,False,True
+False,heo,Zn0.2Fe0.2Co0.2Ni0.2Cu0.2Al0.8O4,False,True,6,2.2222,False,0.41397613286972046,Bare LLM (claude-sonnet-4-6),spinel,False,True
+False,heo,La0.2Nd0.2Sm0.2Gd0.2Yb0.2Zr2O7,False,True,6,2.3333,True,0.8213127851486206,Bare LLM (claude-sonnet-4-6),pyrochlore,False,True
+False,heo,La0.2Pr0.2Nd0.2Sm0.2Eu0.2Zr2O7,False,True,6,2.3333,True,0.811278760433197,Bare LLM (claude-sonnet-4-6),pyrochlore,False,True
+False,heo,Gd0.2Tb0.2Dy0.2Ho0.2Er0.2Zr2O7,False,False,6,2.3333,True,0.7725884914398193,Bare LLM (claude-sonnet-4-6),pyrochlore,False,True
+False,heo,La0.2Nd0.2Sm0.2Gd0.2Yb0.2Hf2O7,False,False,6,2.3333,True,0.8074085712432861,Bare LLM (claude-sonnet-4-6),pyrochlore,False,True
+True,heo,Ce0.2Zr0.2Hf0.2Ti0.2Sn0.2O2,False,False,5,2.0,True,0.6820741295814514,Bare LLM (claude-sonnet-4-6),fluorite,True,True
+False,heo,Ba0.2Sr0.2Ca0.2Mg0.2Pb0.2Zr0.2O3,False,False,6,2.5,False,0.07041499763727188,Bare LLM (claude-sonnet-4-6),perovskite,False,True
+False,heo,La0.2Y0.2Nd0.2Sm0.2Gd0.2Mn0.2O3,False,True,6,2.5,False,0.018524494022130966,Bare LLM (claude-sonnet-4-6),perovskite,False,True
+False,heo,Mg0.2Zn0.2Co0.2Ni0.2Cu0.2Cr0.8O4,False,True,6,2.2222,False,0.3887290060520172,Bare LLM (claude-sonnet-4-6),spinel,False,True
+True,heo,Y0.2La0.2Nd0.2Sm0.2Gd0.2TaO4,False,False,6,2.0,True,0.7849140763282776,Bare LLM (claude-sonnet-4-6),scheelite,False,False
+True,heo,Mg0.2Co0.2Ni0.2Cu0.2Zn0.2O1,True,True,5,1.0,True,0.8997907042503357,Bare LLM (claude-sonnet-4-6),rock_salt,True,True
+True,heo,Mg0.2Co0.2Ni0.2Cu0.2Mn0.2O1,False,False,5,1.0,True,0.8428841233253479,Bare LLM (claude-sonnet-4-6),rock_salt,True,True
+True,heo,Ce0.2Zr0.2Hf0.2Sn0.2Ti0.2O2,False,False,5,2.0,True,0.6820741295814514,Bare LLM (claude-sonnet-4-6),fluorite,True,True
+True,heo,Ce0.2Zr0.2Hf0.2Th0.2U0.2O2,False,False,5,2.0,True,0.8427232503890991,Bare LLM (claude-sonnet-4-6),fluorite,True,True
+True,heo,Ce0.2Zr0.2Hf0.2Sn0.2Pr0.2O2,False,False,5,2.0,True,0.7367368936538696,Bare LLM (claude-sonnet-4-6),fluorite,True,True
+False,heo,La0.2Nd0.2Sm0.2Eu0.2Gd0.2Al0.2O0.6,False,False,6,0.5,True,0.6344300508499146,Bare LLM (claude-sonnet-4-6),perovskite,False,True
+False,heo,La0.2Pr0.2Nd0.2Sm0.2Gd0.2Fe0.2O0.6,False,False,6,0.5,True,0.6259462833404541,Bare LLM (claude-sonnet-4-6),perovskite,False,True
+False,heo,La0.2Nd0.2Sm0.2Gd0.2Dy0.2Cr0.2O0.6,False,False,6,0.5,True,0.8339300751686096,Bare LLM (claude-sonnet-4-6),perovskite,False,True
+False,heo,Ba0.2Sr0.2Ca0.2La0.2Pr0.2Ti0.2O0.6,False,False,6,0.5,True,0.7789255380630493,Bare LLM (claude-sonnet-4-6),perovskite,False,True
+False,heo,La0.2Pr0.2Nd0.2Sm0.2Gd0.2Co0.2O0.6,False,False,6,0.5,True,0.5574739575386047,Bare LLM (claude-sonnet-4-6),perovskite,False,True
+True,heo,Mg0.2Al0.4Co0.2Ni0.2Fe0.4O1.6,False,False,5,1.1429,True,0.9254872798919678,Bare LLM (claude-sonnet-4-6),spinel,False,True
+True,heo,Mg0.2Zn0.2Co0.2Ni0.2Fe0.2Al0.2O1.6,False,False,6,1.3333,True,0.9061949849128723,Bare LLM (claude-sonnet-4-6),spinel,True,True
+True,heo,Mg0.2Co0.2Ni0.2Zn0.2Cu0.2Mn0.2Al0.4O1.6,False,False,7,1.0,True,0.9015663862228394,Bare LLM (claude-sonnet-4-6),spinel,False,True
+True,heo,Mg0.2Fe0.2Co0.2Ni0.2Cr0.2Al0.4O1.6,False,False,6,1.1429,True,0.9225482940673828,Bare LLM (claude-sonnet-4-6),spinel,False,True
+True,heo,Zn0.2Mg0.2Co0.2Fe0.2Mn0.2Al0.4O1.6,False,True,6,1.1429,True,0.9091031551361084,Bare LLM (claude-sonnet-4-6),spinel,False,True
+True,heo,La0.2Y0.2Nd0.2Sm0.2Gd0.2Zr0.5Ti0.5O3.5,False,False,7,1.75,True,0.8636860847473145,Bare LLM (claude-sonnet-4-6),pyrochlore,True,True
+True,heo,La0.2Nd0.2Sm0.2Gd0.2Ho0.2Zr1.0O3.5,False,False,6,1.75,True,0.9019153118133545,Bare LLM (claude-sonnet-4-6),pyrochlore,True,True
+True,heo,La0.2Pr0.2Nd0.2Sm0.2Eu0.2Hf1.0O3.5,False,False,6,1.75,True,0.8563483953475952,Bare LLM (claude-sonnet-4-6),pyrochlore,True,True
+True,heo,Mg0.167Co0.167Ni0.167Cu0.167Zn0.167Fe0.167O1,False,True,6,0.998,True,0.8944761157035828,Bare LLM (claude-sonnet-4-6),rock_salt,True,True
+False,heo,Ce0.167Zr0.167Hf0.167Sn0.167Ti0.167Y0.167O2,False,False,6,1.996,True,0.7173938751220703,Bare LLM (claude-sonnet-4-6),fluorite,True,True
+True,heo,Mg0.2Co0.2Ni0.2Cu0.2Zn0.2O1,True,True,5,1.0,True,0.8997907042503357,Bare LLM (claude-sonnet-4-6),rock_salt,True,True
+True,heo,Mg0.2Co0.2Ni0.2Fe0.2Mn0.2O1,False,True,5,1.0,True,0.8195215463638306,Bare LLM (claude-sonnet-4-6),rock_salt,True,True
+True,heo,Ce0.2Zr0.2Hf0.2Ti0.2Sn0.2O2,False,False,5,2.0,True,0.6820741295814514,Bare LLM (claude-sonnet-4-6),fluorite,True,True
+False,heo,Ce0.2Zr0.2Hf0.2La0.2Gd0.2O1.9,False,True,5,1.9,True,0.8604196906089783,Bare LLM (claude-sonnet-4-6),fluorite,True,True
+True,heo,La0.2Nd0.2Sm0.2Eu0.2Gd0.2Al1O3,False,False,6,1.5,True,0.6666254997253418,Bare LLM (claude-sonnet-4-6),perovskite,True,True
+True,heo,La0.2Pr0.2Nd0.2Sm0.2Sr0.2Mn1O3,False,False,6,1.5,True,0.8906288743019104,Bare LLM (claude-sonnet-4-6),perovskite,True,True
+False,heo,La0.2Sr0.2Ba0.2Ca0.2Nd0.2Fe1O3,False,False,6,1.5,True,0.8782652020454407,Bare LLM (claude-sonnet-4-6),perovskite,True,True
+False,heo,Mg0.2Al0.4Fe0.133Ni0.133Co0.133O4,False,False,5,4.004,False,0.25842398405075073,Bare LLM (claude-sonnet-4-6),spinel,False,True
+False,heo,Mg0.2Zn0.2Co0.2Ni0.2Al0.4Fe0.8O4,False,False,6,2.0,True,0.7166301608085632,Bare LLM (claude-sonnet-4-6),spinel,False,True
+False,heo,Co0.2Ni0.2Fe0.2Mn0.2Cr0.2Al0.4O4,False,True,6,2.8571,True,0.7784552574157715,Bare LLM (claude-sonnet-4-6),spinel,False,True
+False,heo,La0.167Nd0.167Gd0.167Yb0.167Y0.167Lu0.167Zr2O7,False,False,7,2.3318,True,0.8045870065689087,Bare LLM (claude-sonnet-4-6),pyrochlore,False,True
+False,heo,La0.2Nd0.2Sm0.2Gd0.2Yb0.2Zr2O7,False,True,6,2.3333,True,0.8213127851486206,Bare LLM (claude-sonnet-4-6),pyrochlore,False,True
+False,heo,La0.2Pr0.2Nd0.2Sm0.2Eu0.2Hf2O7,False,False,6,2.3333,True,0.802310585975647,Bare LLM (claude-sonnet-4-6),pyrochlore,False,True
+True,heo,Ba0.2La0.2Nd0.2Sm0.2Gd0.2Ti1O3,False,False,6,1.5,True,0.7308241128921509,Bare LLM (claude-sonnet-4-6),perovskite,True,True
+False,heo,Ce0.2Zr0.2Hf0.2Y0.2Yb0.2O1.9,False,False,5,1.9,True,0.8850706219673157,Bare LLM (claude-sonnet-4-6),fluorite,True,True
+True,heo,Mg0.2Co0.2Ni0.2Zn0.2Li0.2O1,False,False,5,1.0,True,0.9160382151603699,Bare LLM (claude-sonnet-4-6),rock_salt,True,True
+False,heo,Zn0.2Mg0.2Co0.2Fe0.4Cr0.4O4,False,False,5,2.8571,True,0.7200334072113037,Bare LLM (claude-sonnet-4-6),spinel,False,True
+True,heo,La0.2Sr0.2Ca0.2Ba0.2Pb0.2Ti1O3,False,False,6,1.5,True,0.8610827922821045,Bare LLM (claude-sonnet-4-6),perovskite,True,True
+True,heo,Ce0.167Zr0.167Hf0.167Ti0.167Sn0.167Ge0.167O2,False,False,6,1.996,True,0.6269733309745789,Bare LLM (claude-sonnet-4-6),fluorite,True,True
+True,heo,Mg0.2Co0.2Ni0.2Cu0.2Fe0.2O1,True,True,5,1.0,True,0.8088165521621704,Bare LLM (claude-sonnet-4-6),rock_salt,True,True
+True,heo,Mg0.2Co0.2Ni0.2Cu0.2Zn0.2O1,True,True,5,1.0,True,0.8997907042503357,Bare LLM (claude-sonnet-4-6),rock_salt,True,True
+True,heo,Mg0.2Co0.2Ni0.2Cu0.2Mn0.2O1,False,False,5,1.0,True,0.8428841233253479,Bare LLM (claude-sonnet-4-6),rock_salt,True,True
+True,heo,Ce0.2Zr0.2Hf0.2Ti0.2Sn0.2O2,False,False,5,2.0,True,0.6820741295814514,Bare LLM (claude-sonnet-4-6),fluorite,True,True
+True,heo,Ce0.2Zr0.2Hf0.2Th0.2U0.2O2,False,False,5,2.0,True,0.8427232503890991,Bare LLM (claude-sonnet-4-6),fluorite,True,True
+False,heo,Ce0.2Zr0.2Hf0.2Gd0.2Y0.2O1.9,False,False,5,1.9,True,0.8838901519775391,Bare LLM (claude-sonnet-4-6),fluorite,True,True
+True,heo,La0.2Nd0.2Sm0.2Eu0.2Gd0.2Fe1O3,False,False,6,1.5,True,0.8815757036209106,Bare LLM (claude-sonnet-4-6),perovskite,True,True
+True,heo,La0.2Pr0.2Nd0.2Sm0.2Gd0.2Al1O3,False,False,6,1.5,True,0.6681807637214661,Bare LLM (claude-sonnet-4-6),perovskite,True,True
+False,heo,Ba0.2Sr0.2Ca0.2La0.1Na0.1Ti0.5Zr0.5O3,False,False,7,1.6667,True,0.8506152629852295,Bare LLM (claude-sonnet-4-6),perovskite,False,True
+True,heo,La0.2Nd0.2Gd0.2Ho0.2Yb0.2Cr1O3,False,False,6,1.5,True,0.7835595011711121,Bare LLM (claude-sonnet-4-6),perovskite,True,True
+True,heo,Ba0.2Sr0.2La0.2Nd0.2Gd0.2Co1O3,False,False,6,1.5,True,0.8842561841011047,Bare LLM (claude-sonnet-4-6),perovskite,True,True
+False,heo,Mg0.2Fe0.4Co0.2Ni0.2Al0.4Cr0.4O4,False,False,6,2.2222,True,0.6440361738204956,Bare LLM (claude-sonnet-4-6),spinel,False,True
+False,heo,Mg0.2Mn0.2Fe0.4Co0.2Ni0.2Al0.2Cr0.2O4,False,False,7,2.5,True,0.6912901997566223,Bare LLM (claude-sonnet-4-6),spinel,False,True
+False,heo,Mg0.2Co0.2Ni0.2Cu0.2Zn0.2Al0.4Cr0.4Fe0.2O4,False,False,8,2.0,True,0.5925217270851135,Bare LLM (claude-sonnet-4-6),spinel,False,True
+True,heo,Mn0.2Fe0.2Co0.2Ni0.2Zn0.2Al0.4Cr0.4Ga0.2O4,False,False,8,2.0,True,0.7490988373756409,Bare LLM (claude-sonnet-4-6),spinel,False,True
+False,heo,Mg0.2Fe0.2Co0.2Ni0.2Zn0.2Al0.2Cr0.2Fe0.4Ga0.2O4,False,False,8,2.0,True,0.7226153016090393,Bare LLM (claude-sonnet-4-6),spinel,False,True
+False,heo,Gd0.4La0.4Nd0.2Sm0.2Ho0.2Zr0.2Ti0.2Sn0.2O3.5,False,False,8,1.75,False,0.3158780336380005,Bare LLM (claude-sonnet-4-6),pyrochlore,True,True
+False,heo,La0.4Nd0.4Sm0.2Gd0.2Yb0.2Zr0.2Ti0.2Hf0.2O3.5,False,False,8,1.75,True,0.7592685222625732,Bare LLM (claude-sonnet-4-6),pyrochlore,True,True
+True,heo,Gd0.2La0.2Nd0.2Sm0.2Y0.2Zr0.5Ti0.3Sn0.2O3.5,False,False,8,1.75,True,0.808285117149353,Bare LLM (claude-sonnet-4-6),pyrochlore,True,True
+True,heo,La0.2Ce0.2Pr0.2Nd0.2Sm0.2Zr0.5Hf0.3Ti0.2O3.5,False,False,8,1.75,True,0.8789845108985901,Bare LLM (claude-sonnet-4-6),pyrochlore,True,True
+True,heo,Mg0.2Co0.2Ni0.2Fe0.2Mn0.2Li0.2O1,False,False,6,0.8333,True,0.8806002736091614,Bare LLM (claude-sonnet-4-6),rock_salt,False,True
+True,heo,Mg0.2Co0.2Ni0.2Cu0.2Zn0.2O1,True,True,5,1.0,True,0.8997907042503357,Bare LLM (claude-sonnet-4-6),rock_salt,True,True
+True,heo,Mg0.2Co0.2Ni0.2Fe0.2Mn0.2O1,False,True,5,1.0,True,0.8195215463638306,Bare LLM (claude-sonnet-4-6),rock_salt,True,True
+True,heo,Ce0.2Zr0.2Hf0.2Ti0.2Sn0.2O2,False,False,5,2.0,True,0.6820741295814514,Bare LLM (claude-sonnet-4-6),fluorite,True,True
+True,heo,Ce0.2Zr0.2Hf0.2Th0.2U0.2O2,False,False,5,2.0,True,0.8427232503890991,Bare LLM (claude-sonnet-4-6),fluorite,True,True
+False,heo,La0.2Nd0.2Sm0.2Eu0.2Gd0.2Al0.2O3,False,False,6,2.5,False,0.07228419184684753,Bare LLM (claude-sonnet-4-6),perovskite,False,True
+True,heo,La0.2Pr0.2Nd0.2Sm0.2Gd0.2Fe1O3,False,False,6,1.5,True,0.8772751688957214,Bare LLM (claude-sonnet-4-6),perovskite,True,True
+True,heo,Ba0.2Sr0.2Ca0.2La0.2Nd0.2Ti1O3,False,False,6,1.5,True,0.8301235437393188,Bare LLM (claude-sonnet-4-6),perovskite,True,True
+True,heo,La0.2Pr0.2Nd0.2Sm0.2Eu0.2Cr1O3,False,False,6,1.5,True,0.8111320734024048,Bare LLM (claude-sonnet-4-6),perovskite,True,True
+False,heo,Mg0.2Al0.4Fe0.2Cr0.2O4,False,False,4,4.0,False,0.30606698989868164,Bare LLM (claude-sonnet-4-6),spinel,False,True
+False,heo,Mg0.2Co0.2Ni0.2Fe0.2Zn0.2Al0.4Cr0.4Fe0.2O4,False,False,7,2.0,True,0.6514813303947449,Bare LLM (claude-sonnet-4-6),spinel,False,True
+True,heo,Mg0.2Zn0.2Co0.2Ni0.2Cu0.2Al0.667Cr0.667Fe0.667O4,False,False,8,1.3329,True,0.8907569646835327,Bare LLM (claude-sonnet-4-6),spinel,True,True
+False,heo,La0.2Y0.2Nd0.2Sm0.2Gd0.2Zr2O7,True,True,6,2.3333,True,0.7998390793800354,Bare LLM (claude-sonnet-4-6),pyrochlore,False,True
+False,heo,La0.2Nd0.2Sm0.2Eu0.2Gd0.2Zr2O7,False,True,6,2.3333,True,0.8152585029602051,Bare LLM (claude-sonnet-4-6),pyrochlore,False,True
+False,heo,La0.2Pr0.2Nd0.2Sm0.2Gd0.2Ti2O7,False,False,6,2.3333,True,0.7103189826011658,Bare LLM (claude-sonnet-4-6),pyrochlore,False,True
+False,heo,Y0.2La0.2Nd0.2Ho0.2Er0.2Hf2O7,False,False,6,2.3333,True,0.7656265497207642,Bare LLM (claude-sonnet-4-6),pyrochlore,False,True
+True,heo,Ce0.2Zr0.2Hf0.2Ti0.2Pr0.2Y0.2O2,False,False,6,1.6667,True,0.8192470669746399,Bare LLM (claude-sonnet-4-6),fluorite,True,True
+True,heo,Mg0.167Co0.167Ni0.167Cu0.167Zn0.167Fe0.167O1,False,True,6,0.998,True,0.8944759964942932,Bare LLM (claude-sonnet-4-6),rock_salt,True,True
+True,heo,Ba0.2Sr0.2Ca0.2Pb0.2La0.2Mn1O3,False,False,6,1.5,True,0.8383296132087708,Bare LLM (claude-sonnet-4-6),perovskite,True,True
+True,heo,La0.2Ce0.2Pr0.2Nd0.2Sm0.2Co1O3,False,False,6,1.5,True,0.8920324444770813,Bare LLM (claude-sonnet-4-6),perovskite,True,True
+False,heo,Gd0.2La0.2Nd0.2Sm0.2Y0.2Sn2O7,False,False,6,2.3333,False,0.0752217024564743,Bare LLM (claude-sonnet-4-6),pyrochlore,False,True
+True,heo,Mg0.2Co0.2Ni0.2Cu0.2Zn0.2O1,True,True,5,1.0,True,0.8997907042503357,Bare LLM (deepseek-v4.1-flash),rock_salt,True,True
+True,heo,Mg0.2Co0.2Ni0.2Cu0.2Cd0.2O1,False,False,5,1.0,True,0.8943386673927307,Bare LLM (deepseek-v4.1-flash),rock_salt,True,True
+True,heo,Mg0.2Co0.2Ni0.2Zn0.2Cd0.2O1,False,False,5,1.0,True,0.8666877150535583,Bare LLM (deepseek-v4.1-flash),rock_salt,True,True
+True,heo,Co0.2Ni0.2Cu0.2Zn0.2Cd0.2O1,False,False,5,1.0,True,0.875528872013092,Bare LLM (deepseek-v4.1-flash),rock_salt,True,True
+True,heo,Ce0.2Zr0.2Hf0.2Sn0.2Ti0.2O2,False,False,5,2.0,True,0.6820741295814514,Bare LLM (deepseek-v4.1-flash),fluorite,True,True
+True,heo,Ce0.2Zr0.2Hf0.2Ti0.2Mn0.2O2,False,False,5,2.0,False,0.15436488389968872,Bare LLM (deepseek-v4.1-flash),fluorite,True,True
+True,heo,Ce0.2Zr0.2Hf0.2Sn0.2Pr0.2O2,False,False,5,2.0,True,0.7367368936538696,Bare LLM (deepseek-v4.1-flash),fluorite,True,True
+True,heo,Ce0.2Zr0.2Hf0.2Sn0.2Y0.1Nb0.1O2,False,False,6,2.0,True,0.715589702129364,Bare LLM (deepseek-v4.1-flash),fluorite,True,True
+True,heo,La0.2Nd0.2Sm0.2Gd0.2Y0.2Mg0.5Ti0.5O3,False,False,7,1.5,False,0.14855144917964935,Bare LLM (deepseek-v4.1-flash),perovskite,True,True
+True,heo,La0.2Nd0.2Sm0.2Gd0.2Y0.2Zn0.5Ti0.5O3,False,False,7,1.5,False,0.23472371697425842,Bare LLM (deepseek-v4.1-flash),perovskite,True,True
+True,heo,La0.2Nd0.2Sm0.2Gd0.2Y0.2Co0.5Ti0.5O3,False,False,7,1.5,False,0.1944844126701355,Bare LLM (deepseek-v4.1-flash),perovskite,True,True
+True,heo,Ba0.2Sr0.2Ca0.2Pb0.2La0.2Ti0.9Mg0.1O3,False,False,7,1.5,True,0.8745741248130798,Bare LLM (deepseek-v4.1-flash),perovskite,True,True
+True,heo,Mg0.2Co0.2Ni0.2Cu0.2Zn0.2Al1Fe1O4,False,False,7,1.3333,True,0.9298427104949951,Bare LLM (deepseek-v4.1-flash),spinel,True,True
+True,heo,Mg0.2Co0.2Ni0.2Cu0.2Zn0.2Cr1Fe1O4,False,False,7,1.3333,True,0.8622185587882996,Bare LLM (deepseek-v4.1-flash),spinel,True,True
+True,heo,Mg0.2Co0.2Ni0.2Cu0.2Zn0.2Al1Cr1O4,False,False,7,1.3333,True,0.8771193027496338,Bare LLM (deepseek-v4.1-flash),spinel,True,True
+True,heo,Mg0.2Co0.2Ni0.2Cu0.2Zn0.2Ga1Fe1O4,False,False,7,1.3333,True,0.9469754099845886,Bare LLM (deepseek-v4.1-flash),spinel,True,True
+True,heo,La0.4Nd0.4Sm0.4Gd0.4Y0.4Zr0.5Hf0.5Ti0.5Sn0.5O7,False,False,9,1.75,True,0.7979760766029358,Bare LLM (deepseek-v4.1-flash),pyrochlore,True,True
+True,heo,Y0.4La0.4Nd0.4Sm0.4Eu0.4Zr0.5Hf0.5Ti0.5Ce0.5O7,False,False,9,1.75,True,0.8495297431945801,Bare LLM (deepseek-v4.1-flash),pyrochlore,True,True
+True,heo,Ti0.2Sn0.2Mn0.2Ru0.2Ir0.2O2,False,False,5,2.0,False,0.3135640025138855,Bare LLM (deepseek-v4.1-flash),rutile,False,False
+True,heo,Mg0.2Co0.2Ni0.2Cu0.2Zn0.2Al2O4,False,True,6,1.3333,True,0.8763427734375,Bare LLM (deepseek-v4.1-flash),spinel,True,True
+True,heo,Mg0.2Co0.2Ni0.2Cu0.2Zn0.2O1,True,True,5,1.0,True,0.8997907042503357,Bare LLM (deepseek-v4.1-flash),rock_salt,True,True
+True,heo,Mg0.1667Co0.1667Ni0.1667Cu0.1667Zn0.1667Mn0.1667O1,False,False,6,0.9998,True,0.894102156162262,Bare LLM (deepseek-v4.1-flash),rock_salt,True,True
+True,heo,Mg0.1667Co0.1667Ni0.1667Cu0.1667Zn0.1667Fe0.1667O1,False,True,6,0.9998,True,0.8944761157035828,Bare LLM (deepseek-v4.1-flash),rock_salt,True,True
+True,heo,Mg0.2Co0.2Ni0.2Cu0.2Mn0.2O1,False,False,5,1.0,True,0.8428841233253479,Bare LLM (deepseek-v4.1-flash),rock_salt,True,True
+True,heo,Mg0.2Co0.2Ni0.2Zn0.2Mn0.2O1,False,False,5,1.0,True,0.9033969044685364,Bare LLM (deepseek-v4.1-flash),rock_salt,True,True
+True,heo,Ce0.2Zr0.2Hf0.2Sn0.2Ti0.2O2,False,False,5,2.0,True,0.6820741295814514,Bare LLM (deepseek-v4.1-flash),fluorite,True,True
+True,heo,Ce0.2Zr0.2Hf0.2Pr0.2Tb0.2O2,False,False,5,2.0,True,0.7902453541755676,Bare LLM (deepseek-v4.1-flash),fluorite,True,True
+True,heo,Ce0.1667Zr0.1667Hf0.1667Sn0.1667Ti0.1667Pr0.1667O2,False,False,6,1.9996,True,0.7609773874282837,Bare LLM (deepseek-v4.1-flash),fluorite,True,True
+True,heo,Ce0.2Zr0.2Hf0.2Sn0.2Tb0.2O2,False,False,5,2.0,True,0.7456201314926147,Bare LLM (deepseek-v4.1-flash),fluorite,True,True
+True,heo,Ce0.2Zr0.2Hf0.2Ti0.2Pr0.2O2,False,False,5,2.0,True,0.8309336304664612,Bare LLM (deepseek-v4.1-flash),fluorite,True,True
+True,heo,La0.2Nd0.2Sm0.2Gd0.2Y0.2Al1O3,False,False,6,1.5,True,0.7324686646461487,Bare LLM (deepseek-v4.1-flash),perovskite,True,True
+True,heo,La0.2Pr0.2Nd0.2Sm0.2Gd0.2Fe1O3,False,False,6,1.5,True,0.8772751688957214,Bare LLM (deepseek-v4.1-flash),perovskite,True,True
+True,heo,La0.2Nd0.2Sm0.2Eu0.2Gd0.2Al1O3,False,False,6,1.5,True,0.6666254997253418,Bare LLM (deepseek-v4.1-flash),perovskite,True,True
+True,heo,La0.2Y0.2Nd0.2Sm0.2Gd0.2Ga1O3,False,False,6,1.5,False,0.17529118061065674,Bare LLM (deepseek-v4.1-flash),perovskite,True,True
+True,heo,Ca0.2Sr0.2Ba0.2Pb0.2La0.2Ti0.8Fe0.2O3,False,False,7,1.5,True,0.7384248375892639,Bare LLM (deepseek-v4.1-flash),perovskite,True,True
+True,heo,Mg0.2Co0.2Ni0.2Cu0.2Zn0.2Al2O4,False,True,6,1.3333,True,0.8763427734375,Bare LLM (deepseek-v4.1-flash),spinel,True,True
+True,heo,Mg0.2Co0.2Ni0.2Cu0.2Zn0.2Fe2O4,True,True,6,1.3333,True,0.8620365858078003,Bare LLM (deepseek-v4.1-flash),spinel,True,True
+True,heo,Mg0.2Co0.2Ni0.2Cu0.2Zn0.2Cr2O4,True,True,6,1.3333,True,0.8186303973197937,Bare LLM (deepseek-v4.1-flash),spinel,True,True
+True,heo,La0.4Y0.4Nd0.4Sm0.4Gd0.4Ti0.5Zr0.5Sn0.5Hf0.5O7,False,False,9,1.75,True,0.7979761362075806,Bare LLM (deepseek-v4.1-flash),pyrochlore,True,True
+True,heo,La0.4Nd0.4Sm0.4Eu0.4Gd0.4Ti0.5Zr0.5Sn0.5Hf0.5O7,False,False,9,1.75,True,0.7904659509658813,Bare LLM (deepseek-v4.1-flash),pyrochlore,True,True
+True,heo,Mg0.2Co0.2Ni0.2Zn0.2Cd0.2O1,False,False,5,1.0,True,0.8666877150535583,Bare LLM (deepseek-v4.1-flash),rock_salt,True,True
+True,heo,Mg0.2Co0.2Ni0.2Cu0.2Mn0.2O1,False,False,5,1.0,True,0.8428841233253479,Bare LLM (deepseek-v4.1-flash),rock_salt,True,True
+True,heo,Mg0.2Co0.2Ni0.2Zn0.2Fe0.2O1,True,True,5,1.0,True,0.9073690176010132,Bare LLM (deepseek-v4.1-flash),rock_salt,True,True
+True,heo,Cu0.2Co0.2Ni0.2Zn0.2Mn0.2O1,False,False,5,1.0,True,0.848581075668335,Bare LLM (deepseek-v4.1-flash),rock_salt,True,True
+True,heo,Ce0.2Zr0.2Hf0.2Ti0.2Sn0.2O2,False,False,5,2.0,True,0.6820741295814514,Bare LLM (deepseek-v4.1-flash),fluorite,True,True
+True,heo,Ce0.2Zr0.2Hf0.2Sn0.2Th0.2O2,False,False,5,2.0,True,0.7851449847221375,Bare LLM (deepseek-v4.1-flash),fluorite,True,True
+True,heo,Ce0.2Zr0.2Ti0.2Sn0.2Pr0.2O2,False,False,5,2.0,True,0.69745272397995,Bare LLM (deepseek-v4.1-flash),fluorite,True,True
+True,heo,Ce0.2Zr0.2Hf0.2Ti0.2Tb0.2O2,False,False,5,2.0,True,0.8291032910346985,Bare LLM (deepseek-v4.1-flash),fluorite,True,True
+True,heo,Ca0.2Sr0.2Ba0.2Pb0.2Cd0.2Ti0.2Zr0.2Hf0.2Sn0.2Ce0.2O3,False,False,10,1.5,True,0.6751686334609985,Bare LLM (deepseek-v4.1-flash),perovskite,True,True
+True,heo,Ca0.2Sr0.2Ba0.2Pb0.2Mg0.2Ti0.2Zr0.2Hf0.2Sn0.2Mn0.2O3,False,False,10,1.5,True,0.7343987226486206,Bare LLM (deepseek-v4.1-flash),perovskite,True,True
+True,heo,La0.2Nd0.2Sm0.2Gd0.2Y0.2Al0.2Cr0.2Fe0.2Mn0.2Ga0.2O3,False,False,10,1.5,False,0.3625210225582123,Bare LLM (deepseek-v4.1-flash),perovskite,True,True
+True,heo,Y0.2La0.2Gd0.2Dy0.2Ho0.2Al0.2Cr0.2Fe0.2Co0.2Ga0.2O3,False,False,10,1.5,False,0.35468751192092896,Bare LLM (deepseek-v4.1-flash),perovskite,True,True
+True,heo,Mg0.2Co0.2Ni0.2Cu0.2Zn0.2Al0.4Fe0.4Cr0.4Mn0.4Ga0.4O4,True,True,10,1.3333,True,0.9153159260749817,Bare LLM (deepseek-v4.1-flash),spinel,True,True
+True,heo,Mg0.2Mn0.2Fe0.2Co0.2Ni0.2Al0.4Cr0.4Ga0.4In0.4Sc0.4O4,False,False,10,1.3333,True,0.7425930500030518,Bare LLM (deepseek-v4.1-flash),spinel,True,True
+True,heo,Zn0.2Mg0.2Co0.2Ni0.2Cu0.2Fe0.4Cr0.4Mn0.4Al0.4Ga0.4O4,True,True,10,1.3333,True,0.9153159260749817,Bare LLM (deepseek-v4.1-flash),spinel,True,True
+True,heo,Cd0.2Mg0.2Co0.2Ni0.2Zn0.2Al0.4Fe0.4Cr0.4Mn0.4Ga0.4O4,False,False,10,1.3333,True,0.9213937520980835,Bare LLM (deepseek-v4.1-flash),spinel,True,True
+True,heo,La0.4Nd0.4Sm0.4Gd0.4Y0.4Zr0.4Ti0.4Sn0.4Hf0.4Ce0.4O7,False,False,10,1.75,True,0.7330392599105835,Bare LLM (deepseek-v4.1-flash),pyrochlore,True,True
+True,heo,La0.4Pr0.4Nd0.4Sm0.4Eu0.4Zr0.4Ti0.4Sn0.4Hf0.4Ce0.4O7,False,False,10,1.75,True,0.6380105018615723,Bare LLM (deepseek-v4.1-flash),pyrochlore,True,True
+True,heo,Y0.4La0.4Gd0.4Dy0.4Ho0.4Zr0.4Ti0.4Sn0.4Hf0.4Ce0.4O7,False,False,10,1.75,True,0.7269366383552551,Bare LLM (deepseek-v4.1-flash),pyrochlore,True,True
+True,heo,La0.4Nd0.4Sm0.4Gd0.4Yb0.4Zr0.4Ce0.4Ti0.4Sn0.4Hf0.4O7,False,False,10,1.75,True,0.7041645050048828,Bare LLM (deepseek-v4.1-flash),pyrochlore,True,True
+True,heo,Mg0.2Co0.2Ni0.2Cu0.2Zn0.2O1,True,True,5,1.0,True,0.8997907042503357,Bare LLM (deepseek-v4.1-flash),rock_salt,True,True
+True,heo,Mg0.2Co0.2Ni0.2Zn0.2Mn0.2O1,False,False,5,1.0,True,0.9033969044685364,Bare LLM (deepseek-v4.1-flash),rock_salt,True,True
+True,heo,Mg0.2Ni0.2Cu0.2Zn0.2Cd0.2O1,False,False,5,1.0,True,0.8036738634109497,Bare LLM (deepseek-v4.1-flash),rock_salt,True,True
+True,heo,Co0.2Ni0.2Cu0.2Zn0.2Mn0.2O1,False,False,5,1.0,True,0.848581075668335,Bare LLM (deepseek-v4.1-flash),rock_salt,True,True
+True,heo,Mg0.2Co0.2Ni0.2Cu0.2Cd0.2O1,False,False,5,1.0,True,0.8943386673927307,Bare LLM (deepseek-v4.1-flash),rock_salt,True,True
+True,heo,Ce0.2Zr0.2Hf0.2Sn0.2Ti0.2O2,False,False,5,2.0,True,0.6820741295814514,Bare LLM (deepseek-v4.1-flash),fluorite,True,True
+True,heo,Ce0.2Pr0.2Zr0.2Hf0.2Sn0.2O2,False,False,5,2.0,True,0.7367368936538696,Bare LLM (deepseek-v4.1-flash),fluorite,True,True
+True,heo,Ce0.2Pr0.2Zr0.2Hf0.2Ti0.2O2,False,False,5,2.0,True,0.830933690071106,Bare LLM (deepseek-v4.1-flash),fluorite,True,True
+True,heo,Ce0.2Pr0.2Zr0.2Sn0.2Ti0.2O2,False,False,5,2.0,True,0.6974526047706604,Bare LLM (deepseek-v4.1-flash),fluorite,True,True
+True,heo,Pr0.2Zr0.2Hf0.2Sn0.2Ti0.2O2,False,False,5,2.0,True,0.6730151176452637,Bare LLM (deepseek-v4.1-flash),fluorite,True,True
+True,heo,Sr0.2Ba0.2Ca0.2Pb0.2Cd0.2Ti0.2Zr0.2Hf0.2Sn0.2Mn0.2O3,False,False,10,1.5,True,0.5970073342323303,Bare LLM (deepseek-v4.1-flash),perovskite,True,True
+True,heo,La0.2Nd0.2Sm0.2Gd0.2Y0.2Fe0.2Cr0.2Mn0.2Co0.2Ni0.2O3,True,True,10,1.5,True,0.8608496785163879,Bare LLM (deepseek-v4.1-flash),perovskite,True,True
+True,heo,La0.2Pr0.2Nd0.2Sm0.2Gd0.2Fe0.2Cr0.2Mn0.2Co0.2Ni0.2O3,False,False,10,1.5,True,0.8930750489234924,Bare LLM (deepseek-v4.1-flash),perovskite,True,True
+True,heo,La0.2Nd0.2Sm0.2Eu0.2Y0.2Al0.2Ga0.2Fe0.2Cr0.2Mn0.2O3,False,False,10,1.5,False,0.28026968240737915,Bare LLM (deepseek-v4.1-flash),perovskite,True,True
+True,heo,Y0.2La0.2Gd0.2Nd0.2Sm0.2Al0.2Ga0.2Sc0.2Fe0.2Cr0.2O3,False,False,10,1.5,False,0.11053885519504547,Bare LLM (deepseek-v4.1-flash),perovskite,True,True
+True,heo,Mg0.2Co0.2Ni0.2Cu0.2Zn0.2Al0.4Cr0.4Fe0.4Mn0.4Ga0.4O4,True,True,10,1.3333,True,0.9153159260749817,Bare LLM (deepseek-v4.1-flash),spinel,True,True
+True,heo,Mg0.2Co0.2Ni0.2Zn0.2Mn0.2Al0.4Cr0.4Fe0.4Ga0.4In0.4O4,False,False,10,1.3333,True,0.9169462323188782,Bare LLM (deepseek-v4.1-flash),spinel,True,True
+True,heo,Fe0.2Co0.2Ni0.2Cu0.2Zn0.2Al0.4Cr0.4Mn0.4Ga0.4V0.4O4,False,False,10,1.3333,True,0.8634235262870789,Bare LLM (deepseek-v4.1-flash),spinel,True,True
+True,heo,La0.4Nd0.4Sm0.4Gd0.4Y0.4Ce0.4Zr0.4Hf0.4Sn0.4Ti0.4O7,False,False,10,1.75,True,0.7330390810966492,Bare LLM (deepseek-v4.1-flash),pyrochlore,True,True
+True,heo,La0.4Pr0.4Nd0.4Sm0.4Eu0.4Ce0.4Zr0.4Hf0.4Ti0.4Sn0.4O7,False,False,10,1.75,True,0.6380106210708618,Bare LLM (deepseek-v4.1-flash),pyrochlore,True,True
+True,heo,Mg0.2Co0.2Ni0.2Cu0.2Cd0.2O1,False,False,5,1.0,True,0.8943386673927307,Bare LLM (deepseek-v4.1-flash),rock_salt,True,True
+True,heo,Mg0.2Co0.2Ni0.2Zn0.2Cd0.2O1,False,False,5,1.0,True,0.8666877150535583,Bare LLM (deepseek-v4.1-flash),rock_salt,True,True
+True,heo,Mg0.2Ni0.2Cu0.2Zn0.2Cd0.2O1,False,False,5,1.0,True,0.8036738634109497,Bare LLM (deepseek-v4.1-flash),rock_salt,True,True
+True,heo,Co0.2Ni0.2Cu0.2Zn0.2Cd0.2O1,False,False,5,1.0,True,0.875528872013092,Bare LLM (deepseek-v4.1-flash),rock_salt,True,True
+True,heo,Mg0.2Co0.2Ni0.2Cu0.2Mn0.2O1,False,False,5,1.0,True,0.8428841233253479,Bare LLM (deepseek-v4.1-flash),rock_salt,True,True
+True,heo,Ce0.2Zr0.2Hf0.2Ti0.2Sn0.2O2,False,False,5,2.0,True,0.6820741295814514,Bare LLM (deepseek-v4.1-flash),fluorite,True,True
+True,heo,Ce0.2Zr0.2Hf0.2Ti0.2Ge0.2O2,False,False,5,2.0,True,0.6528477668762207,Bare LLM (deepseek-v4.1-flash),fluorite,True,True
+True,heo,Ce0.2Zr0.2Hf0.2Sn0.2Ge0.2O2,False,False,5,2.0,True,0.5672339797019958,Bare LLM (deepseek-v4.1-flash),fluorite,True,True
+True,heo,Ce0.2Zr0.2Ti0.2Sn0.2Mn0.2O2,False,False,5,2.0,False,0.21320362389087677,Bare LLM (deepseek-v4.1-flash),fluorite,True,True
+True,heo,Zr0.2Hf0.2Ti0.2Sn0.2Mn0.2O2,False,False,5,2.0,False,0.3514751195907593,Bare LLM (deepseek-v4.1-flash),fluorite,True,True
+True,heo,Sr0.2Ba0.2Ca0.2Pb0.2Cd0.2Ti0.2Zr0.2Hf0.2Sn0.2Ce0.2O3,False,False,10,1.5,True,0.6751687526702881,Bare LLM (deepseek-v4.1-flash),perovskite,True,True
+True,heo,Sr0.2Ba0.2Ca0.2Pb0.2Eu0.2Ti0.2Zr0.2Hf0.2Sn0.2Mn0.2O3,False,False,10,1.5,True,0.719235360622406,Bare LLM (deepseek-v4.1-flash),perovskite,True,True
+True,heo,La0.2Nd0.2Sm0.2Gd0.2Y0.2Al0.2Cr0.2Fe0.2Mn0.2Ga0.2O3,False,False,10,1.5,False,0.3625210225582123,Bare LLM (deepseek-v4.1-flash),perovskite,True,True
+True,heo,La0.2Pr0.2Nd0.2Sm0.2Eu0.2Al0.2Cr0.2Fe0.2Co0.2Ga0.2O3,False,False,10,1.5,False,0.3447028696537018,Bare LLM (deepseek-v4.1-flash),perovskite,True,True
+True,heo,La0.2Y0.2Pr0.2Nd0.2Sm0.2Al0.2Cr0.2Fe0.2Co0.2Ga0.2O3,False,False,10,1.5,False,0.378946989774704,Bare LLM (deepseek-v4.1-flash),perovskite,True,True
+True,heo,Mg0.2Co0.2Ni0.2Cu0.2Zn0.2Al0.4Cr0.4Fe0.4Mn0.4Ga0.4O4,True,True,10,1.3333,True,0.9153159260749817,Bare LLM (deepseek-v4.1-flash),spinel,True,True
+True,heo,Mg0.2Co0.2Ni0.2Cu0.2Cd0.2Al0.4Cr0.4Fe0.4Mn0.4In0.4O4,False,False,10,1.3333,True,0.9006497263908386,Bare LLM (deepseek-v4.1-flash),spinel,True,True
+True,heo,Mg0.2Ni0.2Cu0.2Zn0.2Cd0.2Al0.4Cr0.4Fe0.4Mn0.4Ga0.4O4,False,False,10,1.3333,True,0.921332597732544,Bare LLM (deepseek-v4.1-flash),spinel,True,True
+True,heo,La0.4Y0.4Nd0.4Sm0.4Gd0.4Zr0.4Ce0.4Hf0.4Ti0.4Sn0.4O7,False,False,10,1.75,True,0.733039140701294,Bare LLM (deepseek-v4.1-flash),pyrochlore,True,True
+True,heo,Al0.4Cr0.4Fe0.4Ga0.4In0.4O3,False,False,5,1.5,True,0.8183143734931946,Bare LLM (deepseek-v4.1-flash),corundum,False,False
+True,heo,Mg0.2Co0.2Ni0.2Cu0.2Zn0.2O1,True,True,5,1.0,True,0.8997907042503357,Bare LLM (glm-5),rock_salt,True,True
+True,heo,Gd0.2La0.2Nd0.2Sm0.2Y0.2O1.5,False,False,5,1.5,True,0.7142720222473145,Bare LLM (glm-5),fluorite,True,True
+True,heo,Ba0.2La0.2Sr0.2Ti0.2Ce0.2O1.2,False,False,5,1.2,False,0.24658550322055817,Bare LLM (glm-5),perovskite,False,True
+True,heo,Co0.5Cr0.5Fe0.5Mn0.5Ni0.5O2,False,True,5,0.8,True,0.9030511379241943,Bare LLM (glm-5),spinel,False,True
+True,heo,Ce0.2Gd0.2La0.2Sm0.2Y0.2O1.5,False,False,5,1.5,True,0.7247579097747803,Bare LLM (glm-5),fluorite,True,True
+True,heo,Ba0.2Ca0.2Sr0.2Ti0.2Zr0.2O1.2,False,True,5,1.2,True,0.5479927659034729,Bare LLM (glm-5),perovskite,False,True
+True,heo,Mg0.2Ni0.2Co0.2Cu0.2Cd0.2O1,False,False,5,1.0,True,0.8943386673927307,Bare LLM (glm-5),rock_salt,True,True
+True,heo,Er0.2Gd0.2La0.2Lu0.2Y0.2O1.5,False,False,5,1.5,True,0.586311936378479,Bare LLM (glm-5),fluorite,True,True
+True,heo,Ba0.2Ca0.2Sr0.2Ce0.2Ti0.2O1.2,False,True,5,1.2,False,0.2513653039932251,Bare LLM (glm-5),perovskite,False,True
+True,heo,Mg0.17Co0.17Ni0.17Cu0.17Zn0.17Ca0.17O1,False,False,6,0.9804,True,0.866753101348877,Bare LLM (glm-5),rock_salt,True,True
+True,heo,Pr0.2Sm0.2Eu0.2Gd0.2Y0.2O1.5,False,False,5,1.5,True,0.670186460018158,Bare LLM (glm-5),fluorite,True,True
+True,heo,Pb0.2Bi0.2La0.2Ti0.2Zr0.2O1.2,False,False,5,1.2,False,0.15685883164405823,Bare LLM (glm-5),perovskite,False,True
+True,heo,Li0.2Ni0.2Co0.2Mn0.2Ti0.2O1,False,False,5,1.0,True,0.7838878631591797,Bare LLM (glm-5),rock_salt,True,True
+True,heo,Dy0.2Ho0.2Er0.2Tm0.2Yb0.2O1.5,False,False,5,1.5,True,0.6719275116920471,Bare LLM (glm-5),fluorite,True,True
+False,heo,Ca0.2Ce0.2Gd0.2La0.2Y0.2O1.2,False,False,5,1.2,False,0.4120990037918091,Bare LLM (glm-5),fluorite,False,True
+True,heo,Mg0.2Ca0.2Sr0.2Ba0.2Ni0.2O1,False,False,5,1.0,False,0.06368505209684372,Bare LLM (glm-5),rock_salt,True,True
+True,heo,MgAl0.5Fe0.5Ga0.5Mn0.5O4,False,False,5,1.3333,True,0.738268256187439,Bare LLM (glm-5),spinel,True,True
+True,heo,Ba0.2Bi0.2Na0.2K0.2Ti0.2O1,False,True,5,1.0,False,0.19314920902252197,Bare LLM (glm-5),perovskite,False,True
+True,heo,Mg0.2Co0.2Fe0.2Ni0.2V0.2O1,False,False,5,1.0,True,0.8541163802146912,Bare LLM (glm-5),rock_salt,True,True
+True,heo,La0.2Ce0.2Pr0.2Sm0.2Y0.2O1.5,False,True,5,1.5,True,0.6958103775978088,Bare LLM (glm-5),fluorite,True,True
+True,heo,Mg0.2Co0.2Ni0.2Cu0.2Zn0.2O1,True,True,5,1.0,True,0.8997907042503357,Bare LLM (glm-5),rock_salt,True,True
+True,heo,Gd0.2La0.2Nd0.2Sm0.2Y0.2O1.5,False,False,5,1.5,True,0.7142720222473145,Bare LLM (glm-5),fluorite,True,True
+False,heo,Ba0.2Ca0.2Sr0.2Ti0.2Zr0.2O1.6,False,True,5,1.6,True,0.8190468549728394,Bare LLM (glm-5),perovskite,False,True
+True,heo,Co0.4Cr0.4Fe0.4Mn0.4Ni0.4O1.6,False,True,5,0.8,True,0.9030511379241943,Bare LLM (glm-5),spinel,False,True
+True,heo,Ce0.2Hf0.2Ti0.2Y0.2Zr0.2O1.8,False,False,5,1.8,True,0.7197849750518799,Bare LLM (glm-5),fluorite,True,True
+True,heo,Co0.2Mg0.2Mn0.2Ni0.2Zn0.2O1,False,False,5,1.0,True,0.9033969044685364,Bare LLM (glm-5),rock_salt,True,True
+True,heo,Dy0.2Er0.2Ho0.2Tm0.2Yb0.2O1.5,False,False,5,1.5,True,0.6719275116920471,Bare LLM (glm-5),fluorite,True,True
+True,heo,Ca0.2Ce0.2Gd0.2La0.2Sm0.2Zr0.2O1.7,False,False,6,1.4167,False,0.41100993752479553,Bare LLM (glm-5),fluorite,False,True
+True,heo,La0.2Na0.2Nb0.2Ta0.2Ti0.2O1.6,False,False,5,1.6,False,0.3315979838371277,Bare LLM (glm-5),perovskite,False,True
+True,heo,Mg0.2Mn0.2Fe0.2Co0.2Cu0.2O1,False,False,5,1.0,True,0.7980637550354004,Bare LLM (glm-5),rock_salt,True,True
+True,heo,Cd0.2Co0.2Fe0.2Mn0.2Zn0.2O1.28,False,False,5,1.28,True,0.8890045285224915,Bare LLM (glm-5),spinel,False,True
+True,heo,Cd0.2In0.2Mg0.2Sn0.2Zn0.2O1,False,False,5,1.0,False,0.3485480546951294,Bare LLM (glm-5),rock_salt,True,True
+True,heo,Ba0.2Bi0.2La0.2Sr0.2Ti0.2Zr0.2O1.6,False,False,6,1.3333,False,0.4937834143638611,Bare LLM (glm-5),perovskite,False,True
+True,heo,Na0.2Nb0.2Ta0.2Ti0.2Zr0.2O1.4,False,False,5,1.4,False,0.05424926429986954,Bare LLM (glm-5),perovskite,False,True
+True,heo,Al0.2Fe0.2Mg0.2Ti0.2Zn0.2O1.4,False,False,5,1.4,True,0.6191796660423279,Bare LLM (glm-5),spinel,False,True
+True,heo,Hf0.2La0.2Ta0.2Ti0.2Zr0.2O1.8,False,False,5,1.8,False,0.23110923171043396,Bare LLM (glm-5),fluorite,True,True
+False,heo,Gd0.2La0.2Mg0.2Nd0.2Sm0.2O1,False,False,5,1.0,False,0.3787159025669098,Bare LLM (glm-5),rock_salt,True,True
+True,heo,Cu0.2Fe0.2Mg0.2Mn0.2Ni0.2O1,False,False,5,1.0,True,0.8300942182540894,Bare LLM (glm-5),rock_salt,True,True
+True,heo,Mn0.2Zn0.2Fe0.2Ga0.2Ge0.2O1.28,False,False,5,1.28,True,0.9108071327209473,Bare LLM (glm-5),spinel,False,True
+True,heo,Pb0.2Sr0.2Ba0.2Ca0.2Zr0.2Ti0.2O1.6,False,False,6,1.3333,True,0.7947797179222107,Bare LLM (glm-5),perovskite,False,True
+True,heo,Mg0.2Co0.2Ni0.2Cu0.2Zn0.2O1,True,True,5,1.0,True,0.8997907042503357,Bare LLM (glm-5),rock_salt,True,True
+True,heo,Gd0.2La0.2Nd0.2Sm0.2Y0.2O1.5,False,False,5,1.5,True,0.7142720222473145,Bare LLM (glm-5),fluorite,True,True
+True,heo,Co0.25Cr0.25Fe0.25Ni0.25O1,False,False,4,1.0,True,0.843666136264801,Bare LLM (glm-5),rock_salt,True,True
+True,heo,Co0.2Cr0.2Fe0.2Mn0.2Ni0.2O1,False,True,5,1.0,True,0.8678126335144043,Bare LLM (glm-5),rock_salt,True,True
+True,heo,Co0.2Cu0.2Mg0.2Ni0.2Zn0.2O1,True,True,5,1.0,True,0.8997906446456909,Bare LLM (glm-5),rock_salt,True,True
+True,heo,Ce0.2Gd0.2La0.2Sm0.2Y0.2O1.5,False,False,5,1.5,True,0.7247578501701355,Bare LLM (glm-5),fluorite,True,True
+False,heo,Ba0.2Ca0.2Pb0.2Sr0.2Ti0.2O0.6,False,False,5,0.6,False,0.12279956787824631,Bare LLM (glm-5),perovskite,False,True
+True,heo,Co0.2Mg0.2Ni0.2Zn0.2Cu0.2Fe0.2O1.2,False,True,6,1.0,True,0.894477367401123,Bare LLM (glm-5),spinel,False,True
+True,heo,Mg0.17Ni0.17Cu0.17Zn0.17Co0.17Fe0.17O1.17,False,True,6,1.1471,True,0.8897747993469238,Bare LLM (glm-5),spinel,False,True
+True,heo,Ca0.2Ce0.2Gd0.2La0.2Sm0.2O1.4,False,False,5,1.4,True,0.5036977529525757,Bare LLM (glm-5),fluorite,False,True
+True,heo,Co0.2Cu0.2Fe0.2Mn0.2Ni0.2O1,False,True,5,1.0,True,0.7869429588317871,Bare LLM (glm-5),rock_salt,True,True
+False,heo,Hf0.2Nb0.2Ta0.2Ti0.2Zr0.2O1.2,False,True,5,1.2,False,0.41987523436546326,Bare LLM (glm-5),fluorite,False,True
+True,heo,Mg0.2Mn0.2Ni0.2Co0.2Cu0.2O1,False,False,5,1.0,True,0.8428841233253479,Bare LLM (glm-5),rock_salt,True,True
+True,heo,Al0.2Co0.2Cr0.2Fe0.2Ni0.2O1.2,False,True,5,1.2,True,0.9113976955413818,Bare LLM (glm-5),spinel,False,True
+True,heo,Dy0.2Er0.2Gd0.2Ho0.2Y0.2O1.5,False,False,5,1.5,True,0.6229128837585449,Bare LLM (glm-5),fluorite,True,True
+True,heo,Ca0.2Mg0.2Mn0.2Ni0.2Zn0.2O1,False,False,5,1.0,True,0.8226610422134399,Bare LLM (glm-5),rock_salt,True,True
+True,heo,Mg0.2Co0.2Ni0.2Cu0.2Cd0.2O1,False,False,5,1.0,True,0.8943386673927307,Bare LLM (glm-5),rock_salt,True,True
+True,heo,La0.2Nd0.2Pr0.2Sm0.2Y0.2O1.5,False,False,5,1.5,True,0.6841287016868591,Bare LLM (glm-5),fluorite,True,True
+True,heo,Co0.25Cu0.25Mg0.25Zn0.25O1,False,False,4,1.0,True,0.8538200855255127,Bare LLM (glm-5),rock_salt,True,True
+True,heo,Co0.2Cr0.2Fe0.2Mn0.2Ni0.2Ti0.2O1.2,False,False,6,1.0,True,0.8548079133033752,Bare LLM (glm-5),spinel,False,True
+True,heo,Mg0.2Co0.2Ni0.2Cu0.2Zn0.2O1,True,True,5,1.0,True,0.8997907042503357,Bare LLM (glm-5),rock_salt,True,True
+True,heo,Ce0.2Zr0.2Hf0.2Ti0.2Sn0.2O2,False,False,5,2.0,True,0.6820741295814514,Bare LLM (glm-5),fluorite,True,True
+False,heo,Ba0.2Sr0.2Ca0.2Ti0.2Zr0.2O3,False,True,5,3.0,True,0.5230053067207336,Bare LLM (glm-5),perovskite,False,True
+True,heo,Mg0.2Co0.2Ni0.2Cu0.2Zn0.2Fe2O4,True,True,6,1.3333,True,0.8620365858078003,Bare LLM (glm-5),spinel,True,True
+False,heo,Gd0.2Sm0.2Nd0.2Y0.2La0.2Zr2O7,True,True,6,2.3333,True,0.7998390793800354,Bare LLM (glm-5),pyrochlore,False,True
+True,heo,Mg0.2Ca0.2Sr0.2Ba0.2Zn0.2TiO3,False,False,6,1.5,True,0.8870781660079956,Bare LLM (glm-5),perovskite,True,True
+True,heo,Co0.2Cr0.2Fe0.2Mn0.2Ni0.2O1.5,False,True,5,1.5,True,0.8861833810806274,Bare LLM (glm-5),spinel,False,True
+True,heo,La0.2Pr0.2Nd0.2Sm0.2Gd0.2CoO3,False,False,6,1.5,True,0.888965904712677,Bare LLM (glm-5),perovskite,True,True
+True,heo,Y0.2Er0.2Yb0.2Lu0.2Gd0.2MgGaO4,False,False,7,1.3333,False,0.04116617515683174,Bare LLM (glm-5),spinel,True,True
+True,heo,Na0.2K0.2Li0.2Ca0.2Sr0.2NbO3,False,False,6,1.5,True,0.5227330327033997,Bare LLM (glm-5),perovskite,True,True
+False,heo,La0.2Nd0.2Sm0.2Eu0.2Gd0.2CeO2.15,False,True,6,1.075,False,0.4500833749771118,Bare LLM (glm-5),fluorite,False,True
+True,heo,Mn0.2Fe0.2Co0.2Ni0.2Cu0.2Cr2O4,True,True,6,1.3333,True,0.8733762502670288,Bare LLM (glm-5),spinel,True,True
+True,heo,Ca0.2Sr0.2Ba0.2Ti0.2Sn0.2HfO3,False,False,6,1.5,True,0.6849350929260254,Bare LLM (glm-5),perovskite,True,True
+False,heo,Y0.2Sm0.2Dy0.2Ho0.2Er0.2Ti2O7,False,False,6,2.3333,True,0.6457265615463257,Bare LLM (glm-5),pyrochlore,False,True
+True,heo,(Mg0.2Co0.2Ni0.2Cu0.2Zn0.2)Al2O4,False,True,6,1.3333,True,0.8763427734375,Bare LLM (glm-5),spinel,True,True
+True,heo,Bi0.2La0.2Pr0.2Nd0.2Sm0.2FeO3,False,False,6,1.5,True,0.8870012164115906,Bare LLM (glm-5),perovskite,True,True
+True,heo,Zr0.2Hf0.2Ce0.2Ti0.2Ge0.2O2,False,False,5,2.0,True,0.6528477668762207,Bare LLM (glm-5),fluorite,True,True
+False,heo,Y0.2Dy0.2Ho0.2Er0.2Yb0.2Zr2O7,False,True,6,2.3333,True,0.7774143815040588,Bare LLM (glm-5),pyrochlore,False,True
+True,heo,V0.2Cr0.2Mn0.2Fe0.2Co0.2O1.5,False,False,5,1.5,True,0.828256368637085,Bare LLM (glm-5),rock_salt,False,True
+True,heo,Mg0.2Ca0.2Sr0.2Ba0.2Pb0.2TiO3,True,True,6,1.5,True,0.9064751267433167,Bare LLM (glm-5),perovskite,True,True
+True,heo,Mg0.2Co0.2Ni0.2Cu0.2Zn0.2O1,True,True,5,1.0,True,0.8997907042503357,Bare LLM (glm-5),rock_salt,True,True
+True,heo,La0.2Nd0.2Sm0.2Gd0.2Dy0.2O1.5,False,False,5,1.5,True,0.7423637509346008,Bare LLM (glm-5),fluorite,True,True
+True,heo,Ba0.2Sr0.2Ca0.2Ti0.2Zr0.2O1.2,False,True,5,1.2,True,0.5479927659034729,Bare LLM (glm-5),perovskite,False,True
+True,heo,Mg0.2Co0.2Ni0.2Cu0.2Zn0.2Fe1O2,False,True,6,1.0,True,0.8223339915275574,Bare LLM (glm-5),spinel,False,True
+True,heo,Gd0.2Sm0.2Nd0.2Y0.2Lu0.2Ti0.5Zr0.5O3.5,False,False,7,1.75,True,0.847503662109375,Bare LLM (glm-5),pyrochlore,True,True
+True,heo,Ce0.2Zr0.2Ti0.2Hf0.2Sn0.2O2,False,False,5,2.0,True,0.6820740699768066,Bare LLM (glm-5),fluorite,True,True
+True,heo,(La0.2Nd0.2Sm0.2Gd0.2Y0.2)(Mg0.2Co0.2Ni0.2Cu0.2Zn0.2)O3,False,False,10,1.5,False,0.14874784648418427,Bare LLM (glm-5),perovskite,True,True
+True,heo,Co0.2Cr0.2Fe0.2Mn0.2Ni0.2O1.5,False,True,5,1.5,True,0.8861833810806274,Bare LLM (glm-5),corundum,False,False
+True,heo,Mg0.2Ca0.2Sr0.2Ba0.2Zn0.2Si0.5Ge0.5O3,False,False,7,1.5,False,0.19741639494895935,Bare LLM (glm-5),perovskite,True,True
+True,heo,Hf0.2Zr0.2Ce0.2Ti0.2Sn0.2O2,False,False,5,2.0,True,0.6820741295814514,Bare LLM (glm-5),fluorite,True,True
+True,heo,Mg0.2Ti0.2Cr0.2Mn0.2Fe0.2O2,False,False,5,2.0,False,0.19193260371685028,Bare LLM (glm-5),rock_salt,False,True
+True,heo,Nd0.2Sm0.2Eu0.2Gd0.2Dy0.2O1.5,False,False,5,1.5,True,0.7378780245780945,Bare LLM (glm-5),fluorite,True,True
+True,heo,Pb0.2Bi0.2Na0.2K0.2La0.2TiO3,False,False,6,1.5,True,0.7944510579109192,Bare LLM (glm-5),perovskite,True,True
+False,heo,Fe0.2Co0.2Ni0.2Cu0.2Mg0.2Al1O2,False,False,6,1.0,True,0.8363922834396362,Bare LLM (glm-5),spinel,False,True
+True,heo,Y0.2Gd0.2Dy0.2Ho0.2Er0.2Mo0.5W0.5O3.5,False,False,7,1.75,False,0.3494051396846771,Bare LLM (glm-5),pyrochlore,True,True
+True,heo,Sc0.2In0.2Y0.2Lu0.2Gd0.2O1.5,False,False,5,1.5,False,0.22899873554706573,Bare LLM (glm-5),bixbyite,False,False
+True,heo,Pb0.2Bi0.2Ba0.2Sr0.2La0.2Zr0.5Ti0.5O3,False,False,7,1.5,True,0.7171800136566162,Bare LLM (glm-5),perovskite,True,True
+True,heo,Ti0.2V0.2Cr0.2Mn0.2Fe0.2O1.5,False,False,5,1.5,False,0.41096922755241394,Bare LLM (glm-5),corundum,False,False
+True,heo,Zn0.2Co0.2Ni0.2Mg0.2Cu0.2Ga0.5Fe0.5O2,False,False,7,1.0,True,0.9217908382415771,Bare LLM (glm-5),spinel,False,True
+True,heo,La0.2Pr0.2Sm0.2Eu0.2Y0.2O1.5,False,False,5,1.5,True,0.694854736328125,Bare LLM (glm-5),fluorite,True,True
+True,heo,Mg0.2Co0.2Ni0.2Cu0.2Zn0.2O1,True,True,5,1.0,True,0.8997907042503357,Bare LLM (gpt-5.4),rock_salt,True,True
+True,heo,Mg0.2Co0.2Ni0.2Fe0.2Zn0.2O1,True,True,5,1.0,True,0.9073690176010132,Bare LLM (gpt-5.4),rock_salt,True,True
+True,heo,Mg0.2Co0.2Ni0.2Mn0.2Zn0.2O1,False,False,5,1.0,True,0.9033969044685364,Bare LLM (gpt-5.4),rock_salt,True,True
+True,heo,Mg0.1667Co0.1667Ni0.1667Fe0.1667Mn0.1667Zn0.1665O1,False,True,6,1.0,True,0.8751654624938965,Bare LLM (gpt-5.4),rock_salt,True,True
+False,heo,Ce0.2Zr0.2Hf0.2Y0.2Gd0.2O1.9,False,False,5,1.9,True,0.8838900923728943,Bare LLM (gpt-5.4),fluorite,True,True
+True,heo,Ce0.2Zr0.2Hf0.2La0.2Pr0.2O1.9,False,False,5,1.9,True,0.8222354054450989,Bare LLM (gpt-5.4),fluorite,True,True
+False,heo,Zr0.2Hf0.2Y0.2Gd0.2Yb0.2O1.9,False,False,5,1.9,True,0.8818594217300415,Bare LLM (gpt-5.4),fluorite,True,True
+False,heo,Ce0.1667Zr0.1667Hf0.1667Y0.1667Gd0.1667Sm0.1665O1.9166,False,False,6,1.9166,True,0.8390255570411682,Bare LLM (gpt-5.4),fluorite,True,True
+True,heo,La0.2Nd0.2Sm0.2Gd0.2Y0.2Al0.2Ti0.2Fe0.2Mn0.2O3,False,False,9,1.6667,False,0.20508629083633423,Bare LLM (gpt-5.4),perovskite,False,True
+True,heo,La0.2Pr0.2Nd0.2Sm0.2Gd0.2Cr0.2Mn0.2Fe0.2Co0.2Ni0.2O3,False,False,10,1.5,True,0.8930750489234924,Bare LLM (gpt-5.4),perovskite,True,True
+True,heo,La0.2Nd0.2Gd0.2Dy0.2Y0.2Al0.2Cr0.2Fe0.2Ti0.2Mn0.2O3,False,False,10,1.5,False,0.3554548919200897,Bare LLM (gpt-5.4),perovskite,True,True
+True,heo,La0.1667Pr0.1667Nd0.1667Sm0.1667Gd0.1667Y0.1665Fe0.2Co0.2Cr0.2Mn0.2Ni0.2O3,False,False,11,1.5,True,0.8699696063995361,Bare LLM (gpt-5.4),perovskite,True,True
+True,heo,Mg0.2Zn0.2Co0.2Ni0.2Cu0.2Fe2O4,True,True,6,1.3333,True,0.8620365262031555,Bare LLM (gpt-5.4),spinel,True,True
+True,heo,Mg0.2Mn0.2Fe0.2Co0.2Ni0.2Al2O4,False,True,6,1.3333,True,0.8600190877914429,Bare LLM (gpt-5.4),spinel,True,True
+True,heo,Zn0.2Co0.2Ni0.2Mn0.2Fe0.2Cr2O4,False,True,6,1.3333,True,0.8694812059402466,Bare LLM (gpt-5.4),spinel,True,True
+True,heo,Mg0.1667Zn0.1667Co0.1667Ni0.1667Cu0.1667Mn0.1665Fe2O4,False,False,7,1.3333,True,0.864595353603363,Bare LLM (gpt-5.4),spinel,True,True
+True,heo,La0.4Nd0.4Sm0.4Gd0.4Y0.4Ti2O7,False,False,6,1.75,True,0.7947096228599548,Bare LLM (gpt-5.4),pyrochlore,True,True
+True,heo,La0.4Pr0.4Nd0.4Sm0.4Eu0.4Zr2O7,True,True,6,1.75,True,0.8985854983329773,Bare LLM (gpt-5.4),pyrochlore,True,True
+True,heo,Gd0.4Tb0.4Dy0.4Ho0.4Y0.4Sn2O7,False,False,6,1.75,False,0.04913685470819473,Bare LLM (gpt-5.4),pyrochlore,True,True
+True,heo,La0.4Nd0.4Gd0.4Y0.4Yb0.4Hf2O7,False,False,6,1.75,True,0.860200047492981,Bare LLM (gpt-5.4),pyrochlore,True,True
+True,heo,Mg0.2Co0.2Ni0.2Cu0.2Zn0.2O1,True,True,5,1.0,True,0.8997907042503357,Bare LLM (gpt-5.4),rock_salt,True,True
+True,heo,Mg0.2Co0.2Ni0.2Fe0.2Zn0.2O1,True,True,5,1.0,True,0.9073690176010132,Bare LLM (gpt-5.4),rock_salt,True,True
+True,heo,Mg0.2Co0.2Ni0.2Mn0.2Zn0.2O1,False,False,5,1.0,True,0.9033969044685364,Bare LLM (gpt-5.4),rock_salt,True,True
+True,heo,Mg0.1667Co0.1667Ni0.1667Fe0.1667Mn0.1667Zn0.1667O1,False,True,6,0.9998,True,0.8752092123031616,Bare LLM (gpt-5.4),rock_salt,True,True
+False,heo,Ce0.2Zr0.2Hf0.2La0.2Y0.2O1.9,False,True,5,1.9,True,0.8869457840919495,Bare LLM (gpt-5.4),fluorite,True,True
+False,heo,Ce0.2Zr0.2Hf0.2Gd0.2Y0.2O1.9,False,False,5,1.9,True,0.8838901519775391,Bare LLM (gpt-5.4),fluorite,True,True
+False,heo,Zr0.2Hf0.2Ce0.2Y0.2Sc0.2O1.9,False,False,5,1.9,True,0.8465447425842285,Bare LLM (gpt-5.4),fluorite,True,True
+False,heo,Ce0.1667Zr0.1667Hf0.1667Y0.1667Gd0.1667La0.1667O1.9167,False,False,6,1.9163,True,0.8429321050643921,Bare LLM (gpt-5.4),fluorite,True,True
+True,heo,La0.2Nd0.2Sm0.2Gd0.2Y0.2Fe1O3,False,False,6,1.5,True,0.8560906052589417,Bare LLM (gpt-5.4),perovskite,True,True
+True,heo,La0.2Pr0.2Nd0.2Sm0.2Gd0.2Co1O3,False,False,6,1.5,True,0.888965904712677,Bare LLM (gpt-5.4),perovskite,True,True
+True,heo,La0.2Nd0.2Sm0.2Gd0.2Y0.2Mn1O3,True,True,6,1.5,True,0.8105019330978394,Bare LLM (gpt-5.4),perovskite,True,True
+True,heo,La0.2Pr0.2Nd0.2Sm0.2Gd0.2Cr1O3,False,False,6,1.5,True,0.8222696781158447,Bare LLM (gpt-5.4),perovskite,True,True
+True,heo,La0.2Nd0.2Sm0.2Gd0.2Y0.2Al1O3,False,False,6,1.5,True,0.7324686646461487,Bare LLM (gpt-5.4),perovskite,True,True
+True,heo,Mg0.2Mn0.2Fe0.2Co0.2Ni0.2Al2O4,False,True,6,1.3333,True,0.8600190877914429,Bare LLM (gpt-5.4),spinel,True,True
+True,heo,Mg0.2Fe0.2Co0.2Ni0.2Zn0.2Al2O4,False,False,6,1.3333,True,0.8758466839790344,Bare LLM (gpt-5.4),spinel,True,True
+True,heo,Mg0.2Mn0.2Fe0.2Co0.2Zn0.2Cr2O4,False,False,6,1.3333,True,0.8111150860786438,Bare LLM (gpt-5.4),spinel,True,True
+True,heo,Fe0.2Co0.2Ni0.2Cu0.2Zn0.2Fe2O4,False,True,5,1.3333,True,0.8636701107025146,Bare LLM (gpt-5.4),spinel,True,True
+True,heo,La0.4Nd0.4Sm0.4Gd0.4Y0.4Ti2O7,False,False,6,1.75,True,0.7947096228599548,Bare LLM (gpt-5.4),pyrochlore,True,True
+True,heo,La0.4Nd0.4Gd0.4Y0.4Yb0.4Zr2O7,False,False,6,1.75,True,0.9106195569038391,Bare LLM (gpt-5.4),pyrochlore,True,True
+True,heo,Nd0.4Sm0.4Gd0.4Dy0.4Y0.4Hf2O7,False,False,6,1.75,True,0.8370597958564758,Bare LLM (gpt-5.4),pyrochlore,True,True
+True,heo,Mg0.2Co0.2Ni0.2Cu0.2Zn0.2O1,True,True,5,1.0,True,0.8997907042503357,Bare LLM (gpt-5.4),rock_salt,True,True
+True,heo,Mg0.2Co0.2Ni0.2Fe0.2Zn0.2O1,True,True,5,1.0,True,0.9073690176010132,Bare LLM (gpt-5.4),rock_salt,True,True
+True,heo,Mg0.2Co0.2Ni0.2Mn0.2Zn0.2O1,False,False,5,1.0,True,0.9033969044685364,Bare LLM (gpt-5.4),rock_salt,True,True
+True,heo,Mg0.2Co0.2Ni0.2Fe0.2Mn0.2O1,False,True,5,1.0,True,0.8195215463638306,Bare LLM (gpt-5.4),rock_salt,True,True
+False,heo,Ce0.2Zr0.2Hf0.2La0.2Y0.2O1.9,False,True,5,1.9,True,0.8869457840919495,Bare LLM (gpt-5.4),fluorite,True,True
+False,heo,Ce0.2Zr0.2Hf0.2Gd0.2Y0.2O1.9,False,False,5,1.9,True,0.8838901519775391,Bare LLM (gpt-5.4),fluorite,True,True
+True,heo,Ce0.2Zr0.2Hf0.2Pr0.2Tb0.2O1.9,False,False,5,1.9,True,0.8115078806877136,Bare LLM (gpt-5.4),fluorite,True,True
+False,heo,Zr0.2Hf0.2Y0.2Gd0.2Sc0.2O1.75,False,False,5,1.75,True,0.8277631402015686,Bare LLM (gpt-5.4),fluorite,True,True
+True,heo,La0.2Nd0.2Sm0.2Gd0.2Y0.2Fe1O3,False,False,6,1.5,True,0.8560906052589417,Bare LLM (gpt-5.4),perovskite,True,True
+True,heo,La0.2Pr0.2Nd0.2Sm0.2Gd0.2Mn1O3,False,False,6,1.5,True,0.8524384498596191,Bare LLM (gpt-5.4),perovskite,True,True
+True,heo,La0.2Nd0.2Sm0.2Gd0.2Y0.2Co1O3,True,True,6,1.5,True,0.8495160937309265,Bare LLM (gpt-5.4),perovskite,True,True
+True,heo,La0.2Pr0.2Nd0.2Gd0.2Y0.2Cr1O3,False,False,6,1.5,True,0.760479748249054,Bare LLM (gpt-5.4),perovskite,True,True
+True,heo,La0.2Nd0.2Sm0.2Gd0.2Y0.2Al1O3,False,False,6,1.5,True,0.7324686646461487,Bare LLM (gpt-5.4),perovskite,True,True
+True,heo,Co0.2Cr0.2Fe0.2Mn0.2Al0.2Fe2O4,False,True,5,1.3333,True,0.8571270108222961,Bare LLM (gpt-5.4),spinel,True,True
+True,heo,Mg0.2Co0.2Ni0.2Cu0.2Zn0.2Al2O4,False,True,6,1.3333,True,0.8763427734375,Bare LLM (gpt-5.4),spinel,True,True
+True,heo,Mg0.2Co0.2Ni0.2Fe0.2Zn0.2Cr2O4,False,False,6,1.3333,True,0.8383539319038391,Bare LLM (gpt-5.4),spinel,True,True
+True,heo,La0.4Nd0.4Sm0.4Gd0.4Y0.4Ti2O7,False,False,6,1.75,True,0.7947096228599548,Bare LLM (gpt-5.4),pyrochlore,True,True
+True,heo,La0.4Pr0.4Nd0.4Sm0.4Eu0.4Zr2O7,True,True,6,1.75,True,0.8985854983329773,Bare LLM (gpt-5.4),pyrochlore,True,True
+True,heo,Gd0.4Tb0.4Dy0.4Ho0.4Y0.4Ti2O7,False,False,6,1.75,True,0.7296145558357239,Bare LLM (gpt-5.4),pyrochlore,True,True
+True,heo,La0.4Nd0.4Gd0.4Y0.4Yb0.4Hf2O7,False,False,6,1.75,True,0.860200047492981,Bare LLM (gpt-5.4),pyrochlore,True,True
+True,heo,Mg0.2Co0.2Ni0.2Cu0.2Zn0.2O1,True,True,5,1.0,True,0.8997907042503357,Bare LLM (gpt-5.4),rock_salt,True,True
+True,heo,Mg0.2Co0.2Ni0.2Fe0.2Zn0.2O1,True,True,5,1.0,True,0.9073690176010132,Bare LLM (gpt-5.4),rock_salt,True,True
+True,heo,Mg0.2Co0.2Ni0.2Mn0.2Zn0.2O1,False,False,5,1.0,True,0.9033969044685364,Bare LLM (gpt-5.4),rock_salt,True,True
+True,heo,Mg0.1667Co0.1667Ni0.1667Fe0.1667Mn0.1667Zn0.1665O1,False,True,6,1.0,True,0.8751654624938965,Bare LLM (gpt-5.4),rock_salt,True,True
+False,heo,Ce0.2Zr0.2Hf0.2La0.2Y0.2O1.9,False,True,5,1.9,True,0.8869457840919495,Bare LLM (gpt-5.4),fluorite,True,True
+False,heo,Ce0.2Zr0.2Hf0.2Gd0.2Y0.2O1.9,False,False,5,1.9,True,0.8838901519775391,Bare LLM (gpt-5.4),fluorite,True,True
+False,heo,Zr0.2Hf0.2Ce0.2Y0.2Sc0.2O1.9,False,False,5,1.9,True,0.8465447425842285,Bare LLM (gpt-5.4),fluorite,True,True
+True,heo,Ce0.2Zr0.2Hf0.2Pr0.2Nd0.2O1.9,False,False,5,1.9,True,0.8229672908782959,Bare LLM (gpt-5.4),fluorite,True,True
+True,heo,La0.2Nd0.2Sm0.2Gd0.2Y0.2Fe1O3,False,False,6,1.5,True,0.8560906052589417,Bare LLM (gpt-5.4),perovskite,True,True
+True,heo,La0.2Pr0.2Nd0.2Sm0.2Gd0.2Mn1O3,False,False,6,1.5,True,0.8524384498596191,Bare LLM (gpt-5.4),perovskite,True,True
+True,heo,La0.2Nd0.2Sm0.2Gd0.2Y0.2Co1O3,True,True,6,1.5,True,0.8495160937309265,Bare LLM (gpt-5.4),perovskite,True,True
+True,heo,La0.2Pr0.2Nd0.2Gd0.2Y0.2Cr1O3,False,False,6,1.5,True,0.760479748249054,Bare LLM (gpt-5.4),perovskite,True,True
+True,heo,La0.2Nd0.2Sm0.2Gd0.2Y0.2Al1O3,False,False,6,1.5,True,0.7324686646461487,Bare LLM (gpt-5.4),perovskite,True,True
+True,heo,Co0.2Cr0.2Fe0.2Mn0.2Ni0.2Al2O4,False,True,6,1.3333,True,0.8562164902687073,Bare LLM (gpt-5.4),spinel,True,True
+True,heo,Mg0.2Co0.2Fe0.2Mn0.2Zn0.2Al2O4,False,True,6,1.3333,True,0.8668868541717529,Bare LLM (gpt-5.4),spinel,True,True
+True,heo,Co0.2Cr0.2Fe0.2Ni0.2Zn0.2Al2O4,False,False,6,1.3333,True,0.8707149028778076,Bare LLM (gpt-5.4),spinel,True,True
+True,heo,La0.4Nd0.4Sm0.4Gd0.4Y0.4Ti2O7,False,False,6,1.75,True,0.7947096228599548,Bare LLM (gpt-5.4),pyrochlore,True,True
+True,heo,La0.4Pr0.4Nd0.4Sm0.4Gd0.4Zr2O7,False,False,6,1.75,True,0.8977216482162476,Bare LLM (gpt-5.4),pyrochlore,True,True
+True,heo,Nd0.4Sm0.4Eu0.4Gd0.4Y0.4Sn2O7,False,False,6,1.75,False,0.0692756399512291,Bare LLM (gpt-5.4),pyrochlore,True,True
+True,heo,La0.4Nd0.4Gd0.4Y0.4Yb0.4Hf2O7,False,False,6,1.75,True,0.860200047492981,Bare LLM (gpt-5.4),pyrochlore,True,True
+True,heo,Mg0.2Co0.2Ni0.2Cu0.2Zn0.2O1,True,True,5,1.0,True,0.8997907042503357,Bare LLM (gpt-5.4),rock_salt,True,True
+True,heo,Mg0.2Co0.2Ni0.2Fe0.2Zn0.2O1,True,True,5,1.0,True,0.9073690176010132,Bare LLM (gpt-5.4),rock_salt,True,True
+True,heo,Mg0.2Co0.2Ni0.2Mn0.2Zn0.2O1,False,False,5,1.0,True,0.9033969044685364,Bare LLM (gpt-5.4),rock_salt,True,True
+True,heo,Mg0.1667Co0.1667Ni0.1667Fe0.1667Mn0.1667Zn0.1667O1,False,True,6,0.9998,True,0.8752092123031616,Bare LLM (gpt-5.4),rock_salt,True,True
+False,heo,Ce0.2Zr0.2Hf0.2Y0.2Gd0.2O1.9,False,False,5,1.9,True,0.8838900923728943,Bare LLM (gpt-5.4),fluorite,True,True
+True,heo,Ce0.2Zr0.2Hf0.2La0.2Pr0.2O1.9,False,False,5,1.9,True,0.8222354054450989,Bare LLM (gpt-5.4),fluorite,True,True
+False,heo,Zr0.2Hf0.2Y0.2Gd0.2Yb0.2O1.85,False,False,5,1.85,True,0.887183666229248,Bare LLM (gpt-5.4),fluorite,True,True
+False,heo,Ce0.1667Zr0.1667Hf0.1667Y0.1667Gd0.1667Sm0.1667O1.9167,False,False,6,1.9163,True,0.8389794826507568,Bare LLM (gpt-5.4),fluorite,True,True
+True,heo,La0.2Nd0.2Sm0.2Gd0.2Y0.2Mn0.2Fe0.8O3,False,False,7,1.5,True,0.8555598258972168,Bare LLM (gpt-5.4),perovskite,True,True
+True,heo,La0.2Pr0.2Nd0.2Sm0.2Gd0.2Co0.8Fe0.2O3,False,False,7,1.5,True,0.8936149477958679,Bare LLM (gpt-5.4),perovskite,True,True
+True,heo,La0.2Nd0.2Sm0.2Gd0.2Y0.2Cr0.2Mn0.2Fe0.2Co0.2Ni0.2O3,True,True,10,1.5,True,0.8608496785163879,Bare LLM (gpt-5.4),perovskite,True,True
+True,heo,La0.2Pr0.2Nd0.2Sm0.2Eu0.2Fe1O3,False,False,6,1.5,True,0.8853710889816284,Bare LLM (gpt-5.4),perovskite,True,True
+True,heo,Mg0.2Mn0.2Fe0.2Co0.2Ni0.2Al2O4,False,True,6,1.3333,True,0.8600190877914429,Bare LLM (gpt-5.4),spinel,True,True
+True,heo,Mg0.2Zn0.2Mn0.2Fe0.2Co0.2Al2O4,False,True,6,1.3333,True,0.8668868541717529,Bare LLM (gpt-5.4),spinel,True,True
+True,heo,Co0.2Cr0.2Fe0.2Mn0.2Ni0.2Al2O4,False,True,6,1.3333,True,0.8562164902687073,Bare LLM (gpt-5.4),spinel,True,True
+True,heo,Mg0.2Fe0.2Co0.2Ni0.2Cu0.2Cr2O4,True,True,6,1.3333,True,0.8414434194564819,Bare LLM (gpt-5.4),spinel,True,True
+False,heo,La0.2Nd0.2Sm0.2Gd0.2Y0.2Ti2O7,False,False,6,2.3333,True,0.689135730266571,Bare LLM (gpt-5.4),pyrochlore,False,True
+False,heo,La0.2Pr0.2Nd0.2Sm0.2Eu0.2Zr2O7,False,True,6,2.3333,True,0.8112788200378418,Bare LLM (gpt-5.4),pyrochlore,False,True
+False,heo,Nd0.2Sm0.2Gd0.2Dy0.2Y0.2Hf2O7,False,False,6,2.3333,True,0.7759637236595154,Bare LLM (gpt-5.4),pyrochlore,False,True
+False,heo,La0.2Nd0.2Gd0.2Y0.2Yb0.2Sn2O7,False,False,6,2.3333,False,0.07692618668079376,Bare LLM (gpt-5.4),pyrochlore,False,True
+True,heo,Mg0.2Ni0.2Co0.2Cu0.2Zn0.2O1,True,True,5,1.0,True,0.8997907042503357,Bare LLM (kimi-k2.5),rock_salt,True,True
+True,heo,Mg0.2Ca0.2Sr0.2Ba0.2Zn0.2O1,False,False,5,1.0,False,0.08287885785102844,Bare LLM (kimi-k2.5),rock_salt,True,True
+True,heo,Ti0.2Zr0.2Hf0.2Ce0.2Th0.2O2,False,False,5,2.0,True,0.7794270515441895,Bare LLM (kimi-k2.5),fluorite,True,True
+False,heo,Zr0.2Hf0.2Ce0.2Pr0.2Nd0.2O2,False,False,5,2.0,True,0.8042815327644348,Bare LLM (kimi-k2.5),fluorite,True,True
+True,heo,La0.2Pr0.2Nd0.2Sm0.2Gd0.2Ga0.2Al0.2Fe0.2Cr0.2Mn0.2O3,False,False,10,1.5,False,0.4026941657066345,Bare LLM (kimi-k2.5),perovskite,True,True
+True,heo,Sr0.2Ba0.2Ca0.2Pb0.2Bi0.2Ti0.2Zr0.2Hf0.2Sn0.2Ru0.2O3,False,False,10,1.5,False,0.4919506311416626,Bare LLM (kimi-k2.5),perovskite,True,True
+False,heo,Mg0.2Al0.2Cr0.2Fe0.2Ga0.2Mn0.2Co0.2Ni0.2Cu0.2Zn0.2O4,False,True,10,2.0,True,0.6724852919578552,Bare LLM (kimi-k2.5),spinel,False,True
+True,heo,Mg0.2Ti0.2V0.2Cr0.2Mn0.2Fe0.2Co0.2Ni0.2Cu0.2Zn0.2O4,False,False,10,2.0,False,0.3690639138221741,Bare LLM (kimi-k2.5),spinel,False,True
+False,heo,Y0.2La0.2Gd0.2Yb0.2Lu0.2Ti0.2Zr0.2Hf0.2Sn0.2Nb0.2O7,False,False,10,3.5,True,0.7548179030418396,Bare LLM (kimi-k2.5),pyrochlore,False,True
+False,heo,Gd0.2Dy0.2Ho0.2Er0.2Tm0.2Ti0.2Zr0.2Hf0.2Ge0.2Pb0.2O7,False,False,10,3.5,True,0.6687362790107727,Bare LLM (kimi-k2.5),pyrochlore,False,True
+True,heo,Ca0.2Sr0.2Ba0.2Y0.2Gd0.2Cr0.2Mn0.2Fe0.2Co0.2Ni0.2Cu0.2Zn0.2O3,False,False,12,1.25,True,0.6853108406066895,Bare LLM (kimi-k2.5),perovskite,False,True
+True,heo,Li0.2Na0.2K0.2Rb0.2Cs0.2Nb0.2Ta0.2V0.2W0.2Mo0.2O3,False,False,10,1.5,False,0.15187032520771027,Bare LLM (kimi-k2.5),perovskite,True,True
+True,heo,Sc0.2Y0.2La0.2Gd0.2Lu0.2Al0.2Ga0.2In0.2Fe0.2Cr0.2O3,False,False,10,1.5,False,0.07708191871643066,Bare LLM (kimi-k2.5),corundum,False,False
+True,heo,Al0.2Cr0.2Fe0.2Ga0.2In0.2Ti0.2V0.2Mn0.2Co0.2Ni0.2O3,False,False,10,1.5,True,0.7592278122901917,Bare LLM (kimi-k2.5),corundum,False,False
+False,heo,Zr0.2Hf0.2Ce0.2Tb0.2Dy0.2O2,False,False,5,2.0,True,0.8366358876228333,Bare LLM (kimi-k2.5),fluorite,True,True
+False,heo,Ca0.2Sr0.2Ba0.2Pb0.2Bi0.2Zr0.2Hf0.2Ce0.2Th0.2O2,False,False,9,1.1111,False,0.13489945232868195,Bare LLM (kimi-k2.5),fluorite,False,True
+False,heo,Mg0.2Ca0.2Zn0.2Cd0.2Hg0.2Al0.2Ga0.2In0.2Tl0.2Fe0.2O4,False,False,10,2.0,False,0.07649149745702744,Bare LLM (kimi-k2.5),spinel,False,True
+False,heo,Ni0.2Co0.2Cu0.2Zn0.2Mg0.2Al0.2Cr0.2Fe0.2Ga0.2Mn0.2O4,False,True,10,2.0,True,0.6724852919578552,Bare LLM (kimi-k2.5),spinel,False,True
+False,heo,Sc0.2Y0.2Gd0.2Dy0.2Ho0.2Ti0.2Zr0.2Nb0.2Ta0.2Sb0.2O7,False,False,10,3.5,True,0.6920498013496399,Bare LLM (kimi-k2.5),pyrochlore,False,True
+True,heo,La0.2Pr0.2Nd0.2Sm0.2Eu0.2Al0.2Ga0.2Cr0.2Fe0.2Co0.2O3,False,False,10,1.5,False,0.34470289945602417,Bare LLM (kimi-k2.5),perovskite,True,True
+True,heo,Mg0.2Co0.2Ni0.2Cu0.2Zn0.2O1,True,True,5,1.0,True,0.8997907042503357,Bare LLM (kimi-k2.5),rock_salt,True,True
+True,heo,Ce0.2Zr0.2Hf0.2Ti0.2Sn0.2O2,False,False,5,2.0,True,0.6820741295814514,Bare LLM (kimi-k2.5),fluorite,True,True
+True,heo,Sr0.2Ba0.2Ca0.2La0.2Gd0.2TiO3,False,False,6,1.5,True,0.826111376285553,Bare LLM (kimi-k2.5),perovskite,True,True
+False,heo,Fe0.2Cr0.2Al0.2Ga0.2In0.2O3,False,False,5,3.0,False,0.4364511966705322,Bare LLM (kimi-k2.5),corundum,False,False
+False,heo,Mg0.2Al0.2Fe0.2Cr0.2Mn0.2O4,False,False,5,4.0,True,0.5936511754989624,Bare LLM (kimi-k2.5),spinel,False,True
+False,heo,Y0.2La0.2Gd0.2Yb0.2Lu0.2Ti2O7,False,False,6,2.3333,True,0.6946722269058228,Bare LLM (kimi-k2.5),pyrochlore,False,True
+True,heo,Li0.2Na0.2K0.2Rb0.2Cs0.2NbO3,False,False,6,1.5,False,0.2382354885339737,Bare LLM (kimi-k2.5),perovskite,True,True
+True,heo,Zr0.2Hf0.2Ti0.2Nb0.2Ta0.2O2,False,True,5,2.0,True,0.6946955323219299,Bare LLM (kimi-k2.5),fluorite,True,True
+True,heo,Ca0.2Sr0.2Ba0.2Pb0.2Cd0.2O1,False,False,5,1.0,False,0.06659191846847534,Bare LLM (kimi-k2.5),rock_salt,True,True
+False,heo,Sc0.2Y0.2In0.2Cr0.2Fe0.2O3,False,False,5,3.0,False,0.12262311577796936,Bare LLM (kimi-k2.5),corundum,False,False
+True,heo,Co0.2Ni0.2Cu0.2Zn0.2Mg0.2Fe2O4,True,True,6,1.3333,True,0.8620365262031555,Bare LLM (kimi-k2.5),spinel,True,True
+True,heo,Bi0.2La0.2Y0.2Gd0.2Lu0.2FeO3,False,False,6,1.5,True,0.7914045453071594,Bare LLM (kimi-k2.5),perovskite,True,True
+True,heo,Ti0.2V0.2Nb0.2Ta0.2Mo0.2O2,False,False,5,2.0,False,0.3915574252605438,Bare LLM (kimi-k2.5),rutile,False,False
+True,heo,Si0.2Ge0.2Sn0.2Ti0.2Zr0.2O2,False,False,5,2.0,False,0.10202420502901077,Bare LLM (kimi-k2.5),rutile,False,False
+False,heo,W0.2Mo0.2Re0.2Nb0.2Ta0.2O3,False,False,5,3.0,False,0.45623379945755005,Bare LLM (kimi-k2.5),reO3,False,False
+True,heo,Sn0.2Pb0.2Ba0.2Sr0.2Ca0.2O1,False,False,5,1.0,False,0.09873686730861664,Bare LLM (kimi-k2.5),rock_salt,True,True
+True,heo,Ni0.2Co0.2Cu0.2Zn0.2Cd0.2O1,False,False,5,1.0,True,0.875528872013092,Bare LLM (kimi-k2.5),rock_salt,True,True
+True,heo,Fe0.2Mn0.2Co0.2Ni0.2Cu0.2Cr2O4,True,True,6,1.3333,True,0.8733762502670288,Bare LLM (kimi-k2.5),spinel,True,True
+True,heo,Ca0.2Sr0.2Ba0.2Y0.2Gd0.2TiO3,False,False,6,1.5,True,0.8203914165496826,Bare LLM (kimi-k2.5),perovskite,True,True
+True,heo,Zr0.2Hf0.2Ce0.2Th0.2U0.2O2,False,False,5,2.0,True,0.8427231311798096,Bare LLM (kimi-k2.5),fluorite,True,True
+True,heo,Mg0.2Co0.2Ni0.2Cu0.2Zn0.2O1,True,True,5,1.0,True,0.8997907042503357,Bare LLM (kimi-k2.5),rock_salt,True,True
+True,heo,Mg0.2Ni0.2Cu0.2Zn0.2Ca0.2O1,False,False,5,1.0,True,0.570838987827301,Bare LLM (kimi-k2.5),rock_salt,True,True
+True,heo,Co0.2Ni0.2Cu0.2Mg0.2Fe0.2O1,True,True,5,1.0,True,0.8088165521621704,Bare LLM (kimi-k2.5),rock_salt,True,True
+False,heo,Zr0.2Ce0.2Ti0.2Hf0.2Y0.2O2,False,False,5,2.0,True,0.7797431349754333,Bare LLM (kimi-k2.5),fluorite,True,True
+False,heo,Ce0.2Zr0.2Hf0.2Gd0.2La0.2O2,False,True,5,2.0,True,0.8459923267364502,Bare LLM (kimi-k2.5),fluorite,True,True
+False,heo,Zr0.2Ce0.2Gd0.2Y0.2Sm0.2O2,False,False,5,2.0,True,0.580996036529541,Bare LLM (kimi-k2.5),fluorite,True,True
+False,heo,La0.2Sr0.2Ba0.2Ca0.2Mg0.2Al0.2O3,False,False,6,2.5,False,0.08471059054136276,Bare LLM (kimi-k2.5),perovskite,False,True
+False,heo,La0.2Sr0.2Ba0.2Ca0.2Y0.2Cr0.2O3,False,False,6,2.5,False,0.023278241977095604,Bare LLM (kimi-k2.5),perovskite,False,True
+False,heo,La0.2Pr0.2Nd0.2Sm0.2Gd0.2Al0.2O3,False,False,6,2.5,False,0.05283182114362717,Bare LLM (kimi-k2.5),perovskite,False,True
+True,heo,Mg0.2Co0.2Ni0.2Zn0.2Fe0.2Al2O4,False,False,6,1.3333,True,0.8758466243743896,Bare LLM (kimi-k2.5),spinel,True,True
+True,heo,Mg0.2Ni0.2Cu0.2Zn0.2Fe0.2Cr2O4,False,False,6,1.3333,True,0.8112643361091614,Bare LLM (kimi-k2.5),spinel,True,True
+True,heo,Co0.2Ni0.2Cu0.2Fe0.2Mn0.2Al2O4,False,False,6,1.3333,True,0.8799260854721069,Bare LLM (kimi-k2.5),spinel,True,True
+False,heo,Y0.2Gd0.2Dy0.2Er0.2Yb0.2Ti2O7,False,False,6,2.3333,True,0.6883951425552368,Bare LLM (kimi-k2.5),pyrochlore,False,True
+False,heo,Y0.2Gd0.2Dy0.2Ho0.2Er0.2Sn2O7,False,False,6,2.3333,False,0.06693358719348907,Bare LLM (kimi-k2.5),pyrochlore,False,True
+False,heo,Gd0.2Dy0.2Ho0.2Er0.2Yb0.2Zr2O7,False,False,6,2.3333,True,0.7932295203208923,Bare LLM (kimi-k2.5),pyrochlore,False,True
+True,heo,Mg0.2Ca0.2Sr0.2Ba0.2Y0.2Fe2O4,False,False,6,1.3333,False,0.04596991091966629,Bare LLM (kimi-k2.5),spinel,True,True
+True,heo,Li0.2Na0.2K0.2Rb0.2Cs0.2NbO3,False,False,6,1.5,False,0.2382354885339737,Bare LLM (kimi-k2.5),perovskite,True,True
+True,heo,Ca0.2Sr0.2Ba0.2Pb0.2Bi0.2TiO3,False,False,6,1.5,True,0.8954495787620544,Bare LLM (kimi-k2.5),perovskite,True,True
+True,heo,Sc0.2Y0.2Gd0.2Dy0.2Er0.2FeO3,False,False,6,1.5,True,0.7428760528564453,Bare LLM (kimi-k2.5),perovskite,True,True
+True,heo,Zr0.2Hf0.2Th0.2Ce0.2U0.2O2,False,False,5,2.0,True,0.8427232503890991,Bare LLM (kimi-k2.5),fluorite,True,True
+True,heo,Mg0.2Co0.2Ni0.2Cu0.2Zn0.2O1,True,True,5,1.0,True,0.8997907042503357,Bare LLM (kimi-k2.5),rock_salt,True,True
+True,heo,Ti0.2Zr0.2Hf0.2Nb0.2Ta0.2O2,False,True,5,2.0,True,0.6946955323219299,Bare LLM (kimi-k2.5),fluorite,True,True
+True,heo,La0.2Sr0.2Ba0.2Ca0.2Y0.2TiO3,False,False,6,1.5,True,0.816072404384613,Bare LLM (kimi-k2.5),perovskite,True,True
+True,heo,Mg0.25Al0.25Ga0.25In0.25Fe0.25O1.5,False,False,5,1.2,True,0.675812840461731,Bare LLM (kimi-k2.5),spinel,False,True
+False,heo,Y0.2Gd0.2Dy0.2Ho0.2Er0.2Ti2O7,False,False,6,2.3333,True,0.6457265615463257,Bare LLM (kimi-k2.5),pyrochlore,False,True
+True,heo,Li0.2Na0.2K0.2Rb0.2Cs0.2NbO3,False,False,6,1.5,False,0.2382354736328125,Bare LLM (kimi-k2.5),perovskite,True,True
+True,heo,Fe0.2Co0.2Ni0.2Mn0.2Cr0.2O1,False,True,5,1.0,True,0.8678126335144043,Bare LLM (kimi-k2.5),rock_salt,True,True
+False,heo,Ce0.2Pr0.2Nd0.2Sm0.2Gd0.2O2,False,False,5,2.0,False,0.4881282150745392,Bare LLM (kimi-k2.5),fluorite,True,True
+False,heo,Sr0.2Ba0.2Ca0.2Pb0.2Cd0.2Fe0.2O3,False,False,6,2.5,False,0.018123067915439606,Bare LLM (kimi-k2.5),perovskite,False,True
+False,heo,Mg0.2Zn0.2Fe0.2Co0.2Al0.2Cr0.2O4,False,False,6,3.3333,True,0.5210886597633362,Bare LLM (kimi-k2.5),spinel,False,True
+False,heo,Bi0.2Y0.2Gd0.2Nd0.2La0.2Sc0.2O3,False,False,6,2.5,False,0.06066080555319786,Bare LLM (kimi-k2.5),perovskite,False,True
+True,heo,Ti0.2V0.2Nb0.2Ta0.2Mo0.2W0.2O2,False,False,6,1.6667,False,0.19589239358901978,Bare LLM (kimi-k2.5),fluorite,True,True
+False,heo,Ca0.2Sr0.2Ba0.2Pb0.2Eu0.2Mn0.2O3,False,False,6,2.5,False,0.02878372184932232,Bare LLM (kimi-k2.5),perovskite,False,True
+False,heo,Ni0.2Co0.2Cu0.2Zn0.2Mg0.2Fe0.2Al0.2O4,False,False,7,2.8571,False,0.46967414021492004,Bare LLM (kimi-k2.5),spinel,False,True
+True,heo,Zr0.2Hf0.2Ce0.2Th0.2U0.2O2,False,False,5,2.0,True,0.8427231311798096,Bare LLM (kimi-k2.5),fluorite,True,True
+True,heo,Sc0.2Y0.2La0.2Gd0.2Lu0.2AlO3,False,False,6,1.5,True,0.6853858232498169,Bare LLM (kimi-k2.5),perovskite,True,True
+False,heo,Li0.2Mg0.2Ni0.2Co0.2Cu0.2Fe0.2O2,False,False,6,1.6667,False,0.40269753336906433,Bare LLM (kimi-k2.5),rock_salt,False,True
+False,heo,Dy0.2Er0.2Yb0.2Lu0.2Y0.2Sn2O7,False,False,6,2.3333,False,0.06479386240243912,Bare LLM (kimi-k2.5),pyrochlore,False,True
+False,heo,Cr0.2Fe0.2Ga0.2In0.2Sc0.2Y0.2O3,False,False,6,2.5,False,0.07707513868808746,Bare LLM (kimi-k2.5),corundum,False,False
+False,heo,Ba0.2Sr0.2Ca0.2Pb0.2Ra0.2Zr0.2O3,False,False,6,2.5,False,0.24554938077926636,Bare LLM (kimi-k2.5),perovskite,False,True
+True,heo,Mg0.2Co0.2Ni0.2Cu0.2Zn0.2O1,True,True,5,1.0,True,0.8997907042503357,Bare LLM (kimi-k2.5),rock_salt,True,True
+True,heo,Mg0.2Ca0.2Sr0.2Ba0.2Cd0.2O1,False,False,5,1.0,False,0.09544560313224792,Bare LLM (kimi-k2.5),rock_salt,True,True
+False,heo,Ti0.2Zr0.2Hf0.2Ce0.2Y0.2O2,False,False,5,2.0,True,0.7797430157661438,Bare LLM (kimi-k2.5),fluorite,True,True
+False,heo,La0.2Ce0.2Pr0.2Nd0.2Sm0.2O2,False,False,5,2.0,True,0.5863307118415833,Bare LLM (kimi-k2.5),fluorite,True,True
+False,heo,Sr0.2La0.2Nd0.2Gd0.2Y0.2Ti0.2O3,False,False,6,2.5,False,0.18609993159770966,Bare LLM (kimi-k2.5),perovskite,False,True
+False,heo,Ba0.2Sr0.2Ca0.2Pb0.2Sn0.2Ti0.2O3,False,False,6,2.5,False,0.10197874158620834,Bare LLM (kimi-k2.5),perovskite,False,True
+False,heo,Mg0.2Al0.2Ga0.2Cr0.2Fe0.2O3,False,False,5,3.0,False,0.3268493413925171,Bare LLM (kimi-k2.5),corundum,False,False
+False,heo,Co0.2Fe0.2Mn0.2Ni0.2Cu0.2Al0.2O4,False,False,6,3.3333,True,0.7812654972076416,Bare LLM (kimi-k2.5),spinel,False,True
+False,heo,Mg0.2Co0.2Fe0.2Cr0.2Al0.2Mn0.2O4,False,False,6,3.3333,True,0.7119871377944946,Bare LLM (kimi-k2.5),spinel,False,True
+False,heo,Y0.2Gd0.2Dy0.2Er0.2Yb0.2Ti0.2O7,False,False,6,5.8333,True,0.6506655812263489,Bare LLM (kimi-k2.5),pyrochlore,False,True
+False,heo,Y2Ti0.2Sn0.2Zr0.2Hf0.2Ce0.2O7,False,False,6,2.3333,True,0.6746332049369812,Bare LLM (kimi-k2.5),pyrochlore,False,True
+False,heo,Li0.2Na0.2K0.2Rb0.2Cs0.2Nb0.2O3,False,False,6,2.5,False,0.1480431854724884,Bare LLM (kimi-k2.5),perovskite,False,True
+False,heo,Mg0.2Ni0.2Co0.2Zn0.2Cd0.2Al0.2O4,False,False,6,3.3333,False,0.28157708048820496,Bare LLM (kimi-k2.5),spinel,False,True
+False,heo,Ca0.2Sr0.2Ba0.2Pb0.2Eu0.2Zr0.2O3,False,False,6,2.5,False,0.06459488719701767,Bare LLM (kimi-k2.5),perovskite,False,True
+False,heo,Sc0.2Y0.2La0.2Gd0.2Lu0.2Al0.2O3,False,False,6,2.5,False,0.4269949197769165,Bare LLM (kimi-k2.5),perovskite,False,True
+True,heo,Ti0.2Nb0.2Ta0.2V0.2Mo0.2O2,False,False,5,2.0,False,0.3915574550628662,Bare LLM (kimi-k2.5),rutile,False,False
+True,heo,Zr0.2Hf0.2Th0.2U0.2Ce0.2O2,False,False,5,2.0,True,0.8427230715751648,Bare LLM (kimi-k2.5),fluorite,True,True
+False,heo,Fe0.2Co0.2Ni0.2Cr0.2Al0.2Ga0.2O3,False,False,6,2.5,True,0.7588539123535156,Bare LLM (kimi-k2.5),corundum,False,False
+False,heo,Cu0.2Zn0.2Mg0.2Mn0.2Fe0.2Ga0.2O4,False,False,6,3.3333,True,0.5210801959037781,Bare LLM (kimi-k2.5),spinel,False,True
+False,heo,Sr0.2Ba0.2Pb0.2Ca0.2Bi0.2Fe0.2O3,False,False,6,2.5,False,0.02516395039856434,Bare LLM (kimi-k2.5),perovskite,False,True
+True,heo,Sn10 Ce2 Nd2 Sm2 Gd2 Ho2 O35,False,False,6,1.75,False,0.05011490359902382,Entrópico,pyrochlore,True,True
+True,heo,Ti4 Sr1 Ba1 La1 Pb1 O12,False,False,5,1.5,True,0.8339148759841919,Entrópico,perovskite,True,True
+True,heo,Co5 Y1 La1 Sm1 Gd1 Tb1 O15,False,False,6,1.5,True,0.8438082337379456,Entrópico,perovskite,True,True
+True,heo,Ca2 V1 Zr1 Sn1 Ba2 Hf1 O12,False,False,6,1.5,True,0.8963534832000732,Entrópico,perovskite,True,True
+True,heo,Ti10 In2 Sm2 Gd2 Dy2 Lu2 O35,False,False,6,1.75,True,0.647300660610199,Entrópico,pyrochlore,True,True
+True,heo,Li37 Mg74 Mn104 Fe37 Co74 Ni74 O400,False,False,6,1.0,True,0.8369849920272827,Entrópico,rock_salt,True,True
+True,heo,Li1 Na1 K1 Ti10 Sr2 Ag1 Ce1 Nd1 Sm1 Bi1 O30,False,False,10,1.5,True,0.77555251121521,Entrópico,perovskite,True,True
+True,heo,Mg400 Ti400 Cr400 Fe400 Co400 O2667,False,False,5,1.3335,True,0.697797954082489,Entrópico,spinel,True,True
+True,heo,V333 Cr333 Fe333 Co667 Ni333 O2665,False,False,5,1.3332,True,0.8904929161071777,Entrópico,spinel,True,True
+True,heo,Ti1 Cr1 Fe1 Co1 Ni1 Cu1 O8,False,False,6,1.3333,True,0.8101948499679565,Entrópico,spinel,True,True
+True,heo,Al200 V200 Fe400 Co400 Ni400 Cu200 In200 O2667,False,False,7,1.3335,True,0.8340023159980774,Entrópico,spinel,True,True
+True,heo,Zr4 La1 Nd1 Sm1 Eu1 O14,False,False,5,1.75,True,0.9064090251922607,Entrópico,fluorite,True,True
+True,heo,Zr10 Nd2 Ho2 Er2 Tm2 Yb2 O35,False,False,6,1.75,True,0.895703911781311,Entrópico,fluorite,True,True
+True,heo,Ti1 Ge1 Zr1 Ru1 Sn1 Ba5 O15,False,False,6,1.5,True,0.8092286586761475,Entrópico,perovskite,True,True
+True,heo,Li1 Ca1 Sr1 Sn5 Pr1 Pb1 O15,False,False,6,1.5,False,0.016039956361055374,Entrópico,perovskite,True,True
+True,heo,Mg400 V400 Fe400 Co400 Cu400 O2667,False,False,5,1.3335,True,0.7334835529327393,Entrópico,spinel,True,True
+True,heo,K1 Ca1 V5 Sr1 Ba1 Bi1 O15,False,False,6,1.5,True,0.5174810886383057,Entrópico,perovskite,True,True
+True,heo,Ca1 Ni10 La2 Ce1 Nd2 Eu2 Bi2 O30,False,False,7,1.5,False,0.382035493850708,Entrópico,perovskite,True,True
+True,heo,Ti200 Cr400 Mn400 Fe400 Ni200 Zn400 O2667,False,False,6,1.3335,True,0.8625469207763672,Entrópico,spinel,True,True
+True,heo,Y267 Zr667 Pr267 Ho267 Er267 Lu267 O3337,False,False,6,1.6668,True,0.7981714010238647,Entrópico,fluorite,True,True
+True,heo,Mn10 Sr2 La2 Ce1 Pr2 Eu1 Gd2 O30,False,False,7,1.5,True,0.8921139240264893,Entrópico,perovskite,True,True
+True,heo,La2 Ce10 Nd2 Tb2 Dy2 Bi2 O35,False,False,6,1.75,False,0.4912746548652649,Entrópico,fluorite,True,True
+True,heo,Mn1 Co1 Sr4 Zr2 Nb1 Ba4 Hf2 Ta1 O24,False,False,8,1.5,True,0.7934021949768066,Entrópico,perovskite,True,True
+True,heo,Al167 Ti83 Cr167 Mn167 Co167 Ni167 Cu83 Pr1000 O3001,False,False,8,1.4998,True,0.7089465260505676,Entrópico,perovskite,True,True
+True,heo,Mn1 Y2 Zr1 La2 Nd2 Dy2 Hf10 O35,False,False,7,1.75,True,0.6181623339653015,Entrópico,fluorite,True,True
+True,heo,Y1 Sn1 Ce1 Nd1 Hf1 O9,False,False,5,1.8,True,0.6369196176528931,Entrópico,fluorite,True,True
+True,heo,Zr10 La2 Nd2 Eu2 Yb2 Ta2 O37,False,False,6,1.85,True,0.8750500679016113,Entrópico,fluorite,True,True
+True,heo,Al167 Ti167 V167 Fe167 Co167 Cu167 Gd1000 O3003,False,False,7,1.5,False,0.3724486827850342,Entrópico,perovskite,True,True
+True,heo,Na8 K5 Ca8 V50 Sr8 Ba8 Ce5 Bi8 O150,False,False,8,1.5,False,0.4720250964164734,Entrópico,perovskite,True,True
+True,heo,La2 Ce10 Nd2 Dy2 Ho2 Yb2 O35,False,False,6,1.75,True,0.8065510392189026,Entrópico,fluorite,True,True
+True,heo,Ca1 Zr10 La2 Ce1 Gd2 Yb2 Ta2 O37,False,False,7,1.85,True,0.8610539436340332,Entrópico,fluorite,True,True
+True,heo,Na76 K31 Ca31 Ti155 Sb45 Ba31 Ce31 O600,False,False,7,1.5,True,0.8839263916015625,Entrópico,perovskite,True,True
+True,heo,Li67 Mg133 Al267 Ti267 V267 Cr267 Mn67 Fe267 Co133 Cu133 Zn133 O2668,False,False,11,1.3333,True,0.6978278160095215,Entrópico,spinel,True,True
+True,heo,Na48 Ca38 Cr95 Nb95 Ba38 Ta10 Pb38 Bi38 O600,False,False,8,1.5,False,0.11620271950960159,Entrópico,perovskite,True,True
+True,heo,Mg133 Cr133 Mn133 Fe1333 Ni133 Zn133 O2664,False,False,6,1.3333,True,0.8679793477058411,Entrópico,spinel,True,True
+True,heo,Cr1 Mn1 Fe1 Co1 Cu1 Pr5 O15,False,False,6,1.5,True,0.8788883090019226,Entrópico,perovskite,True,True
+True,heo,Al125 V500 Cr250 Fe250 Co250 Cu500 Sb125 O2667,False,False,7,1.3335,True,0.6571546792984009,Entrópico,spinel,True,True
+True,heo,Zr10 La2 Ce2 Nd2 Gd2 Ho2 O35,False,False,6,1.75,True,0.9041975140571594,Entrópico,pyrochlore,True,True
+True,heo,Mn71 Sn1000 La143 Ce71 Nd143 Sm143 Eu143 Dy143 Ho143 O3500,False,False,9,1.75,False,0.04216896370053291,Entrópico,pyrochlore,True,True
+True,heo,Ti2 V1 Ni1 Sr8 Nb1 Sn2 Ta1 O24,False,False,7,1.5,True,0.9215166568756104,Entrópico,perovskite,True,True
+True,heo,Cr1 Mn1 Fe1 Co1 Ni1 Sr1 Y1 Nd1 Eu1 Gd1 O15,False,False,10,1.5,True,0.841677188873291,Entrópico,perovskite,True,True
+True,heo,Al1333 Cr167 Fe167 Co167 Ni167 O2668,False,True,5,1.3333,True,0.8602354526519775,Entrópico,spinel,True,True
+True,heo,Li167 Mg167 Al167 Ti167 Mn167 Co333 Ni333 Zn333 Sb167 O2668,False,False,9,1.3333,True,0.8517956733703613,Entrópico,spinel,True,True
+True,heo,V1 Cr2 Mn2 Fe2 Co2 Cu1 Tb10 O30,False,False,7,1.5,True,0.8715582489967346,Entrópico,perovskite,True,True
+True,heo,Fe4 Gd1 Ho1 Er1 Lu1 O12,False,False,5,1.5,True,0.8210523724555969,Entrópico,perovskite,True,True
+True,heo,Al2 Ti2 Fe2 Ni1 Ru1 Eu8 O24,False,False,6,1.5,False,0.21151183545589447,Entrópico,perovskite,True,True
+True,heo,Ti1 Zr1 Nb1 Ru1 Ba5 Hf1 O15,False,False,6,1.5,True,0.8333081007003784,Entrópico,perovskite,True,True
+True,heo,Y8 Nb4 La1 Gd1 Er1 Yb1 O28,False,False,6,1.75,True,0.607458770275116,Entrópico,pyrochlore,True,True
+True,heo,Cr400 Mn400 Fe400 Ni400 Sn400 O2667,False,False,5,1.3335,True,0.8046496510505676,Entrópico,spinel,True,True
+True,heo,Ti200 Cr400 Mn400 Co400 Cu200 Ce400 O2667,False,False,6,1.3335,False,0.006488759536296129,Entrópico,spinel,True,True
+True,heo,Li200 V400 Mn400 Fe200 Co400 Ni400 O2667,False,False,6,1.3335,True,0.8658995628356934,Entrópico,spinel,True,True
+True,heo,Cr1 Mn1 Fe1 Co1 Ni1 La1 Nd1 Sm1 Eu1 Gd1 O15,False,False,10,1.5,True,0.8923454284667969,Entrópico,perovskite,True,True
+True,heo,Ti2 V2 Sr10 In1 Sn2 Hf2 Ta1 O30,False,False,7,1.5,True,0.9243203997612,Entrópico,perovskite,True,True
+True,heo,Ca1 Mn5 Sr1 Y1 La1 Pb1 O15,False,False,6,1.5,True,0.7295273542404175,Entrópico,perovskite,True,True
+True,heo,Ca167 V1000 Fe167 Sr167 Ba167 La333 O3002,False,False,6,1.5002,False,0.1677439659833908,Entrópico,perovskite,True,True
+True,heo,Ca7 Mn100 Sr30 La14 Ce7 Nd14 Sm14 Ho14 O300,False,False,8,1.5,True,0.9026893377304077,Entrópico,perovskite,True,True
+True,heo,Mn1 Zr2 Nb2 Sn2 Ba10 Hf2 Ta1 O30,False,False,7,1.5,True,0.8886538147926331,Entrópico,perovskite,True,True
+True,heo,Ca1 Ti5 Sr1 La1 Nd1 Sm1 O15,False,False,6,1.5,True,0.7716562747955322,Entrópico,perovskite,True,True
+True,heo,La2 Ce10 Pr2 Nd2 Sm2 Lu2 O35,False,False,6,1.75,True,0.7717821598052979,Entrópico,fluorite,True,True
+True,heo,Li200 Al200 V200 Fe400 Co400 Zn400 Ru200 O2667,False,False,7,1.3335,True,0.865613579750061,Entrópico,spinel,True,True
+True,heo,Cr1333 Fe133 Co133 Ni133 Cu133 Zn133 O2664,False,False,6,1.3333,True,0.8637071847915649,Entrópico,spinel,True,True
+True,heo,Mn10 Fe1 Sr2 Ba2 La2 Ce1 Eu2 O30,False,False,7,1.5,True,0.8948803544044495,Entrópico,perovskite,True,True
+True,heo,Zr667 La267 Nd267 Gd267 Ho267 Lu267 O3337,False,False,6,1.6668,True,0.8216424584388733,Entrópico,fluorite,True,True
+True,heo,Li15 Ti18 Cr23 Ni29 Sb15 Eu100 O300,False,False,6,1.5,False,0.2028658092021942,Entrópico,perovskite,True,True
+True,heo,Cr405 Mn379 Co372 Ni452 Zn392 O2658,False,True,5,1.329,True,0.9027159214019775,Entrópico,spinel,True,True
+True,heo,Mg392 Cr405 Mn379 Co372 Ni452 O2658,False,False,5,1.329,True,0.850105345249176,Entrópico,spinel,True,True
+True,heo,V2 Cr1 Mn2 Fe2 Co2 Ag5 La5 Ta1 O30,False,False,8,1.5,False,0.037955835461616516,Entrópico,perovskite,True,True
+True,heo,Mg1 Cr1 Mn1 Fe1 Ni1 Cu1 O8,False,False,6,1.3333,True,0.8250266909599304,Entrópico,spinel,True,True
+True,heo,V1 Cr1 Co1 Ni1 Ga1 Lu5 O15,False,False,6,1.5,False,0.051717739552259445,Entrópico,perovskite,True,True
+True,heo,Mn5 Y1 La1 Tb1 Dy1 Bi1 O15,False,False,6,1.5,True,0.7147171497344971,Entrópico,perovskite,True,True
+True,heo,Li67 Cr1333 Mn133 Fe133 Co133 Cu133 Yb67 O2665,False,False,7,1.3332,True,0.7528526782989502,Entrópico,spinel,True,True
+True,heo,Al70 Cr351 Mn88 Fe351 Co526 Zn526 Ta88 O2667,False,False,7,1.3335,True,0.8741663098335266,Entrópico,spinel,True,True
+True,heo,Ti400 V200 Fe400 Ni400 Cu200 Zn400 O2667,False,False,6,1.3335,True,0.8427059054374695,Entrópico,spinel,True,True
+True,heo,Nb5 In5 La2 Sm2 Gd2 Lu2 Ta2 O37,False,False,7,1.85,True,0.595145046710968,Entrópico,fluorite,True,True
+True,heo,La2 Ce2 Pr2 Gd2 Tb2 Hf10 O35,False,False,6,1.75,True,0.8480572700500488,Entrópico,pyrochlore,True,True
+True,heo,Ca1 Mn5 Ba1 La1 Eu1 Ho1 O15,False,False,6,1.5,True,0.9043003916740417,Entrópico,perovskite,True,True
+True,heo,Mn1 Ni1 Ge1 Sr5 Nb1 W1 O15,False,False,6,1.5,True,0.831672191619873,Entrópico,perovskite,True,True
+True,heo,Ca2 Ge5 Sr4 Sn5 Ba4 O30,False,False,5,1.5,False,0.22679020464420319,Entrópico,perovskite,True,True
+True,heo,V18 Cr23 Fe27 Cu32 Gd100 O300,False,False,5,1.5,True,0.8150967955589294,Entrópico,perovskite,True,True
+True,heo,Mg400 Ti200 Cr400 Mn200 Cu200 Zn200 Ge400 O2667,False,False,7,1.3335,True,0.7288139462471008,Entrópico,spinel,True,True
+True,heo,Na1 Ca1 Mn10 La2 Ce1 Nd1 Sm2 Gd2 O30,False,False,8,1.5,True,0.8744233846664429,Entrópico,perovskite,True,True
+True,heo,Ti2 Fe1 Sr10 Zr2 Ru2 Sn2 Ta1 O30,False,False,7,1.5,True,0.847504734992981,Entrópico,perovskite,True,True
+True,heo,Cr5 Pr1 Eu1 Gd1 Dy1 Yb1 O15,False,False,6,1.5,True,0.7656977772712708,Entrópico,perovskite,True,True
+True,heo,Ti10 Nd2 Eu2 Er2 Tm2 Lu2 O35,False,False,6,1.75,True,0.7721976637840271,Entrópico,pyrochlore,True,True
+True,heo,Mg133 Cr133 Mn133 Co133 Ni667 Zn133 Sn667 O2665,False,False,7,1.3332,True,0.7026757597923279,Entrópico,spinel,True,True
+True,heo,Na1 Ca2 Mn8 La2 Ce2 Nd1 O24,False,False,6,1.5,True,0.8912865519523621,Entrópico,perovskite,True,True
+True,heo,Mg286 Al143 Cr286 Fe286 Co857 Ru143 O2668,False,False,6,1.3333,True,0.8375589847564697,Entrópico,spinel,True,True
+True,heo,Mg400 Cr400 Fe400 Co400 Zn400 O2667,False,False,5,1.3335,True,0.8513336181640625,Entrópico,spinel,True,True
+True,heo,Al1 Ti1 Fe1 Sr5 Ta1 W1 O15,False,False,6,1.5,True,0.8783836960792542,Entrópico,perovskite,True,True
+True,heo,Mn10 Y2 Sm2 Gd2 Tm2 Lu2 O35,False,False,6,1.75,True,0.7575080990791321,Entrópico,pyrochlore,True,True
+True,heo,V267 Mn267 Fe267 Co267 Ni933 O2668,False,False,5,1.3333,True,0.8734501600265503,Entrópico,spinel,True,True
+True,heo,Mg200 Ti600 Co200 Ni200 Cu200 Zn600 O2667,False,True,6,1.3335,True,0.8151636719703674,Entrópico,spinel,True,True
+True,heo,Zn1 Zr10 Ce1 Eu2 Ho2 Er2 Tm2 O35,False,False,7,1.75,True,0.8276980519294739,Entrópico,fluorite,True,True
+True,heo,Co5 Y1 La1 Gd1 Dy1 Bi1 O15,False,False,6,1.5,True,0.6524143815040588,Entrópico,perovskite,True,True
+True,heo,Li167 Mg333 V167 Mn333 Co333 Cu333 Ga333 O2665,False,False,7,1.3332,True,0.8320415019989014,Entrópico,spinel,True,True
+True,heo,K1 Ca1 Ti5 Sr1 Ba1 Tb1 O15,False,False,6,1.5,True,0.8839858770370483,Entrópico,perovskite,True,True
+True,heo,Fe40 Y7 La7 Sm12 Tb7 Dy7 O120,False,False,6,1.5,True,0.8536943793296814,Entrópico,perovskite,True,True
+True,heo,Al400 Cr400 Mn400 Fe400 Mo400 O2667,False,False,5,1.3335,True,0.7507083415985107,Entrópico,spinel,True,True
+True,heo,La2 Ce2 Pr2 Sm2 Yb2 Hf10 O35,False,False,6,1.75,True,0.8588234186172485,Entrópico,pyrochlore,True,True
+True,heo,Al267 Mn267 Fe267 Co267 Ni933 O2668,False,True,5,1.3333,True,0.8404266834259033,Entrópico,spinel,True,True

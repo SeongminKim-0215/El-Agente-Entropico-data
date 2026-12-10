@@ -1,0 +1,6 @@
+composition,synthesizability_score,structure_file
+Al20Cu20Fe15Ni15Pd15Pt15,0.905143,grafico-runs/hea_six_design/structures/Al20Cu20Fe15Ni15Pd15Pt15_fcc_sqs.cif
+Al20Cu20Mn15Ni15Pd15Pt15,0.901362,grafico-runs/hea_six_design/structures/Al20Cu20Mn15Ni15Pd15Pt15_fcc_sqs.cif
+Al20Co20Cu15Ni15Pd15Pt15,0.899022,grafico-runs/hea_six_design/structures/Al20Co20Cu15Ni15Pd15Pt15_fcc_sqs.cif
+Co25Cu20Fe15Mn15Ni15Pt10,0.894260,grafico-runs/hea_six_design/structures/Co25Cu20Fe15Mn15Ni15Pt10_fcc_sqs.cif
+Co20Cr20Cu15Fe15Mn15Ni15,0.893902,grafico-runs/hea_six_design/structures/Co20Cr20Cu15Fe15Mn15Ni15_fcc_sqs.cif

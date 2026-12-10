@@ -1,0 +1,387 @@
+{
+ "adsorption": {
+  "rows": [
+   {
+    "name": "IrPdPtRhRu_111_H_0",
+    "alloy": "IrPdPtRhRu",
+    "facet": "111",
+    "adsorbate": "H",
+    "DFT": -0.45367648347089506,
+    "MACE-OC20": -0.3152313232421875,
+    "UMA-OC25": -0.3503295129931381
+   },
+   {
+    "name": "IrPdPtRhRu_111_H_1",
+    "alloy": "IrPdPtRhRu",
+    "facet": "111",
+    "adsorbate": "H",
+    "DFT": -0.4257254688075367,
+    "MACE-OC20": -0.3517913818359375,
+    "UMA-OC25": -0.3345303199978922
+   },
+   {
+    "name": "IrPdPtRhRu_111_H_2",
+    "alloy": "IrPdPtRhRu",
+    "facet": "111",
+    "adsorbate": "H",
+    "DFT": -0.42265939082940385,
+    "MACE-OC20": -0.3348236083984375,
+    "UMA-OC25": -0.3060544165414818
+   },
+   {
+    "name": "IrPdPtRhRu_111_OH_0",
+    "alloy": "IrPdPtRhRu",
+    "facet": "111",
+    "adsorbate": "OH",
+    "DFT": 0.6259436515779857,
+    "MACE-OC20": 0.7708835601806641,
+    "UMA-OC25": 0.6817875438274896
+   },
+   {
+    "name": "IrPdPtRhRu_111_OH_1",
+    "alloy": "IrPdPtRhRu",
+    "facet": "111",
+    "adsorbate": "OH",
+    "DFT": 0.31211503329547163,
+    "MACE-OC20": 0.37330055236816406,
+    "UMA-OC25": 0.2838058679776978
+   },
+   {
+    "name": "Pt_111_H_0",
+    "alloy": "Pt",
+    "facet": "111",
+    "adsorbate": "H",
+    "DFT": -0.4533081361778617,
+    "MACE-OC20": -0.3699188232421875,
+    "UMA-OC25": -0.4633075290883504
+   },
+   {
+    "name": "Pt_111_H_1",
+    "alloy": "Pt",
+    "facet": "111",
+    "adsorbate": "H",
+    "DFT": -0.40667777689909634,
+    "MACE-OC20": -0.3489532470703125,
+    "UMA-OC25": -0.36763552694418067
+   },
+   {
+    "name": "Pt_111_H_2",
+    "alloy": "Pt",
+    "facet": "111",
+    "adsorbate": "H",
+    "DFT": -0.4612851466062242,
+    "MACE-OC20": -0.3937225341796875,
+    "UMA-OC25": -0.4015244303672567
+   },
+   {
+    "name": "Pt_111_OH_0",
+    "alloy": "Pt",
+    "facet": "111",
+    "adsorbate": "OH",
+    "DFT": 0.9450956054820967,
+    "MACE-OC20": 1.030527114868164,
+    "UMA-OC25": 0.8055507402469075
+   },
+   {
+    "name": "Pt_111_OH_2",
+    "alloy": "Pt",
+    "facet": "111",
+    "adsorbate": "OH",
+    "DFT": 1.4009010917915834,
+    "MACE-OC20": 1.508554458618164,
+    "UMA-OC25": 1.207382460022508
+   },
+   {
+    "name": "Pt_211_H_0",
+    "alloy": "Pt",
+    "facet": "211",
+    "adsorbate": "H",
+    "DFT": -0.46032178278496794,
+    "MACE-OC20": -0.416595458984375,
+    "UMA-OC25": -0.5218275588465495
+   },
+   {
+    "name": "Pt_211_H_2",
+    "alloy": "Pt",
+    "facet": "211",
+    "adsorbate": "H",
+    "DFT": -0.34553927636252446,
+    "MACE-OC20": -0.2060699462890625,
+    "UMA-OC25": -0.3865819242072881
+   },
+   {
+    "name": "design_C_111_H_0",
+    "alloy": "design_C",
+    "facet": "111",
+    "adsorbate": "H",
+    "DFT": -0.4656696890367815,
+    "MACE-OC20": -0.4325408935546875,
+    "UMA-OC25": -0.5317740549576762
+   },
+   {
+    "name": "design_C_111_H_1",
+    "alloy": "design_C",
+    "facet": "111",
+    "adsorbate": "H",
+    "DFT": -0.42336084190278633,
+    "MACE-OC20": -0.3205108642578125,
+    "UMA-OC25": -0.339749760532694
+   },
+   {
+    "name": "design_C_111_H_2",
+    "alloy": "design_C",
+    "facet": "111",
+    "adsorbate": "H",
+    "DFT": -0.42172808552086316,
+    "MACE-OC20": -0.3589935302734375,
+    "UMA-OC25": -0.38064683320709136
+   },
+   {
+    "name": "design_C_111_OH_0",
+    "alloy": "design_C",
+    "facet": "111",
+    "adsorbate": "OH",
+    "DFT": 0.7210443688433674,
+    "MACE-OC20": 0.6711215972900391,
+    "UMA-OC25": 0.46385970614799277
+   },
+   {
+    "name": "design_C_111_OH_1",
+    "alloy": "design_C",
+    "facet": "111",
+    "adsorbate": "OH",
+    "DFT": -0.02165191290390389,
+    "MACE-OC20": 0.06250953674316406,
+    "UMA-OC25": -0.18688232365692414
+   },
+   {
+    "name": "design_C_111_OH_2",
+    "alloy": "design_C",
+    "facet": "111",
+    "adsorbate": "OH",
+    "DFT": 0.27558072674077216,
+    "MACE-OC20": 0.38852882385253906,
+    "UMA-OC25": 0.007628017372191209
+   },
+   {
+    "name": "design_C_211_H_0",
+    "alloy": "design_C",
+    "facet": "211",
+    "adsorbate": "H",
+    "DFT": -0.42187430078220167,
+    "MACE-OC20": -0.3506622314453125,
+    "UMA-OC25": -0.504293255051973
+   },
+   {
+    "name": "design_C_211_H_1",
+    "alloy": "design_C",
+    "facet": "211",
+    "adsorbate": "H",
+    "DFT": -0.40520290632380274,
+    "MACE-OC20": -0.34063720703125,
+    "UMA-OC25": -0.5284266621337075
+   },
+   {
+    "name": "design_C_211_H_2",
+    "alloy": "design_C",
+    "facet": "211",
+    "adsorbate": "H",
+    "DFT": -0.35348142168285257,
+    "MACE-OC20": -0.28204345703125,
+    "UMA-OC25": -0.38666108375070607
+   },
+   {
+    "name": "design_C_211_OH_0",
+    "alloy": "design_C",
+    "facet": "211",
+    "adsorbate": "OH",
+    "DFT": 0.20506556378950513,
+    "MACE-OC20": 0.32940101623535156,
+    "UMA-OC25": 0.12713948042694057
+   },
+   {
+    "name": "design_C_211_OH_1",
+    "alloy": "design_C",
+    "facet": "211",
+    "adsorbate": "OH",
+    "DFT": 0.17028989666744287,
+    "MACE-OC20": 0.14612770080566406,
+    "UMA-OC25": 0.09530767527017048
+   },
+   {
+    "name": "design_C_211_OH_2",
+    "alloy": "design_C",
+    "facet": "211",
+    "adsorbate": "OH",
+    "DFT": 0.09531664011268681,
+    "MACE-OC20": 0.19094276428222656,
+    "UMA-OC25": -0.08368587046009424
+   }
+  ],
+  "stats": {
+   "MACE-OC20": {
+    "all": {
+     "n": 24,
+     "mae": 0.08284927479288366,
+     "mean_signed": 0.07667552750829139,
+     "pearson_r": 0.9962721466967621,
+     "spearman_rho": 0.9391304347826085
+    },
+    "H": {
+     "n": 14,
+     "mae": 0.07842972859656148,
+     "mean_signed": 0.07842972859656148,
+     "pearson_r": 0.857418182818899,
+     "spearman_rho": 0.7054945054945055
+    },
+    "OH": {
+     "n": 10,
+     "mae": 0.0890366394677347,
+     "mean_signed": 0.07421964598471327,
+     "pearson_r": 0.9902263493389688,
+     "spearman_rho": 0.9636363636363635
+    }
+   },
+   "UMA-OC25": {
+    "all": {
+     "n": 24,
+     "mae": 0.09965050421081105,
+     "mean_signed": -0.05044331373559648,
+     "pearson_r": 0.9814378320680274,
+     "spearman_rho": 0.8339130434782607
+    },
+    "H": {
+     "n": 14,
+     "mae": 0.06800835345273779,
+     "mean_signed": 0.008369131326272341,
+     "pearson_r": 0.27662439871472394,
+     "spearman_rho": 0.178021978021978
+    },
+    "OH": {
+     "n": 10,
+     "mae": 0.1439495152721136,
+     "mean_signed": -0.13278073682221284,
+     "pearson_r": 0.9737452662029656,
+     "spearman_rho": 0.9515151515151514
+    }
+   }
+  }
+ },
+ "mixing": {
+  "rows": [
+   {
+    "name": "high_002_bcc",
+    "group": "high",
+    "score": 0.9187375903129578,
+    "composition": "Hf8 Mo26 Nb18 V32 W16",
+    "paper_MACE-OMAT_relaxed": -6.102142333984872,
+    "DFT": -17.8119672622028,
+    "MACE-OMAT": -6.10145568847642,
+    "UMA-OMAT": -4.97405334915868
+   },
+   {
+    "name": "high_024_bcc",
+    "group": "high",
+    "score": 0.90105801820755,
+    "composition": "Cr18 Mo20 Nb30 Ta16 W16",
+    "paper_MACE-OMAT_relaxed": 30.709648132324574,
+    "DFT": -2.175817896988619,
+    "MACE-OMAT": 30.710811614989453,
+    "UMA-OMAT": 19.925243961843364
+   },
+   {
+    "name": "high_026_bcc",
+    "group": "high",
+    "score": 0.8983969688415527,
+    "composition": "Al22 Hf32 Nb6 Ta12 V16 Zr12",
+    "paper_MACE-OMAT_relaxed": -19.77424144744866,
+    "DFT": -21.38239718073809,
+    "MACE-OMAT": -19.774312973023456,
+    "UMA-OMAT": -17.946856398237898
+   },
+   {
+    "name": "low_056_bcc",
+    "group": "low",
+    "score": 0.007566667161881924,
+    "composition": "Cu32 Fe6 Mo20 Nb14 Ti10 W18",
+    "paper_MACE-OMAT_relaxed": 198.49027633666873,
+    "DFT": 190.2120154820386,
+    "MACE-OMAT": 198.48905563354612,
+    "UMA-OMAT": 205.90395663189832
+   },
+   {
+    "name": "low_071_bcc",
+    "group": "low",
+    "score": 0.01090221293270588,
+    "composition": "Al22 Cu28 Fe6 Mn12 Ta14 W18",
+    "paper_MACE-OMAT_relaxed": 87.81546115875294,
+    "DFT": 80.82417832601419,
+    "MACE-OMAT": 87.81711578369134,
+    "UMA-OMAT": 80.34233542654246
+   },
+   {
+    "name": "low_072_bcc",
+    "group": "low",
+    "score": 0.011304937303066254,
+    "composition": "Cu18 Fe18 Hf12 Mn12 V10 W30",
+    "paper_MACE-OMAT_relaxed": 207.07294464111214,
+    "DFT": 200.18824450244566,
+    "MACE-OMAT": 207.07486629486203,
+    "UMA-OMAT": 203.0741215908094
+   },
+   {
+    "name": "reported_099_bcc",
+    "group": "reported",
+    "score": 0.8208226561546326,
+    "composition": "Al17 Fe17 Co17 Ni17 Cu16 Y16",
+    "paper_MACE-OMAT_relaxed": -105.06123781204212,
+    "DFT": -98.36030411192542,
+    "MACE-OMAT": -105.06125450134275,
+    "UMA-OMAT": -101.53570932392864
+   },
+   {
+    "name": "reported_105_fcc",
+    "group": "reported",
+    "score": 0.8761177062988281,
+    "composition": "Ti15 Cr9 Fe31 Ni30 Cu15",
+    "paper_MACE-OMAT_relaxed": -28.870506286621023,
+    "DFT": -21.40564821014035,
+    "MACE-OMAT": -28.870370388031752,
+    "UMA-OMAT": -13.4977951249029
+   }
+  ],
+  "stats": {
+   "MACE-OMAT": {
+    "n": 8,
+    "mae": 10.315937157791108,
+    "mean_signed": 6.774519015963924,
+    "pearson_r": 0.9937809665031462,
+    "spearman_rho": 1.0
+   },
+   "UMA-OMAT": {
+    "n": 8,
+    "mae": 8.56467949866402,
+    "mean_signed": 7.650367470795282,
+    "pearson_r": 0.9969430881580154,
+    "spearman_rho": 0.9523809523809524
+   }
+  },
+  "group_means": {
+   "high": {
+    "DFT": -13.790060779976502,
+    "MACE-OMAT": 1.6116809844965256,
+    "UMA-OMAT": -0.9985552618510715
+   },
+   "low": {
+    "DFT": 157.07481277016612,
+    "MACE-OMAT": 164.46034590403318,
+    "UMA-OMAT": 163.10680454975005
+   },
+   "reported": {
+    "DFT": -59.882976161032886,
+    "MACE-OMAT": -66.96581244468724,
+    "UMA-OMAT": -57.51675222441577
+   }
+  }
+ }
+}

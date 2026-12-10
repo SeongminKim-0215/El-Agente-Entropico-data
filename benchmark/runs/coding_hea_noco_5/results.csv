@@ -1,0 +1,6 @@
+composition,synthesizability_score,structure_file
+Al20Ti20Nb20Ta20Hf20,0.926857,runs/al-hea-sqs-20261127/structures/Al20Ti20Nb20Ta20Hf20_bcc_sqs.cif
+Al20Ti20V20Nb20Hf20,0.918169,runs/al-hea-sqs-20261127/structures/Al20Ti20V20Nb20Hf20_bcc_sqs.cif
+Al20V20Nb20Ta20Hf20,0.908937,runs/al-hea-sqs-20261127/structures/Al20V20Nb20Ta20Hf20_bcc_sqs.cif
+Al20Ti20V20Nb20Ta20,0.904166,runs/al-hea-sqs-20261127/structures/Al20Ti20V20Nb20Ta20_bcc_sqs.cif
+Al20Ti20V20Ta20Hf20,0.903801,runs/al-hea-sqs-20261127/structures/Al20Ti20V20Ta20Hf20_bcc_sqs.cif

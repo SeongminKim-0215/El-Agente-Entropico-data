@@ -1,0 +1,6 @@
+composition,synthesizability_score,structure_file
+Ca8 Ti2 Fe2 Nb1 Sn2 Ta1 O24,0.7655268907546997,/workspace/grafico-runs/heo_perovskite_ti_5/output/structures/heo_000001/perovskite.cif
+Ti2 V2 Mn2 Co2 Ni1 Sr10 Zr1 O30,0.805509090423584,/workspace/grafico-runs/heo_perovskite_ti_5/output/structures/heo_000002/perovskite.cif
+Li1 Na1 K1 Ca2 Ti10 Ba2 La1 Ce1 Lu1 O30,0.8550752997398376,/workspace/grafico-runs/heo_perovskite_ti_5/output/structures/heo_000003/perovskite.cif
+Ca1 Ti4 Sr1 La1 Pb1 O12,0.8063967823982239,/workspace/grafico-runs/heo_perovskite_ti_5/output/structures/heo_000004/perovskite.cif
+Ti1 Sr5 Nb1 Ru1 Sn1 Hf1 O15,0.9121733903884888,/workspace/grafico-runs/heo_perovskite_ti_5/output/structures/heo_000005/perovskite.cif

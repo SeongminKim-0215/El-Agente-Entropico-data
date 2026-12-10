@@ -1,0 +1,52 @@
+{
+  "structure_id": "comp_000001_hcp",
+  "composition_id": "comp_000001",
+  "lattice": "HCP",
+  "num_atoms": 100,
+  "requested_composition_percent": {
+    "Al": 10,
+    "Cr": 12,
+    "Hf": 12,
+    "Mo": 10,
+    "Nb": 16,
+    "Ni": 10,
+    "W": 22,
+    "Zn": 8
+  },
+  "realized_composition_percent": {
+    "Al": 10,
+    "Cr": 12,
+    "Hf": 12,
+    "Mo": 10,
+    "Nb": 16,
+    "Ni": 10,
+    "W": 22,
+    "Zn": 8
+  },
+  "sqs_objective": 2.9262514751178754,
+  "sqs_generator": "icet",
+  "composition_grid_percent": 2,
+  "supercell_shape": "most_isotropic",
+  "supercell_transformation": [
+    [
+      3,
+      1,
+      -2
+    ],
+    [
+      2,
+      5,
+      0
+    ],
+    [
+      2,
+      -1,
+      2
+    ]
+  ],
+  "random_seed": 2018,
+  "cif_path": "/workspace/grafico-runs/entropico-hea-zn-cr-10/output/structures/comp_000001/hcp.cif",
+  "metadata_path": "/workspace/grafico-runs/entropico-hea-zn-cr-10/output/structures/comp_000001/hcp_sqs.json",
+  "sqs_steps": 2000,
+  "sqs_pair_shells": 4
+}

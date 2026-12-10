@@ -1,0 +1,16 @@
+composition,synthesizability_score,structure_file
+Al20Cr26Mn16Nb20Ti18,0.741349995136261,/workspace/grafico-runs/al_hea_design_01/output/structures/comp_000001/bcc.cif
+Al20Cr26Mn16Nb20Ti18,0.741349995136261,/workspace/grafico-runs/al_hea_design_01/output/structures/comp_000001/fcc.cif
+Al20Cr26Mn16Nb20Ti18,0.741349995136261,/workspace/grafico-runs/al_hea_design_01/output/structures/comp_000001/hcp.cif
+Al22Cu10Mo26Ta20Zr22,0.23621097207069397,/workspace/grafico-runs/al_hea_design_01/output/structures/comp_000002/bcc.cif
+Al22Cu10Mo26Ta20Zr22,0.23621097207069397,/workspace/grafico-runs/al_hea_design_01/output/structures/comp_000002/fcc.cif
+Al22Cu10Mo26Ta20Zr22,0.23621097207069397,/workspace/grafico-runs/al_hea_design_01/output/structures/comp_000002/hcp.cif
+Al14Ta10Ti34W24Zr18,0.8122990131378174,/workspace/grafico-runs/al_hea_design_01/output/structures/comp_000003/bcc.cif
+Al14Ta10Ti34W24Zr18,0.8122990131378174,/workspace/grafico-runs/al_hea_design_01/output/structures/comp_000003/fcc.cif
+Al14Ta10Ti34W24Zr18,0.8122990131378174,/workspace/grafico-runs/al_hea_design_01/output/structures/comp_000003/hcp.cif
+Al30Hf8V30W20Zr12,0.8014762997627258,/workspace/grafico-runs/al_hea_design_01/output/structures/comp_000004/bcc.cif
+Al30Hf8V30W20Zr12,0.8014762997627258,/workspace/grafico-runs/al_hea_design_01/output/structures/comp_000004/fcc.cif
+Al30Hf8V30W20Zr12,0.8014762997627258,/workspace/grafico-runs/al_hea_design_01/output/structures/comp_000004/hcp.cif
+Al16Cu22Mo12Ta32Ti18,0.23505321145057678,/workspace/grafico-runs/al_hea_design_01/output/structures/comp_000005/bcc.cif
+Al16Cu22Mo12Ta32Ti18,0.23505321145057678,/workspace/grafico-runs/al_hea_design_01/output/structures/comp_000005/fcc.cif
+Al16Cu22Mo12Ta32Ti18,0.23505321145057678,/workspace/grafico-runs/al_hea_design_01/output/structures/comp_000005/hcp.cif

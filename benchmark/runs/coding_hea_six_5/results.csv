@@ -1,0 +1,6 @@
+composition,synthesizability_score,structure_file
+Co10Cr10Cu10Fe20Mn25Ni25,0.90864348,runs/hea6-synth-sqs-20261127/structures/hea_01_Co10Cr10Cu10Fe20Mn25Ni25_fcc_sqs.cif
+Co10Cr10Cu20Ni20Pd20Pt20,0.90349269,runs/hea6-synth-sqs-20261127/structures/hea_02_Co10Cr10Cu20Ni20Pd20Pt20_fcc_sqs.cif
+Co10Cu15Fe15Ni20Pd20Pt20,0.90236562,runs/hea6-synth-sqs-20261127/structures/hea_03_Co10Cu15Fe15Ni20Pd20Pt20_fcc_sqs.cif
+Co10Cu10Mn10Ni20Pd25Pt25,0.89074975,runs/hea6-synth-sqs-20261127/structures/hea_04_Co10Cu10Mn10Ni20Pd25Pt25_fcc_sqs.cif
+Cu10Fe10Mn10Ni20Pd25Pt25,0.87304425,runs/hea6-synth-sqs-20261127/structures/hea_05_Cu10Fe10Mn10Ni20Pd25Pt25_fcc_sqs.cif

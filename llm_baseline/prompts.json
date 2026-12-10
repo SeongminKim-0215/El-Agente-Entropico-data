@@ -1,0 +1,4 @@
+{
+ "hea": "Design 20 novel high-entropy alloy compositions that are likely to be synthesizable as a single solid-solution phase. Use 5 to 8 principal metallic elements. Give every composition in atomic percent as integers that sum to 100, written like Co20Cr20Fe20Mn20Ni20, and name the expected lattice (FCC, BCC or HCP). Return only a JSON list of objects with keys \"formula\" and \"lattice\".",
+ "heo": "Design 20 novel high-entropy oxide compositions that are likely to be synthesizable as a single phase. Use at least 5 cations. Write every formula with explicit numeric subscripts for all elements including oxygen, for example (Mg0.2Co0.2Ni0.2Cu0.2Zn0.2)O written as Mg0.2Co0.2Ni0.2Cu0.2Zn0.2O1, and name the expected crystal structure (for example rocksalt, fluorite, perovskite, spinel, pyrochlore). Return only a JSON list of objects with keys \"formula\" and \"structure\"."
+}

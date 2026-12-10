@@ -1,0 +1,16 @@
+composition,synthesizability_score,structure_file
+Al10Cr12Hf12Mo10Nb16Ni10W22Zn8,0.4368649423122406,grafico-runs/entropico_hea_zncr_5/output/structures/comp_000001/bcc.cif
+Al10Cr12Hf12Mo10Nb16Ni10W22Zn8,0.4368649423122406,grafico-runs/entropico_hea_zncr_5/output/structures/comp_000001/fcc.cif
+Al10Cr12Hf12Mo10Nb16Ni10W22Zn8,0.4368649423122406,grafico-runs/entropico_hea_zncr_5/output/structures/comp_000001/hcp.cif
+Co22Cr16Cu8Hf10Ta6W28Zn10,0.010896517895162106,grafico-runs/entropico_hea_zncr_5/output/structures/comp_000002/bcc.cif
+Co22Cr16Cu8Hf10Ta6W28Zn10,0.010896517895162106,grafico-runs/entropico_hea_zncr_5/output/structures/comp_000002/fcc.cif
+Co22Cr16Cu8Hf10Ta6W28Zn10,0.010896517895162106,grafico-runs/entropico_hea_zncr_5/output/structures/comp_000002/hcp.cif
+Co12Cr10Mn28Mo18Nb18Ni8Zn6,0.2584821283817291,grafico-runs/entropico_hea_zncr_5/output/structures/comp_000003/bcc.cif
+Co12Cr10Mn28Mo18Nb18Ni8Zn6,0.2584821283817291,grafico-runs/entropico_hea_zncr_5/output/structures/comp_000003/fcc.cif
+Co12Cr10Mn28Mo18Nb18Ni8Zn6,0.2584821283817291,grafico-runs/entropico_hea_zncr_5/output/structures/comp_000003/hcp.cif
+Co28Cr26Mo24V16Zn6,0.7968706488609314,grafico-runs/entropico_hea_zncr_5/output/structures/comp_000004/bcc.cif
+Co28Cr26Mo24V16Zn6,0.7968706488609314,grafico-runs/entropico_hea_zncr_5/output/structures/comp_000004/fcc.cif
+Co28Cr26Mo24V16Zn6,0.7968706488609314,grafico-runs/entropico_hea_zncr_5/output/structures/comp_000004/hcp.cif
+Co26Cr30Fe6Mn6V6W12Zn8Zr6,0.7773902416229248,grafico-runs/entropico_hea_zncr_5/output/structures/comp_000005/bcc.cif
+Co26Cr30Fe6Mn6V6W12Zn8Zr6,0.7773902416229248,grafico-runs/entropico_hea_zncr_5/output/structures/comp_000005/fcc.cif
+Co26Cr30Fe6Mn6V6W12Zn8Zr6,0.7773902416229248,grafico-runs/entropico_hea_zncr_5/output/structures/comp_000005/hcp.cif

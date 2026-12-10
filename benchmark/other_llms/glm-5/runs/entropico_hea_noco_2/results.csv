@@ -1,0 +1,16 @@
+composition,synthesizability_score,structure_file
+Al32Cr6Cu24Hf10Ti22Zr6,0.4986582100391388,runs/hea-al-design/output/structures/comp_000001/bcc.cif
+Al32Cr6Cu24Hf10Ti22Zr6,0.4986582100391388,runs/hea-al-design/output/structures/comp_000001/fcc.cif
+Al32Cr6Cu24Hf10Ti22Zr6,0.4986582100391388,runs/hea-al-design/output/structures/comp_000001/hcp.cif
+Al8Cu16Fe10Hf24Mn34Mo8,0.053661588579416275,runs/hea-al-design/output/structures/comp_000002/bcc.cif
+Al8Cu16Fe10Hf24Mn34Mo8,0.053661588579416275,runs/hea-al-design/output/structures/comp_000002/fcc.cif
+Al8Cu16Fe10Hf24Mn34Mo8,0.053661588579416275,runs/hea-al-design/output/structures/comp_000002/hcp.cif
+Al8Cr22Cu12Nb32Ta16Ti10,0.6136523485183716,runs/hea-al-design/output/structures/comp_000003/bcc.cif
+Al8Cr22Cu12Nb32Ta16Ti10,0.6136523485183716,runs/hea-al-design/output/structures/comp_000003/fcc.cif
+Al8Cr22Cu12Nb32Ta16Ti10,0.6136523485183716,runs/hea-al-design/output/structures/comp_000003/hcp.cif
+Al20Fe12Mn22Mo10Ta28V8,0.32691895961761475,runs/hea-al-design/output/structures/comp_000004/bcc.cif
+Al20Fe12Mn22Mo10Ta28V8,0.32691895961761475,runs/hea-al-design/output/structures/comp_000004/fcc.cif
+Al20Fe12Mn22Mo10Ta28V8,0.32691895961761475,runs/hea-al-design/output/structures/comp_000004/hcp.cif
+Al16Cr6Hf16Mo30Nb16Zr16,0.7140957713127136,runs/hea-al-design/output/structures/comp_000005/bcc.cif
+Al16Cr6Hf16Mo30Nb16Zr16,0.7140957713127136,runs/hea-al-design/output/structures/comp_000005/fcc.cif
+Al16Cr6Hf16Mo30Nb16Zr16,0.7140957713127136,runs/hea-al-design/output/structures/comp_000005/hcp.cif

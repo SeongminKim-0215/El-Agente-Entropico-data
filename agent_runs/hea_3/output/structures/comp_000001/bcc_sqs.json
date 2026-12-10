@@ -1,0 +1,52 @@
+{
+  "structure_id": "comp_000001_bcc",
+  "composition_id": "comp_000001",
+  "lattice": "BCC",
+  "num_atoms": 100,
+  "requested_composition_percent": {
+    "Al": 10,
+    "Cr": 12,
+    "Hf": 12,
+    "Mo": 10,
+    "Nb": 16,
+    "Ni": 10,
+    "W": 22,
+    "Zn": 8
+  },
+  "realized_composition_percent": {
+    "Al": 10,
+    "Cr": 12,
+    "Hf": 12,
+    "Mo": 10,
+    "Nb": 16,
+    "Ni": 10,
+    "W": 22,
+    "Zn": 8
+  },
+  "sqs_objective": 1.0611834554571127,
+  "sqs_generator": "icet",
+  "composition_grid_percent": 2,
+  "supercell_shape": "most_isotropic",
+  "supercell_transformation": [
+    [
+      -2,
+      2,
+      3
+    ],
+    [
+      4,
+      1,
+      4
+    ],
+    [
+      2,
+      5,
+      1
+    ]
+  ],
+  "random_seed": 0,
+  "cif_path": "/workspace/grafico-runs/entropico-hea-zn-cr-001/output/structures/comp_000001/bcc.cif",
+  "metadata_path": "/workspace/grafico-runs/entropico-hea-zn-cr-001/output/structures/comp_000001/bcc_sqs.json",
+  "sqs_steps": 2000,
+  "sqs_pair_shells": 4
+}

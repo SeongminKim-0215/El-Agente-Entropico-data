@@ -1,0 +1,6 @@
+composition,synthesizability_score,structure_file
+Mg1Zn1Co1Ni1Fe1O5,0.907369017601,runs/heo-rocksalt-sqs-design-20261127/structures/01_Mg1Zn1Co1Ni1Fe1O5_rocksalt_sqs.cif
+Mg1Zn1Co1Ni1Mn1O5,0.903396904469,runs/heo-rocksalt-sqs-design-20261127/structures/02_Mg1Zn1Co1Ni1Mn1O5_rocksalt_sqs.cif
+Mg1Zn1Co1Ni1Cu1O5,0.899790704250,runs/heo-rocksalt-sqs-design-20261127/structures/03_Mg1Zn1Co1Ni1Cu1O5_rocksalt_sqs.cif
+Mg1Zn1Ni1Cu1Fe1O5,0.892984151840,runs/heo-rocksalt-sqs-design-20261127/structures/04_Mg1Zn1Ni1Cu1Fe1O5_rocksalt_sqs.cif
+Mg1Zn1Ni1Cu1Mn1O5,0.889208078384,runs/heo-rocksalt-sqs-design-20261127/structures/05_Mg1Zn1Ni1Cu1Mn1O5_rocksalt_sqs.cif

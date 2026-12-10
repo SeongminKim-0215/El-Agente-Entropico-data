@@ -1,0 +1,84 @@
+```json
+[
+  {
+    "formula": "Co20Cr20Fe20Mn20Ni20",
+    "lattice": "FCC"
+  },
+  {
+    "formula": "Al10Co25Cr20Fe20Ni25",
+    "lattice": "FCC"
+  },
+  {
+    "formula": "Cr20Mo20Nb20Ta20V20",
+    "lattice": "BCC"
+  },
+  {
+    "formula": "Co25Fe25Ni25Pd25",
+    "lattice": "FCC"
+  },
+  {
+    "formula": "Hf20Mo20Ta20Ti20W20",
+    "lattice": "BCC"
+  },
+  {
+    "formula": "Co20Cr20Fe20Mn20Ni15V5",
+    "lattice": "FCC"
+  },
+  {
+    "formula": "Cr25Mo25Nb25Ta25",
+    "lattice": "BCC"
+  },
+  {
+    "formula": "Al5Co25Cr25Fe25Ni20",
+    "lattice": "FCC"
+  },
+  {
+    "formula": "Mo20Nb20Ta20Ti20V20",
+    "lattice": "BCC"
+  },
+  {
+    "formula": "Co25Cr25Fe25Ni25",
+    "lattice": "FCC"
+  },
+  {
+    "formula": "Al15Cr20Fe20Mo20Ti25",
+    "lattice": "BCC"
+  },
+  {
+    "formula": "Co20Fe20Mn20Ni20Pd20",
+    "lattice": "FCC"
+  },
+  {
+    "formula": "Hf20Mo20Nb20Ta10Ti20V10",
+    "lattice": "BCC"
+  },
+  {
+    "formula": "Cr20Fe20Mo20Nb20Ti20",
+    "lattice": "BCC"
+  },
+  {
+    "formula": "Co20Cr15Fe20Mn20Ni20V5",
+    "lattice": "FCC"
+  },
+  {
+    "formula": "Al10Co22.5Cr22.5Fe22.5Ni22.5",
+    "lattice": "FCC"
+  },
+  {
+    "formula": "Hf25Mo25Nb25Ta25",
+    "lattice": "BCC"
+  },
+  {
+    "formula": "Co15Cr20Fe20Mn20Ni15V10",
+    "lattice": "FCC"
+  },
+  {
+    "formula": "Al10Cr25Mo25Ti25V15",
+    "lattice": "BCC"
+  },
+  {
+    "formula": "Co20Cr20Fe20Mn10Ni20V10",
+    "lattice": "FCC"
+  }
+]
+```

@@ -1,0 +1,6 @@
+composition,synthesizability_score,structure_file
+Mo4Nb4Ta4Ti4Hf4,0.926795601845,runs/hea_sqs_design/structures/01_Mo4Nb4Ta4Ti4Hf4_bcc_sqs.cif
+Mo4Nb4Ta4W4V4,0.921846866608,runs/hea_sqs_design/structures/02_Mo4Nb4Ta4W4V4_bcc_sqs.cif
+Mo4Nb4Ta4Ti4Zr4Hf4,0.921305000782,runs/hea_sqs_design/structures/03_Mo4Nb4Ta4Ti4Zr4Hf4_bcc_sqs.cif
+Mo4Nb4Ta4Zr4Hf4,0.919398069382,runs/hea_sqs_design/structures/04_Mo4Nb4Ta4Zr4Hf4_bcc_sqs.cif
+Nb4Ta4Ti4Zr4Hf4,0.918219327927,runs/hea_sqs_design/structures/05_Nb4Ta4Ti4Zr4Hf4_bcc_sqs.cif

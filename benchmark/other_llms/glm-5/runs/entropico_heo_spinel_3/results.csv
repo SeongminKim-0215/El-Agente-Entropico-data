@@ -1,0 +1,6 @@
+composition,synthesizability_score,structure_file
+Co1Cu1Fe1Ni1Ti1Zn1O8,0.8597749471664429,runs/entropico_heo_spinel_3/output/structures/heo_000001/spinel.cif
+Co400Fe400Li200Mn200Ni400V400O2667,0.8637406826019287,runs/entropico_heo_spinel_3/output/structures/heo_000002/spinel.cif
+Co333Ga333Li333Mn333Ni333Ti167Zn167O2665,0.8456360101699829,runs/entropico_heo_spinel_3/output/structures/heo_000003/spinel.cif
+Co1Cu1Fe1Ga1Mn1Zn1O8,0.9055854082107544,runs/entropico_heo_spinel_3/output/structures/heo_000004/spinel.cif
+Co333Cu333Li167Mn167Ni333Ti333V333O2665,0.7062923908233643,runs/entropico_heo_spinel_3/output/structures/heo_000005/spinel.cif

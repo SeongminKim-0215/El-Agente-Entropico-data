@@ -1,0 +1,180 @@
+{
+ "GPT-5.4": {
+  "runs": 80,
+  "success": 80,
+  "median_tool_calls": 12.0,
+  "median_tokens": 128394.0,
+  "median_wall_time_s": 99.4089914560318,
+  "by_task": {
+   "hea_noco": [
+    10,
+    10
+   ],
+   "hea_refractory": [
+    10,
+    10
+   ],
+   "hea_six": [
+    10,
+    10
+   ],
+   "hea_zncr": [
+    10,
+    10
+   ],
+   "heo_fluorite": [
+    10,
+    10
+   ],
+   "heo_perovskite": [
+    10,
+    10
+   ],
+   "heo_rocksalt": [
+    10,
+    10
+   ],
+   "heo_spinel": [
+    10,
+    10
+   ]
+  },
+  "failures": []
+ },
+ "GLM-5": {
+  "runs": 24,
+  "success": 23,
+  "median_tool_calls": 9.5,
+  "median_tokens": 112382,
+  "median_wall_time_s": 102.5716198682785,
+  "by_task": {
+   "hea_noco": [
+    3,
+    3
+   ],
+   "hea_refractory": [
+    3,
+    3
+   ],
+   "hea_six": [
+    3,
+    3
+   ],
+   "hea_zncr": [
+    3,
+    3
+   ],
+   "heo_fluorite": [
+    3,
+    3
+   ],
+   "heo_perovskite": [
+    3,
+    3
+   ],
+   "heo_rocksalt": [
+    3,
+    2
+   ],
+   "heo_spinel": [
+    3,
+    3
+   ]
+  },
+  "failures": [
+   {
+    "task": "heo_rocksalt",
+    "repeat": "3",
+    "status": "error: UsageLimitExceeded: The next request would exceed the request_limit of 50. Consider raising the limit, or see the docs on usage limits for budget-aware p",
+    "failed_checks": [
+     "finished"
+    ],
+    "errors": "{\"constraints\": [], \"scores\": [], \"structures\": []}"
+   }
+  ]
+ },
+ "DeepSeek V4.1 Flash": {
+  "runs": 24,
+  "success": 24,
+  "median_tool_calls": 10.5,
+  "median_tokens": 139880.5,
+  "median_wall_time_s": 88.78484785556793,
+  "by_task": {
+   "hea_noco": [
+    3,
+    3
+   ],
+   "hea_refractory": [
+    3,
+    3
+   ],
+   "hea_six": [
+    3,
+    3
+   ],
+   "hea_zncr": [
+    3,
+    3
+   ],
+   "heo_fluorite": [
+    3,
+    3
+   ],
+   "heo_perovskite": [
+    3,
+    3
+   ],
+   "heo_rocksalt": [
+    3,
+    3
+   ],
+   "heo_spinel": [
+    3,
+    3
+   ]
+  },
+  "failures": []
+ },
+ "Kimi K2.5": {
+  "runs": 24,
+  "success": 24,
+  "median_tool_calls": 10.0,
+  "median_tokens": 115253.0,
+  "median_wall_time_s": 118.29170441627502,
+  "by_task": {
+   "hea_noco": [
+    3,
+    3
+   ],
+   "hea_refractory": [
+    3,
+    3
+   ],
+   "hea_six": [
+    3,
+    3
+   ],
+   "hea_zncr": [
+    3,
+    3
+   ],
+   "heo_fluorite": [
+    3,
+    3
+   ],
+   "heo_perovskite": [
+    3,
+    3
+   ],
+   "heo_rocksalt": [
+    3,
+    3
+   ],
+   "heo_spinel": [
+    3,
+    3
+   ]
+  },
+  "failures": []
+ }
+}

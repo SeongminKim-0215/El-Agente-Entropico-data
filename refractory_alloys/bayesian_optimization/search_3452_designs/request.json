@@ -1,0 +1,6 @@
+{"allowed_elements": ["Ti", "V", "Cr", "Zr", "Nb", "Mo", "Hf", "Ta", "W"], "objective": "yield_strength",
+ "temperature_K": 1273, "pool_size": 200000, "budget": 120, "n_initial": 24, "batch_size": 24, "workers": 6,
+ "references": {"VNbMoTaW": {"V": 20, "Nb": 20, "Mo": 20, "Ta": 20, "W": 20},
+                "NbMoTaW": {"Nb": 25, "Mo": 25, "Ta": 25, "W": 25},
+                "HfNbTaTiZr": {"Hf": 20, "Nb": 20, "Ta": 20, "Ti": 20, "Zr": 20}},
+ "match_reference_score": true, "random_seed": 0}

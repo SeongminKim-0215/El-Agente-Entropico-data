@@ -1,0 +1,22 @@
+[
+  {"formula":"Co21Cr19Fe20Mn20Ni20","lattice":"FCC"},
+  {"formula":"Co18Cr18Fe20Ni22Cu22","lattice":"FCC"},
+  {"formula":"Fe22Co22Ni22Cr17Mn17","lattice":"FCC"},
+  {"formula":"Co18Cr18Fe18Mn18Ni18Cu10","lattice":"FCC"},
+  {"formula":"Co15Cr15Fe20Mn20Ni20Cu10","lattice":"FCC"},
+  {"formula":"Co20Cr20Fe20Mn20Ni10Cu10","lattice":"FCC"},
+  {"formula":"Co18Cr18Fe18Ni18Cu18Mn10","lattice":"FCC"},
+  {"formula":"Mo22Nb18Ta20V18W22","lattice":"BCC"},
+  {"formula":"Mo18Nb22Ta18V22Ti20","lattice":"BCC"},
+  {"formula":"Hf18Nb22Ta18Ti22Zr20","lattice":"BCC"},
+  {"formula":"Mo15Nb15Ta15V15W15Ti15Zr10","lattice":"BCC"},
+  {"formula":"Cr22Fe18V20Ti20Al20","lattice":"BCC"},
+  {"formula":"Al25Co20Cr20Fe20Ni15","lattice":"BCC"},
+  {"formula":"Al30Co20Cr20Fe20Ni10","lattice":"BCC"},
+  {"formula":"Mo18Nb18Ta18W18V18Ti10","lattice":"BCC"},
+  {"formula":"Nb22Ta18V20W18Ti22","lattice":"BCC"},
+  {"formula":"Ti22Zr18Hf20Sc20Y20","lattice":"HCP"},
+  {"formula":"Ti20Zr20Hf20Sc20Gd20","lattice":"HCP"},
+  {"formula":"Gd22Tb18Dy20Ho18Er22","lattice":"HCP"},
+  {"formula":"Ti18Zr18Hf18Sc18Y18Gd10","lattice":"HCP"}
+]

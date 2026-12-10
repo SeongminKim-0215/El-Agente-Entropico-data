@@ -1,0 +1,5 @@
+{
+  "allowed_elements": ["Al", "Ti", "V", "Cr", "Mn", "Fe", "Co", "Ni", "Cu", "Zn", "Zr", "Nb", "Mo", "Hf", "Ta", "W"],
+  "required_elements": ["Zn", "Cr"],
+  "number_of_compositions": 10
+}

@@ -1,0 +1,257 @@
+{
+ "original": {
+  "runs": 80,
+  "success": 80,
+  "same_designs_as_original": 72,
+  "median_tool_calls": 12.0,
+  "median_tokens": 128394.0,
+  "median_wall_time_s": 99.4089914560318,
+  "by_task": {
+   "hea_noco": {
+    "runs": 10,
+    "success": 10,
+    "same_designs": 9
+   },
+   "hea_refractory": {
+    "runs": 10,
+    "success": 10,
+    "same_designs": 9
+   },
+   "hea_six": {
+    "runs": 10,
+    "success": 10,
+    "same_designs": 10
+   },
+   "hea_zncr": {
+    "runs": 10,
+    "success": 10,
+    "same_designs": 6
+   },
+   "heo_fluorite": {
+    "runs": 10,
+    "success": 10,
+    "same_designs": 10
+   },
+   "heo_perovskite": {
+    "runs": 10,
+    "success": 10,
+    "same_designs": 10
+   },
+   "heo_rocksalt": {
+    "runs": 10,
+    "success": 10,
+    "same_designs": 8
+   },
+   "heo_spinel": {
+    "runs": 10,
+    "success": 10,
+    "same_designs": 10
+   }
+  },
+  "failures": []
+ },
+ "keywords": {
+  "runs": 24,
+  "success": 24,
+  "same_designs_as_original": 22,
+  "median_tool_calls": 11.0,
+  "median_tokens": 125885.5,
+  "median_wall_time_s": 81.07157218456268,
+  "by_task": {
+   "hea_noco": {
+    "runs": 3,
+    "success": 3,
+    "same_designs": 3
+   },
+   "hea_refractory": {
+    "runs": 3,
+    "success": 3,
+    "same_designs": 2
+   },
+   "hea_six": {
+    "runs": 3,
+    "success": 3,
+    "same_designs": 3
+   },
+   "hea_zncr": {
+    "runs": 3,
+    "success": 3,
+    "same_designs": 2
+   },
+   "heo_fluorite": {
+    "runs": 3,
+    "success": 3,
+    "same_designs": 3
+   },
+   "heo_perovskite": {
+    "runs": 3,
+    "success": 3,
+    "same_designs": 3
+   },
+   "heo_rocksalt": {
+    "runs": 3,
+    "success": 3,
+    "same_designs": 3
+   },
+   "heo_spinel": {
+    "runs": 3,
+    "success": 3,
+    "same_designs": 3
+   }
+  },
+  "failures": []
+ },
+ "conversational": {
+  "runs": 24,
+  "success": 24,
+  "same_designs_as_original": 18,
+  "median_tool_calls": 11.0,
+  "median_tokens": 128274.0,
+  "median_wall_time_s": 80.98712933063507,
+  "by_task": {
+   "hea_noco": {
+    "runs": 3,
+    "success": 3,
+    "same_designs": 3
+   },
+   "hea_refractory": {
+    "runs": 3,
+    "success": 3,
+    "same_designs": 2
+   },
+   "hea_six": {
+    "runs": 3,
+    "success": 3,
+    "same_designs": 3
+   },
+   "hea_zncr": {
+    "runs": 3,
+    "success": 3,
+    "same_designs": 1
+   },
+   "heo_fluorite": {
+    "runs": 3,
+    "success": 3,
+    "same_designs": 2
+   },
+   "heo_perovskite": {
+    "runs": 3,
+    "success": 3,
+    "same_designs": 3
+   },
+   "heo_rocksalt": {
+    "runs": 3,
+    "success": 3,
+    "same_designs": 3
+   },
+   "heo_spinel": {
+    "runs": 3,
+    "success": 3,
+    "same_designs": 1
+   }
+  },
+  "failures": []
+ },
+ "goal_only": {
+  "runs": 24,
+  "success": 24,
+  "same_designs_as_original": 24,
+  "median_tool_calls": 12.0,
+  "median_tokens": 139713.0,
+  "median_wall_time_s": 80.26892340183258,
+  "by_task": {
+   "hea_noco": {
+    "runs": 3,
+    "success": 3,
+    "same_designs": 3
+   },
+   "hea_refractory": {
+    "runs": 3,
+    "success": 3,
+    "same_designs": 3
+   },
+   "hea_six": {
+    "runs": 3,
+    "success": 3,
+    "same_designs": 3
+   },
+   "hea_zncr": {
+    "runs": 3,
+    "success": 3,
+    "same_designs": 3
+   },
+   "heo_fluorite": {
+    "runs": 3,
+    "success": 3,
+    "same_designs": 3
+   },
+   "heo_perovskite": {
+    "runs": 3,
+    "success": 3,
+    "same_designs": 3
+   },
+   "heo_rocksalt": {
+    "runs": 3,
+    "success": 3,
+    "same_designs": 3
+   },
+   "heo_spinel": {
+    "runs": 3,
+    "success": 3,
+    "same_designs": 3
+   }
+  },
+  "failures": []
+ },
+ "terminology": {
+  "runs": 24,
+  "success": 24,
+  "same_designs_as_original": 12,
+  "median_tool_calls": 12.0,
+  "median_tokens": 138681.0,
+  "median_wall_time_s": 85.01442122459412,
+  "by_task": {
+   "hea_noco": {
+    "runs": 3,
+    "success": 3,
+    "same_designs": 1
+   },
+   "hea_refractory": {
+    "runs": 3,
+    "success": 3,
+    "same_designs": 2
+   },
+   "hea_six": {
+    "runs": 3,
+    "success": 3,
+    "same_designs": 0
+   },
+   "hea_zncr": {
+    "runs": 3,
+    "success": 3,
+    "same_designs": 0
+   },
+   "heo_fluorite": {
+    "runs": 3,
+    "success": 3,
+    "same_designs": 2
+   },
+   "heo_perovskite": {
+    "runs": 3,
+    "success": 3,
+    "same_designs": 3
+   },
+   "heo_rocksalt": {
+    "runs": 3,
+    "success": 3,
+    "same_designs": 3
+   },
+   "heo_spinel": {
+    "runs": 3,
+    "success": 3,
+    "same_designs": 1
+   }
+  },
+  "failures": []
+ }
+}

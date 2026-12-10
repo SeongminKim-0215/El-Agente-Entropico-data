@@ -1,0 +1,84 @@
+```json
+[
+  {
+    "formula": "Mg0.2Co0.2Ni0.2Cu0.2Zn0.2O1",
+    "structure": "rocksalt"
+  },
+  {
+    "formula": "Mg0.2Co0.2Ni0.2Fe0.2Mn0.2O1",
+    "structure": "rocksalt"
+  },
+  {
+    "formula": "Ce0.2Zr0.2Hf0.2Ti0.2Sn0.2O2",
+    "structure": "fluorite"
+  },
+  {
+    "formula": "Ce0.2Zr0.2Hf0.2La0.2Gd0.2O1.9",
+    "structure": "fluorite"
+  },
+  {
+    "formula": "La0.2Nd0.2Sm0.2Eu0.2Gd0.2Al1O3",
+    "structure": "perovskite"
+  },
+  {
+    "formula": "La0.2Pr0.2Nd0.2Sm0.2Sr0.2Mn1O3",
+    "structure": "perovskite"
+  },
+  {
+    "formula": "La0.2Sr0.2Ba0.2Ca0.2Nd0.2Fe1O3",
+    "structure": "perovskite"
+  },
+  {
+    "formula": "Mg0.2Al0.4Fe0.133Ni0.133Co0.133O4",
+    "structure": "spinel"
+  },
+  {
+    "formula": "Mg0.2Zn0.2Co0.2Ni0.2Al0.4Fe0.8O4",
+    "structure": "spinel"
+  },
+  {
+    "formula": "Co0.2Ni0.2Fe0.2Mn0.2Cr0.2Al0.4O4",
+    "structure": "spinel"
+  },
+  {
+    "formula": "La0.167Nd0.167Gd0.167Yb0.167Y0.167Lu0.167Zr2O7",
+    "structure": "pyrochlore"
+  },
+  {
+    "formula": "La0.2Nd0.2Sm0.2Gd0.2Yb0.2Zr2O7",
+    "structure": "pyrochlore"
+  },
+  {
+    "formula": "La0.2Pr0.2Nd0.2Sm0.2Eu0.2Hf2O7",
+    "structure": "pyrochlore"
+  },
+  {
+    "formula": "Ba0.2La0.2Nd0.2Sm0.2Gd0.2Ti1O3",
+    "structure": "perovskite"
+  },
+  {
+    "formula": "Ce0.2Zr0.2Hf0.2Y0.2Yb0.2O1.9",
+    "structure": "fluorite"
+  },
+  {
+    "formula": "Mg0.2Co0.2Ni0.2Zn0.2Li0.2O1",
+    "structure": "rocksalt"
+  },
+  {
+    "formula": "Zn0.2Mg0.2Co0.2Fe0.4Cr0.4O4",
+    "structure": "spinel"
+  },
+  {
+    "formula": "La0.2Sr0.2Ca0.2Ba0.2Pb0.2Ti1O3",
+    "structure": "perovskite"
+  },
+  {
+    "formula": "Ce0.167Zr0.167Hf0.167Ti0.167Sn0.167Ge0.167O2",
+    "structure": "fluorite"
+  },
+  {
+    "formula": "Mg0.2Co0.2Ni0.2Cu0.2Fe0.2O1",
+    "structure": "rocksalt"
+  }
+]
+```

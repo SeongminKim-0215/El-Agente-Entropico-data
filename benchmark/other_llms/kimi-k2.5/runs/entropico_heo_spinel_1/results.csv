@@ -1,0 +1,6 @@
+composition,synthesizability_score,structure_file
+Ti1 Fe1 Co1 Ni1 Cu1 Zn1 O8,0.8597749471664429,grafico-runs/heo_spinel_1/output/structures/heo_000001/spinel.cif
+Li200 V400 Mn200 Fe400 Co400 Ni400 O2667,0.8637406826019287,grafico-runs/heo_spinel_1/output/structures/heo_000002/spinel.cif
+Li333 Ti167 Mn333 Co333 Ni333 Zn167 Ga333 O2665,0.8456360101699829,grafico-runs/heo_spinel_1/output/structures/heo_000003/spinel.cif
+Mn1 Fe1 Co1 Cu1 Zn1 Ga1 O8,0.9055854082107544,grafico-runs/heo_spinel_1/output/structures/heo_000004/spinel.cif
+Li167 Ti333 V333 Mn167 Co333 Ni333 Cu333 O2665,0.7062923908233643,grafico-runs/heo_spinel_1/output/structures/heo_000005/spinel.cif

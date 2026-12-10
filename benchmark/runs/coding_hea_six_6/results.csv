@@ -1,0 +1,6 @@
+composition,synthesizability_score,structure_file
+Co1Cr1Fe1Mn1Ni1Cu1,0.8929696679115295,runs/hea_six_sqs_20261127/structures/Co1Cr1Fe1Mn1Ni1Cu1_fcc_sqs.cif
+Co1Fe1Mn1Ni1Cu1Rh1,0.891207754611969,runs/hea_six_sqs_20261127/structures/Co1Fe1Mn1Ni1Cu1Rh1_fcc_sqs.cif
+Co1Cr1Fe1Ni1Cu1Rh1,0.8893755078315735,runs/hea_six_sqs_20261127/structures/Co1Cr1Fe1Ni1Cu1Rh1_fcc_sqs.cif
+Co1Cr1Fe1Mn1Ni1Rh1,0.8827770352363586,runs/hea_six_sqs_20261127/structures/Co1Cr1Fe1Mn1Ni1Rh1_fcc_sqs.cif
+Co1Fe1Mn1Ni1Cu1Pd1,0.8713187575340271,runs/hea_six_sqs_20261127/structures/Co1Fe1Mn1Ni1Cu1Pd1_fcc_sqs.cif

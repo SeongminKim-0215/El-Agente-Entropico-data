@@ -1,0 +1,480 @@
+{"facet": "111", "realization": 0, "adsorbate": "H", "initial_site": 3, "status": "ok", "coordination": 3, "neighbours": ["Co", "Ni", "Ni"], "dE_eV": -0.5009422302246094, "dG_eV": -0.2609422302246094}
+{"facet": "111", "realization": 0, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Co", "Pt", "Ni"], "dE_eV": -0.4339866638183594, "dG_eV": -0.19398666381835938}
+{"facet": "111", "realization": 1, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Pt", "Co", "Mn"], "dE_eV": -0.3211326599121094, "dG_eV": -0.08113265991210938}
+{"facet": "111", "realization": 1, "adsorbate": "H", "initial_site": 3, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Ni", "Ni"], "dE_eV": -0.4873924255371094, "dG_eV": -0.24739242553710938}
+{"facet": "111", "realization": 1, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Ni"], "dE_eV": -0.3629417419433594, "dG_eV": -0.12294174194335938}
+{"facet": "111", "realization": 0, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Fe", "Pt", "Co"], "dE_eV": -0.4042625427246094, "dG_eV": -0.16426254272460938}
+{"facet": "111", "realization": 0, "adsorbate": "H", "initial_site": 3, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Pt", "Ni"], "dE_eV": -0.4152488708496094, "dG_eV": -0.17524887084960938}
+{"facet": "111", "realization": 2, "adsorbate": "H", "initial_site": 1, "status": "ok", "coordination": 1, "neighbours": ["Ni"], "dE_eV": -0.001735687255859375, "dG_eV": 0.23826431274414062}
+{"facet": "111", "realization": 0, "adsorbate": "H", "initial_site": 3, "status": "ok", "coordination": 3, "neighbours": ["Pt", "Ni", "Ni"], "dE_eV": -0.4188499450683594, "dG_eV": -0.17884994506835938}
+{"facet": "111", "realization": 2, "adsorbate": "H", "initial_site": 3, "status": "ok", "coordination": 3, "neighbours": ["Cu", "Ni", "Fe"], "dE_eV": -0.4006614685058594, "dG_eV": -0.16066146850585938}
+{"facet": "111", "realization": 0, "adsorbate": "H", "initial_site": 3, "status": "ok", "coordination": 3, "neighbours": ["Cu", "Cu", "Ni"], "dE_eV": -0.4015159606933594, "dG_eV": -0.16151596069335938}
+{"facet": "111", "realization": 0, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Cu", "Cu", "Ni"], "dE_eV": -0.4041099548339844, "dG_eV": -0.16410995483398438}
+{"facet": "111", "realization": 0, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 1, "neighbours": ["Pt"], "dE_eV": -0.4528465270996094, "dG_eV": -0.21284652709960938}
+{"facet": "111", "realization": 1, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Pt", "Cu", "Ni"], "dE_eV": -0.4007225036621094, "dG_eV": -0.16072250366210938}
+{"facet": "111", "realization": 1, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Ni"], "dE_eV": -0.3705101013183594, "dG_eV": -0.13051010131835938}
+{"facet": "111", "realization": 2, "adsorbate": "H", "initial_site": 3, "status": "ok", "coordination": 3, "neighbours": ["Mn", "Co", "Cu"], "dE_eV": -0.5482444763183594, "dG_eV": -0.3082444763183594}
+{"facet": "111", "realization": 0, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Cu", "Cu", "Ni"], "dE_eV": -0.4050559997558594, "dG_eV": -0.16505599975585938}
+{"facet": "111", "realization": 2, "adsorbate": "H", "initial_site": 1, "status": "ok", "coordination": 3, "neighbours": ["Co", "Pt", "Cu"], "dE_eV": -0.4387474060058594, "dG_eV": -0.19874740600585938}
+{"facet": "111", "realization": 1, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Ni", "Ni"], "dE_eV": -0.4879417419433594, "dG_eV": -0.24794174194335938}
+{"facet": "111", "realization": 2, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Cu", "Ni"], "dE_eV": -0.21102523803710938, "dG_eV": 0.028974761962890616}
+{"facet": "111", "realization": 1, "adsorbate": "H", "initial_site": 3, "status": "ok", "coordination": 3, "neighbours": ["Pt", "Cu", "Ni"], "dE_eV": -0.3973655700683594, "dG_eV": -0.15736557006835938}
+{"facet": "111", "realization": 2, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Co", "Pt", "Cu"], "dE_eV": -0.4422264099121094, "dG_eV": -0.20222640991210938}
+{"facet": "111", "realization": 1, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Mn", "Co"], "dE_eV": -0.4350242614746094, "dG_eV": -0.19502426147460938}
+{"facet": "111", "realization": 0, "adsorbate": "H", "initial_site": 3, "status": "ok", "coordination": 3, "neighbours": ["Pt", "Ni", "Fe"], "dE_eV": -0.4840049743652344, "dG_eV": -0.24400497436523438}
+{"facet": "111", "realization": 0, "adsorbate": "H", "initial_site": 1, "status": "ok", "coordination": 1, "neighbours": ["Ni"], "dE_eV": -0.011867523193359375, "dG_eV": 0.22813247680664062}
+{"facet": "111", "realization": 1, "adsorbate": "H", "initial_site": 3, "status": "ok", "coordination": 3, "neighbours": ["Pt", "Co", "Ni"], "dE_eV": -0.3693504333496094, "dG_eV": -0.12935043334960938}
+{"facet": "111", "realization": 0, "adsorbate": "H", "initial_site": 3, "status": "ok", "coordination": 3, "neighbours": ["Co", "Ni", "Pt"], "dE_eV": -0.4193382263183594, "dG_eV": -0.17933822631835938}
+{"facet": "111", "realization": 1, "adsorbate": "H", "initial_site": 3, "status": "ok", "coordination": 3, "neighbours": ["Pt", "Pt", "Co"], "dE_eV": -0.3173484802246094, "dG_eV": -0.07734848022460938}
+{"facet": "111", "realization": 1, "adsorbate": "H", "initial_site": 3, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Co", "Ni"], "dE_eV": -0.4615745544433594, "dG_eV": -0.22157455444335938}
+{"facet": "111", "realization": 2, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Fe", "Pt"], "dE_eV": -0.2775230407714844, "dG_eV": -0.037523040771484384}
+{"facet": "111", "realization": 0, "adsorbate": "H", "initial_site": 3, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Fe", "Pt"], "dE_eV": -0.4122581481933594, "dG_eV": -0.17225814819335938}
+{"facet": "111", "realization": 1, "adsorbate": "H", "initial_site": 1, "status": "ok", "coordination": 3, "neighbours": ["Co", "Ni", "Ni"], "dE_eV": -0.5136985778808594, "dG_eV": -0.2736985778808594}
+{"facet": "111", "realization": 1, "adsorbate": "H", "initial_site": 1, "status": "ok", "coordination": 1, "neighbours": ["Pt"], "dE_eV": -0.3361473083496094, "dG_eV": -0.09614730834960938}
+{"facet": "111", "realization": 1, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Ni", "Co"], "dE_eV": -0.5094871520996094, "dG_eV": -0.2694871520996094}
+{"facet": "111", "realization": 0, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Fe", "Ni"], "dE_eV": -0.4786033630371094, "dG_eV": -0.23860336303710938}
+{"facet": "111", "realization": 2, "adsorbate": "H", "initial_site": 3, "status": "ok", "coordination": 2, "neighbours": ["Mn", "Pt"], "dE_eV": -0.4455223083496094, "dG_eV": -0.20552230834960938}
+{"facet": "111", "realization": 2, "adsorbate": "H", "initial_site": 1, "status": "ok", "coordination": 3, "neighbours": ["Mn", "Co", "Cu"], "dE_eV": -0.5515403747558594, "dG_eV": -0.3115403747558594}
+{"facet": "111", "realization": 0, "adsorbate": "H", "initial_site": 3, "status": "ok", "coordination": 3, "neighbours": ["Pt", "Ni", "Cu"], "dE_eV": -0.4120750427246094, "dG_eV": -0.17207504272460938}
+{"facet": "111", "realization": 2, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Pt", "Fe"], "dE_eV": -0.3041954040527344, "dG_eV": -0.06419540405273438}
+{"facet": "111", "realization": 0, "adsorbate": "H", "initial_site": 3, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Co", "Pt"], "dE_eV": -0.4047508239746094, "dG_eV": -0.16475082397460938}
+{"facet": "111", "realization": 2, "adsorbate": "H", "initial_site": 1, "status": "ok", "coordination": 3, "neighbours": ["Cu", "Ni", "Fe"], "dE_eV": -0.4038047790527344, "dG_eV": -0.16380477905273438}
+{"facet": "111", "realization": 1, "adsorbate": "H", "initial_site": 3, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Cu", "Ni"], "dE_eV": -0.4227561950683594, "dG_eV": -0.18275619506835938}
+{"facet": "111", "realization": 1, "adsorbate": "H", "initial_site": 1, "status": "ok", "coordination": 2, "neighbours": ["Mn", "Ni"], "dE_eV": -0.3564109802246094, "dG_eV": -0.11641098022460938}
+{"facet": "111", "realization": 1, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Pt", "Cu", "Ni"], "dE_eV": -0.4027976989746094, "dG_eV": -0.16279769897460938}
+{"facet": "111", "realization": 0, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Co", "Pt"], "dE_eV": -0.4131126403808594, "dG_eV": -0.17311264038085938}
+{"facet": "111", "realization": 0, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Fe", "Ni", "Fe"], "dE_eV": -0.4920310974121094, "dG_eV": -0.2520310974121094}
+{"facet": "111", "realization": 1, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Ni"], "dE_eV": -0.3548851013183594, "dG_eV": -0.11488510131835938}
+{"facet": "111", "realization": 1, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Cu", "Ni"], "dE_eV": -0.4230003356933594, "dG_eV": -0.18300033569335938}
+{"facet": "111", "realization": 0, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Co", "Ni", "Ni"], "dE_eV": -0.5067405700683594, "dG_eV": -0.2667405700683594}
+{"facet": "111", "realization": 2, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Cu", "Cu"], "dE_eV": 0.10538101196289062, "dG_eV": 0.3453810119628906}
+{"facet": "111", "realization": 1, "adsorbate": "H", "initial_site": 1, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Ni", "Ni"], "dE_eV": -0.4860496520996094, "dG_eV": -0.24604965209960938}
+{"facet": "111", "realization": 0, "adsorbate": "H", "initial_site": 1, "status": "ok", "coordination": 1, "neighbours": ["Pt"], "dE_eV": -0.4482078552246094, "dG_eV": -0.20820785522460938}
+{"facet": "111", "realization": 1, "adsorbate": "H", "initial_site": 1, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Ni", "Ni"], "dE_eV": -0.4885520935058594, "dG_eV": -0.24855209350585938}
+{"facet": "111", "realization": 1, "adsorbate": "H", "initial_site": 1, "status": "ok", "coordination": 3, "neighbours": ["Mn", "Ni", "Ni"], "dE_eV": -0.4710960388183594, "dG_eV": -0.23109603881835938}
+{"facet": "111", "realization": 1, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Co", "Mn", "Ni"], "dE_eV": -0.5221824645996094, "dG_eV": -0.2821824645996094}
+{"facet": "111", "realization": 1, "adsorbate": "H", "initial_site": 3, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Ni", "Co"], "dE_eV": -0.5056419372558594, "dG_eV": -0.2656419372558594}
+{"facet": "111", "realization": 0, "adsorbate": "H", "initial_site": 3, "status": "ok", "coordination": 3, "neighbours": ["Co", "Pt", "Pt"], "dE_eV": -0.3509788513183594, "dG_eV": -0.11097885131835938}
+{"facet": "111", "realization": 0, "adsorbate": "H", "initial_site": 1, "status": "ok", "coordination": 3, "neighbours": ["Co", "Ni", "Ni"], "dE_eV": -0.5064964294433594, "dG_eV": -0.2664964294433594}
+{"facet": "111", "realization": 2, "adsorbate": "H", "initial_site": 1, "status": "ok", "coordination": 2, "neighbours": ["Mn", "Mn"], "dE_eV": -0.3670005798339844, "dG_eV": -0.12700057983398438}
+{"facet": "111", "realization": 2, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Pt", "Cu", "Cu"], "dE_eV": -0.2640953063964844, "dG_eV": -0.024095306396484384}
+{"facet": "111", "realization": 2, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Fe", "Pt"], "dE_eV": 0.29559803009033203, "dG_eV": 0.645598030090332}
+{"facet": "111", "realization": 1, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Co", "Mn", "Ni"], "dE_eV": -0.16662120819091797, "dG_eV": 0.183378791809082}
+{"facet": "111", "realization": 2, "adsorbate": "OH", "initial_site": 1, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Mn", "Ni"], "dE_eV": -0.03887462615966797, "dG_eV": 0.311125373840332}
+{"facet": "111", "realization": 1, "adsorbate": "OH", "initial_site": 3, "status": "ok", "coordination": 3, "neighbours": ["Pt", "Cu", "Ni"], "dE_eV": 0.43741321563720703, "dG_eV": 0.787413215637207}
+{"facet": "111", "realization": 1, "adsorbate": "OH", "initial_site": 3, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Ni", "Ni"], "dE_eV": -0.008845329284667969, "dG_eV": 0.341154670715332}
+{"facet": "111", "realization": 0, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Pt", "Cu"], "dE_eV": 0.567051887512207, "dG_eV": 0.917051887512207}
+{"facet": "111", "realization": 1, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Ni", "Ni"], "dE_eV": 0.06076526641845703, "dG_eV": 0.410765266418457}
+{"facet": "111", "realization": 0, "adsorbate": "OH", "initial_site": 3, "status": "ok", "coordination": 3, "neighbours": ["Cu", "Cu", "Ni"], "dE_eV": 0.16742420196533203, "dG_eV": 0.517424201965332}
+{"facet": "111", "realization": 1, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Co", "Ni"], "dE_eV": 0.14062976837158203, "dG_eV": 0.490629768371582}
+{"facet": "111", "realization": 2, "adsorbate": "OH", "initial_site": 3, "status": "ok", "coordination": 2, "neighbours": ["Mn", "Ni"], "dE_eV": -0.09923839569091797, "dG_eV": 0.250761604309082}
+{"facet": "111", "realization": 1, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Co", "Mn", "Ni"], "dE_eV": -0.16982555389404297, "dG_eV": 0.180174446105957}
+{"facet": "111", "realization": 0, "adsorbate": "OH", "initial_site": 3, "status": "ok", "coordination": 2, "neighbours": ["Fe", "Fe"], "dE_eV": -0.24572277069091797, "dG_eV": 0.10427722930908201}
+{"facet": "111", "realization": 1, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Co", "Mn", "Ni"], "dE_eV": -0.08895397186279297, "dG_eV": 0.261046028137207}
+{"facet": "111", "realization": 2, "adsorbate": "OH", "initial_site": 3, "status": "ok", "coordination": 3, "neighbours": ["Co", "Fe", "Cu"], "dE_eV": -0.27810192108154297, "dG_eV": 0.07189807891845701}
+{"facet": "111", "realization": 2, "adsorbate": "OH", "initial_site": 3, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Mn", "Ni"], "dE_eV": -0.03924083709716797, "dG_eV": 0.310759162902832}
+{"facet": "111", "realization": 2, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Pt", "Cu", "Cu"], "dE_eV": 0.46405506134033203, "dG_eV": 0.814055061340332}
+{"facet": "111", "realization": 0, "adsorbate": "OH", "initial_site": 3, "status": "ok", "coordination": 3, "neighbours": ["Fe", "Pt", "Co"], "dE_eV": 0.21353626251220703, "dG_eV": 0.563536262512207}
+{"facet": "111", "realization": 1, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Ni", "Co"], "dE_eV": -0.03643321990966797, "dG_eV": 0.313566780090332}
+{"facet": "111", "realization": 0, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Fe", "Pt", "Co"], "dE_eV": 0.22507190704345703, "dG_eV": 0.575071907043457}
+{"facet": "111", "realization": 1, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Ni", "Ni"], "dE_eV": -0.007166862487792969, "dG_eV": 0.342833137512207}
+{"facet": "111", "realization": 2, "adsorbate": "OH", "initial_site": 1, "status": "ok", "coordination": 2, "neighbours": ["Co", "Fe"], "dE_eV": -0.28301525115966797, "dG_eV": 0.06698474884033201}
+{"facet": "111", "realization": 2, "adsorbate": "OH", "initial_site": 1, "status": "ok", "coordination": 1, "neighbours": ["Fe"], "dE_eV": -0.01641368865966797, "dG_eV": 0.333586311340332}
+{"facet": "111", "realization": 1, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Co", "Ni"], "dE_eV": -0.04513072967529297, "dG_eV": 0.304869270324707}
+{"facet": "111", "realization": 2, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Fe", "Cu"], "dE_eV": -0.11971569061279297, "dG_eV": 0.230284309387207}
+{"facet": "111", "realization": 2, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Mn", "Co"], "dE_eV": -0.40246105194091797, "dG_eV": -0.05246105194091799}
+{"facet": "111", "realization": 1, "adsorbate": "OH", "initial_site": 1, "status": "ok", "coordination": 1, "neighbours": ["Ni"], "dE_eV": 0.525212287902832, "dG_eV": 0.875212287902832}
+{"facet": "111", "realization": 0, "adsorbate": "OH", "initial_site": 3, "status": "ok", "coordination": 3, "neighbours": ["Pt", "Co", "Ni"], "dE_eV": 0.49225330352783203, "dG_eV": 0.842253303527832}
+{"facet": "111", "realization": 2, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Co", "Fe", "Cu"], "dE_eV": -0.24996471405029297, "dG_eV": 0.10003528594970701}
+{"facet": "111", "realization": 2, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Fe", "Ni"], "dE_eV": -0.15844249725341797, "dG_eV": 0.191557502746582}
+{"facet": "111", "realization": 0, "adsorbate": "OH", "initial_site": 3, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Ni"], "dE_eV": 0.31760120391845703, "dG_eV": 0.667601203918457}
+{"facet": "111", "realization": 0, "adsorbate": "OH", "initial_site": 3, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Fe", "Ni"], "dE_eV": -0.010340690612792969, "dG_eV": 0.339659309387207}
+{"facet": "111", "realization": 0, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Cu", "Co", "Ni"], "dE_eV": 0.04739856719970703, "dG_eV": 0.397398567199707}
+{"facet": "111", "realization": 0, "adsorbate": "OH", "initial_site": 3, "status": "ok", "coordination": 3, "neighbours": ["Pt", "Co", "Ni"], "dE_eV": 0.544163703918457, "dG_eV": 0.894163703918457}
+{"facet": "111", "realization": 0, "adsorbate": "OH", "initial_site": 1, "status": "ok", "coordination": 1, "neighbours": ["Ni"], "dE_eV": 0.569005012512207, "dG_eV": 0.919005012512207}
+{"facet": "111", "realization": 2, "adsorbate": "OH", "initial_site": 3, "status": "ok", "coordination": 3, "neighbours": ["Cu", "Ni", "Fe"], "dE_eV": -0.05724620819091797, "dG_eV": 0.292753791809082}
+{"facet": "111", "realization": 0, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Fe", "Fe"], "dE_eV": -0.24108409881591797, "dG_eV": 0.10891590118408201}
+{"facet": "111", "realization": 2, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Mn", "Ni"], "dE_eV": -0.04162120819091797, "dG_eV": 0.308378791809082}
+{"facet": "111", "realization": 2, "adsorbate": "OH", "initial_site": 3, "status": "ok", "coordination": 3, "neighbours": ["Pt", "Fe", "Pt"], "dE_eV": 0.34473133087158203, "dG_eV": 0.694731330871582}
+{"facet": "111", "realization": 2, "adsorbate": "OH", "initial_site": 3, "status": "ok", "coordination": 3, "neighbours": ["Pt", "Pt", "Cu"], "dE_eV": 0.784001350402832, "dG_eV": 1.1340013504028321}
+{"facet": "111", "realization": 2, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Mn", "Mn"], "dE_eV": -0.29076671600341797, "dG_eV": 0.05923328399658201}
+{"facet": "111", "realization": 1, "adsorbate": "OH", "initial_site": 3, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Ni", "Ni"], "dE_eV": -0.0027723312377929688, "dG_eV": 0.347227668762207}
+{"facet": "111", "realization": 2, "adsorbate": "OH", "initial_site": 1, "status": "ok", "coordination": 3, "neighbours": ["Mn", "Ni", "Cu"], "dE_eV": -0.20025157928466797, "dG_eV": 0.149748420715332}
+{"facet": "111", "realization": 0, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Fe", "Ni", "Fe"], "dE_eV": -0.33703136444091797, "dG_eV": 0.012968635559082009}
+{"facet": "111", "realization": 0, "adsorbate": "OH", "initial_site": 3, "status": "ok", "coordination": 3, "neighbours": ["Cu", "Co", "Ni"], "dE_eV": 0.05734729766845703, "dG_eV": 0.407347297668457}
+{"facet": "111", "realization": 2, "adsorbate": "OH", "initial_site": 1, "status": "ok", "coordination": 1, "neighbours": ["Co"], "dE_eV": 0.13910388946533203, "dG_eV": 0.489103889465332}
+{"facet": "111", "realization": 1, "adsorbate": "OH", "initial_site": 3, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Ni", "Co"], "dE_eV": -0.02895641326904297, "dG_eV": 0.321043586730957}
+{"facet": "111", "realization": 1, "adsorbate": "OH", "initial_site": 3, "status": "ok", "coordination": 3, "neighbours": ["Co", "Ni", "Ni"], "dE_eV": -0.19091320037841797, "dG_eV": 0.159086799621582}
+{"facet": "111", "realization": 0, "adsorbate": "OH", "initial_site": 3, "status": "ok", "coordination": 3, "neighbours": ["Co", "Ni", "Ni"], "dE_eV": -0.05297374725341797, "dG_eV": 0.297026252746582}
+{"facet": "111", "realization": 1, "adsorbate": "OH", "initial_site": 3, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Cu", "Ni"], "dE_eV": 0.08893299102783203, "dG_eV": 0.438932991027832}
+{"facet": "111", "realization": 2, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Mn", "Ni", "Cu"], "dE_eV": -0.20165538787841797, "dG_eV": 0.148344612121582}
+{"facet": "111", "realization": 0, "adsorbate": "OH", "initial_site": 1, "status": "ok", "coordination": 2, "neighbours": ["Cu", "Co"], "dE_eV": 0.14758777618408203, "dG_eV": 0.497587776184082}
+{"facet": "111", "realization": 2, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Pt", "Cu", "Cu"], "dE_eV": 0.46188831329345703, "dG_eV": 0.811888313293457}
+{"facet": "111", "realization": 0, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Pt", "Ni"], "dE_eV": 0.45090198516845703, "dG_eV": 0.800901985168457}
+{"facet": "111", "realization": 2, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Mn", "Co", "Cu"], "dE_eV": -0.39538097381591797, "dG_eV": -0.04538097381591799}
+{"facet": "111", "realization": 0, "adsorbate": "OH", "initial_site": 1, "status": "ok", "coordination": 1, "neighbours": ["Ni"], "dE_eV": 0.544316291809082, "dG_eV": 0.894316291809082}
+{"facet": "111", "realization": 2, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Mn", "Mn"], "dE_eV": -0.30324840545654297, "dG_eV": 0.04675159454345701}
+{"facet": "111", "realization": 0, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Cu", "Pt", "Ni"], "dE_eV": 0.548954963684082, "dG_eV": 0.898954963684082}
+{"facet": "111", "realization": 1, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Ni", "Ni"], "dE_eV": -0.0005140304565429688, "dG_eV": 0.349485969543457}
+{"facet": "111", "realization": 1, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Ni", "Ni"], "dE_eV": 0.06989002227783203, "dG_eV": 0.419890022277832}
+{"facet": "111", "realization": 1, "adsorbate": "OH", "initial_site": 1, "status": "ok", "coordination": 1, "neighbours": ["Ni"], "dE_eV": 0.43481922149658203, "dG_eV": 0.784819221496582}
+{"facet": "100", "realization": 0, "adsorbate": "H", "initial_site": 4, "status": "ok", "coordination": 2, "neighbours": ["Fe", "Co"], "dE_eV": -0.5816307067871094, "dG_eV": -0.3416307067871094}
+{"facet": "100", "realization": 2, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Pt", "Ni"], "dE_eV": -0.4537010192871094, "dG_eV": -0.21370101928710938}
+{"facet": "100", "realization": 2, "adsorbate": "H", "initial_site": 4, "status": "ok", "coordination": 2, "neighbours": ["Pt", "Cu"], "dE_eV": -0.4136924743652344, "dG_eV": -0.17369247436523438}
+{"facet": "100", "realization": 0, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Cu"], "dE_eV": -0.23269271850585938, "dG_eV": 0.007307281494140616}
+{"facet": "100", "realization": 2, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Co", "Co"], "dE_eV": -0.4946556091308594, "dG_eV": -0.2546556091308594}
+{"facet": "100", "realization": 1, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Ni"], "dE_eV": -0.4905052185058594, "dG_eV": -0.2505052185058594}
+{"facet": "100", "realization": 1, "adsorbate": "H", "initial_site": 1, "status": "ok", "coordination": 2, "neighbours": ["Co", "Co"], "dE_eV": -0.5777854919433594, "dG_eV": -0.3377854919433594}
+{"facet": "100", "realization": 0, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Ni"], "dE_eV": -0.2661399841308594, "dG_eV": -0.026139984130859384}
+{"facet": "100", "realization": 0, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Cu", "Pt"], "dE_eV": -0.3820457458496094, "dG_eV": -0.14204574584960938}
+{"facet": "100", "realization": 1, "adsorbate": "H", "initial_site": 4, "status": "ok", "coordination": 2, "neighbours": ["Pt", "Ni"], "dE_eV": -0.4931907653808594, "dG_eV": -0.2531907653808594}
+{"facet": "100", "realization": 1, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Cu", "Co"], "dE_eV": -0.3103599548339844, "dG_eV": -0.07035995483398438}
+{"facet": "100", "realization": 0, "adsorbate": "H", "initial_site": 1, "status": "ok", "coordination": 2, "neighbours": ["Fe", "Co"], "dE_eV": -0.5786399841308594, "dG_eV": -0.3386399841308594}
+{"facet": "100", "realization": 0, "adsorbate": "H", "initial_site": 4, "status": "ok", "coordination": 4, "neighbours": ["Ni", "Cu", "Fe", "Cu"], "dE_eV": -0.3366355895996094, "dG_eV": -0.09663558959960938}
+{"facet": "100", "realization": 2, "adsorbate": "H", "initial_site": 1, "status": "ok", "coordination": 1, "neighbours": ["Cu"], "dE_eV": 0.4206581115722656, "dG_eV": 0.6606581115722656}
+{"facet": "100", "realization": 2, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Co"], "dE_eV": -0.3831443786621094, "dG_eV": -0.14314437866210938}
+{"facet": "100", "realization": 0, "adsorbate": "H", "initial_site": 4, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Co", "Ni"], "dE_eV": -0.3774681091308594, "dG_eV": -0.13746810913085938}
+{"facet": "100", "realization": 0, "adsorbate": "H", "initial_site": 4, "status": "ok", "coordination": 4, "neighbours": ["Ni", "Ni", "Co", "Ni"], "dE_eV": -0.5187950134277344, "dG_eV": -0.2787950134277344}
+{"facet": "100", "realization": 1, "adsorbate": "H", "initial_site": 1, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Ni"], "dE_eV": -0.4956321716308594, "dG_eV": -0.2556321716308594}
+{"facet": "100", "realization": 0, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Fe", "Cu"], "dE_eV": -0.22530746459960938, "dG_eV": 0.014692535400390616}
+{"facet": "100", "realization": 2, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Pt"], "dE_eV": -0.4261131286621094, "dG_eV": -0.18611312866210938}
+{"facet": "100", "realization": 0, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Pt"], "dE_eV": -0.5653038024902344, "dG_eV": -0.3253038024902344}
+{"facet": "100", "realization": 2, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Ni"], "dE_eV": -0.3512840270996094, "dG_eV": -0.11128402709960938}
+{"facet": "100", "realization": 2, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Fe", "Ni"], "dE_eV": -0.4597434997558594, "dG_eV": -0.21974349975585938}
+{"facet": "100", "realization": 1, "adsorbate": "H", "initial_site": 1, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Ni"], "dE_eV": -0.5444908142089844, "dG_eV": -0.3044908142089844}
+{"facet": "100", "realization": 2, "adsorbate": "H", "initial_site": 4, "status": "ok", "coordination": 3, "neighbours": ["Pt", "Pt", "Ni"], "dE_eV": -0.4014549255371094, "dG_eV": -0.16145492553710938}
+{"facet": "100", "realization": 0, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Fe"], "dE_eV": -0.4416465759277344, "dG_eV": -0.20164657592773438}
+{"facet": "100", "realization": 1, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Co", "Ni"], "dE_eV": -0.4524803161621094, "dG_eV": -0.21248031616210938}
+{"facet": "100", "realization": 2, "adsorbate": "H", "initial_site": 1, "status": "ok", "coordination": 2, "neighbours": ["Fe", "Ni"], "dE_eV": -0.4732322692871094, "dG_eV": -0.23323226928710938}
+{"facet": "100", "realization": 2, "adsorbate": "H", "initial_site": 4, "status": "ok", "coordination": 4, "neighbours": ["Ni", "Pt", "Cu", "Co"], "dE_eV": -0.3316001892089844, "dG_eV": -0.09160018920898438}
+{"facet": "100", "realization": 1, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Pt"], "dE_eV": -0.4016380310058594, "dG_eV": -0.16163803100585938}
+{"facet": "100", "realization": 0, "adsorbate": "H", "initial_site": 1, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Pt"], "dE_eV": -0.5675926208496094, "dG_eV": -0.3275926208496094}
+{"facet": "100", "realization": 2, "adsorbate": "H", "initial_site": 1, "status": "ok", "coordination": 2, "neighbours": ["Co", "Co"], "dE_eV": -0.4980735778808594, "dG_eV": -0.2580735778808594}
+{"facet": "100", "realization": 0, "adsorbate": "H", "initial_site": 1, "status": "ok", "coordination": 2, "neighbours": ["Co", "Ni"], "dE_eV": -0.4861106872558594, "dG_eV": -0.24611068725585938}
+{"facet": "100", "realization": 1, "adsorbate": "H", "initial_site": 4, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Co"], "dE_eV": -0.5380516052246094, "dG_eV": -0.2980516052246094}
+{"facet": "100", "realization": 1, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Ni"], "dE_eV": -0.5320396423339844, "dG_eV": -0.2920396423339844}
+{"facet": "100", "realization": 1, "adsorbate": "H", "initial_site": 4, "status": "ok", "coordination": 4, "neighbours": ["Pt", "Pt", "Pt", "Ni"], "dE_eV": -0.3022117614746094, "dG_eV": -0.062211761474609384}
+{"facet": "100", "realization": 1, "adsorbate": "H", "initial_site": 1, "status": "ok", "coordination": 2, "neighbours": ["Co", "Co"], "dE_eV": -0.5775413513183594, "dG_eV": -0.3375413513183594}
+{"facet": "100", "realization": 2, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Co", "Cu"], "dE_eV": -0.3199729919433594, "dG_eV": -0.07997299194335938}
+{"facet": "100", "realization": 1, "adsorbate": "H", "initial_site": 1, "status": "ok", "coordination": 1, "neighbours": ["Pt"], "dE_eV": -0.3811302185058594, "dG_eV": -0.14113021850585938}
+{"facet": "100", "realization": 0, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Cu", "Ni"], "dE_eV": -0.2943382263183594, "dG_eV": -0.054338226318359384}
+{"facet": "100", "realization": 0, "adsorbate": "H", "initial_site": 1, "status": "ok", "coordination": 2, "neighbours": ["Cu", "Cu"], "dE_eV": -0.20183944702148438, "dG_eV": 0.038160552978515616}
+{"facet": "100", "realization": 0, "adsorbate": "H", "initial_site": 1, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Ni"], "dE_eV": -0.4638633728027344, "dG_eV": -0.22386337280273438}
+{"facet": "100", "realization": 0, "adsorbate": "H", "initial_site": 4, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Pt"], "dE_eV": -0.5131187438964844, "dG_eV": -0.2731187438964844}
+{"facet": "100", "realization": 1, "adsorbate": "H", "initial_site": 4, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Ni"], "dE_eV": -0.4168052673339844, "dG_eV": -0.17680526733398438}
+{"facet": "100", "realization": 0, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Cu"], "dE_eV": -0.24685287475585938, "dG_eV": -0.006852874755859384}
+{"facet": "100", "realization": 2, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Cu", "Pt"], "dE_eV": -0.3420372009277344, "dG_eV": -0.10203720092773438}
+{"facet": "100", "realization": 0, "adsorbate": "H", "initial_site": 1, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Ni"], "dE_eV": -0.4685630798339844, "dG_eV": -0.22856307983398438}
+{"facet": "100", "realization": 0, "adsorbate": "H", "initial_site": 1, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Fe"], "dE_eV": -0.4476585388183594, "dG_eV": -0.20765853881835938}
+{"facet": "100", "realization": 0, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Cu", "Cu"], "dE_eV": -0.19854354858398438, "dG_eV": 0.041456451416015616}
+{"facet": "100", "realization": 0, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Co"], "dE_eV": -0.4406394958496094, "dG_eV": -0.20063949584960938}
+{"facet": "100", "realization": 0, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Cu", "Ni"], "dE_eV": -0.2635765075683594, "dG_eV": -0.023576507568359384}
+{"facet": "100", "realization": 2, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Pt", "Ni"], "dE_eV": -0.3973655700683594, "dG_eV": -0.15736557006835938}
+{"facet": "100", "realization": 2, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Co", "Ni"], "dE_eV": -0.3388938903808594, "dG_eV": -0.09889389038085938}
+{"facet": "100", "realization": 0, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Ni"], "dE_eV": -0.4838523864746094, "dG_eV": -0.24385238647460938}
+{"facet": "100", "realization": 1, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Ni"], "dE_eV": -0.4076499938964844, "dG_eV": -0.16764999389648438}
+{"facet": "100", "realization": 2, "adsorbate": "H", "initial_site": 1, "status": "ok", "coordination": 2, "neighbours": ["Fe", "Ni"], "dE_eV": -0.4731101989746094, "dG_eV": -0.23311019897460938}
+{"facet": "100", "realization": 2, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Co", "Ni"], "dE_eV": -0.3838768005371094, "dG_eV": -0.14387680053710938}
+{"facet": "100", "realization": 0, "adsorbate": "H", "initial_site": 1, "status": "ok", "coordination": 2, "neighbours": ["Fe", "Co"], "dE_eV": -0.5795249938964844, "dG_eV": -0.3395249938964844}
+{"facet": "100", "realization": 1, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Co"], "dE_eV": -0.4875755310058594, "dG_eV": -0.24757553100585938}
+{"facet": "100", "realization": 2, "adsorbate": "H", "initial_site": 4, "status": "ok", "coordination": 4, "neighbours": ["Pt", "Ni", "Co", "Ni"], "dE_eV": -0.3641014099121094, "dG_eV": -0.12410140991210938}
+{"facet": "100", "realization": 0, "adsorbate": "OH", "initial_site": 1, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Pt"], "dE_eV": 0.010411262512207031, "dG_eV": 0.360411262512207}
+{"facet": "100", "realization": 2, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Pt", "Ni"], "dE_eV": 0.15012073516845703, "dG_eV": 0.500120735168457}
+{"facet": "100", "realization": 0, "adsorbate": "OH", "initial_site": 4, "status": "ok", "coordination": 3, "neighbours": ["Co", "Ni", "Ni"], "dE_eV": -0.19781017303466797, "dG_eV": 0.152189826965332}
+{"facet": "100", "realization": 2, "adsorbate": "OH", "initial_site": 1, "status": "ok", "coordination": 1, "neighbours": ["Pt"], "dE_eV": 0.49429798126220703, "dG_eV": 0.844297981262207}
+{"facet": "100", "realization": 2, "adsorbate": "OH", "initial_site": 4, "status": "ok", "coordination": 2, "neighbours": ["Fe", "Co"], "dE_eV": -0.44796276092529297, "dG_eV": -0.09796276092529299}
+{"facet": "100", "realization": 2, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Fe", "Pt"], "dE_eV": -0.16915416717529297, "dG_eV": 0.180845832824707}
+{"facet": "100", "realization": 1, "adsorbate": "OH", "initial_site": 1, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Ni"], "dE_eV": -0.37081432342529297, "dG_eV": -0.02081432342529299}
+{"facet": "100", "realization": 0, "adsorbate": "OH", "initial_site": 1, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Cu"], "dE_eV": -0.10991954803466797, "dG_eV": 0.240080451965332}
+{"facet": "100", "realization": 2, "adsorbate": "OH", "initial_site": 1, "status": "ok", "coordination": 1, "neighbours": ["Ni"], "dE_eV": 0.48489856719970703, "dG_eV": 0.834898567199707}
+{"facet": "100", "realization": 1, "adsorbate": "OH", "initial_site": 4, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Ni", "Ni"], "dE_eV": -0.28902721405029297, "dG_eV": 0.06097278594970701}
+{"facet": "100", "realization": 0, "adsorbate": "OH", "initial_site": 1, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Ni"], "dE_eV": -0.30504894256591797, "dG_eV": 0.04495105743408201}
+{"facet": "100", "realization": 0, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Ni"], "dE_eV": -0.30407238006591797, "dG_eV": 0.04592761993408201}
+{"facet": "100", "realization": 2, "adsorbate": "OH", "initial_site": 1, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Cu"], "dE_eV": -0.07784557342529297, "dG_eV": 0.272154426574707}
+{"facet": "100", "realization": 2, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Fe", "Ni"], "dE_eV": -0.31472301483154297, "dG_eV": 0.03527698516845701}
+{"facet": "100", "realization": 1, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Ni"], "dE_eV": -0.17202281951904297, "dG_eV": 0.177977180480957}
+{"facet": "100", "realization": 1, "adsorbate": "OH", "initial_site": 4, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Cu"], "dE_eV": -0.13003063201904297, "dG_eV": 0.219969367980957}
+{"facet": "100", "realization": 1, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Pt"], "dE_eV": 0.15170764923095703, "dG_eV": 0.501707649230957}
+{"facet": "100", "realization": 1, "adsorbate": "OH", "initial_site": 4, "status": "ok", "coordination": 4, "neighbours": ["Co", "Co", "Ni", "Ni"], "dE_eV": -0.19533824920654297, "dG_eV": 0.154661750793457}
+{"facet": "100", "realization": 1, "adsorbate": "OH", "initial_site": 1, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Ni"], "dE_eV": -0.13216686248779297, "dG_eV": 0.217833137512207}
+{"facet": "100", "realization": 0, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Cu"], "dE_eV": -0.11513805389404297, "dG_eV": 0.234861946105957}
+{"facet": "100", "realization": 2, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Co"], "dE_eV": -0.21065807342529297, "dG_eV": 0.139341926574707}
+{"facet": "100", "realization": 2, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Co", "Ni"], "dE_eV": -0.13082408905029297, "dG_eV": 0.219175910949707}
+{"facet": "100", "realization": 0, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Pt", "Cu"], "dE_eV": 0.24411487579345703, "dG_eV": 0.594114875793457}
+{"facet": "100", "realization": 0, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Cu", "Ni"], "dE_eV": -0.03280162811279297, "dG_eV": 0.317198371887207}
+{"facet": "100", "realization": 1, "adsorbate": "OH", "initial_site": 4, "status": "ok", "coordination": 4, "neighbours": ["Ni", "Ni", "Ni", "Ni"], "dE_eV": -0.03084850311279297, "dG_eV": 0.319151496887207}
+{"facet": "100", "realization": 1, "adsorbate": "OH", "initial_site": 4, "status": "ok", "coordination": 4, "neighbours": ["Ni", "Ni", "Ni", "Ni"], "dE_eV": -0.06838512420654297, "dG_eV": 0.281614875793457}
+{"facet": "100", "realization": 0, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Pt"], "dE_eV": 0.008061408996582031, "dG_eV": 0.358061408996582}
+{"facet": "100", "realization": 0, "adsorbate": "OH", "initial_site": 1, "status": "ok", "coordination": 2, "neighbours": ["Cu", "Cu"], "dE_eV": -0.009211540222167969, "dG_eV": 0.340788459777832}
+{"facet": "100", "realization": 0, "adsorbate": "OH", "initial_site": 1, "status": "ok", "coordination": 1, "neighbours": ["Ni"], "dE_eV": 0.26193714141845703, "dG_eV": 0.611937141418457}
+{"facet": "100", "realization": 2, "adsorbate": "OH", "initial_site": 1, "status": "ok", "coordination": 1, "neighbours": ["Pt"], "dE_eV": 0.556004524230957, "dG_eV": 0.906004524230957}
+{"facet": "100", "realization": 2, "adsorbate": "OH", "initial_site": 4, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Ni", "Co"], "dE_eV": -0.10738658905029297, "dG_eV": 0.242613410949707}
+{"facet": "100", "realization": 1, "adsorbate": "OH", "initial_site": 1, "status": "ok", "coordination": 1, "neighbours": ["Pt"], "dE_eV": 0.647679328918457, "dG_eV": 0.997679328918457}
+{"facet": "100", "realization": 0, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Fe", "Co"], "dE_eV": -0.751704216003418, "dG_eV": -0.401704216003418}
+{"facet": "100", "realization": 2, "adsorbate": "OH", "initial_site": 4, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Fe"], "dE_eV": -0.37349987030029297, "dG_eV": -0.02349987030029299}
+{"facet": "100", "realization": 0, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Co", "Ni"], "dE_eV": -0.32610607147216797, "dG_eV": 0.02389392852783201}
+{"facet": "100", "realization": 1, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Co"], "dE_eV": -0.32778453826904297, "dG_eV": 0.02221546173095701}
+{"facet": "100", "realization": 1, "adsorbate": "OH", "initial_site": 1, "status": "ok", "coordination": 1, "neighbours": ["Pt"], "dE_eV": 0.657811164855957, "dG_eV": 1.0078111648559571}
+{"facet": "100", "realization": 2, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Cu", "Pt"], "dE_eV": 0.27341175079345703, "dG_eV": 0.623411750793457}
+{"facet": "100", "realization": 0, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Co", "Ni"], "dE_eV": -0.23159313201904297, "dG_eV": 0.11840686798095701}
+{"facet": "100", "realization": 1, "adsorbate": "OH", "initial_site": 1, "status": "ok", "coordination": 1, "neighbours": ["Co"], "dE_eV": 0.07007312774658203, "dG_eV": 0.420073127746582}
+{"facet": "100", "realization": 2, "adsorbate": "OH", "initial_site": 4, "status": "ok", "coordination": 2, "neighbours": ["Pt", "Ni"], "dE_eV": 0.14999866485595703, "dG_eV": 0.499998664855957}
+{"facet": "100", "realization": 2, "adsorbate": "OH", "initial_site": 1, "status": "ok", "coordination": 2, "neighbours": ["Fe", "Co"], "dE_eV": -0.43935680389404297, "dG_eV": -0.08935680389404299}
+{"facet": "100", "realization": 0, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Cu"], "dE_eV": -0.003993034362792969, "dG_eV": 0.346006965637207}
+{"facet": "100", "realization": 2, "adsorbate": "OH", "initial_site": 1, "status": "ok", "coordination": 1, "neighbours": ["Co"], "dE_eV": -0.02099132537841797, "dG_eV": 0.329008674621582}
+{"facet": "100", "realization": 0, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Cu"], "dE_eV": 0.02475452423095703, "dG_eV": 0.374754524230957}
+{"facet": "100", "realization": 0, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Co", "Ni"], "dE_eV": -0.23876476287841797, "dG_eV": 0.11123523712158201}
+{"facet": "100", "realization": 0, "adsorbate": "OH", "initial_site": 1, "status": "ok", "coordination": 1, "neighbours": ["Fe"], "dE_eV": -0.40044689178466797, "dG_eV": -0.05044689178466799}
+{"facet": "100", "realization": 0, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Fe"], "dE_eV": -0.590449333190918, "dG_eV": -0.240449333190918}
+{"facet": "100", "realization": 2, "adsorbate": "OH", "initial_site": 1, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Pt"], "dE_eV": 0.27048206329345703, "dG_eV": 0.620482063293457}
+{"facet": "100", "realization": 1, "adsorbate": "OH", "initial_site": 1, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Ni"], "dE_eV": -0.31447887420654297, "dG_eV": 0.03552112579345701}
+{"facet": "100", "realization": 1, "adsorbate": "OH", "initial_site": 1, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Ni"], "dE_eV": -0.16683483123779297, "dG_eV": 0.183165168762207}
+{"facet": "100", "realization": 2, "adsorbate": "OH", "initial_site": 1, "status": "ok", "coordination": 2, "neighbours": ["Cu", "Ni"], "dE_eV": 0.01761341094970703, "dG_eV": 0.367613410949707}
+{"facet": "100", "realization": 1, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Ni"], "dE_eV": -0.37356090545654297, "dG_eV": -0.02356090545654299}
+{"facet": "100", "realization": 2, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Ni"], "dE_eV": -0.08095836639404297, "dG_eV": 0.269041633605957}
+{"facet": "100", "realization": 2, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Pt"], "dE_eV": 0.23355579376220703, "dG_eV": 0.583555793762207}
+{"facet": "100", "realization": 1, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Cu"], "dE_eV": 0.04776477813720703, "dG_eV": 0.397764778137207}
+{"facet": "100", "realization": 0, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Cu"], "dE_eV": -0.008387565612792969, "dG_eV": 0.341612434387207}
+{"facet": "100", "realization": 1, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Cu"], "dE_eV": -0.13140392303466797, "dG_eV": 0.218596076965332}
+{"facet": "100", "realization": 1, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Co", "Ni"], "dE_eV": -0.23147106170654297, "dG_eV": 0.11852893829345701}
+{"facet": "100", "realization": 1, "adsorbate": "OH", "initial_site": 1, "status": "ok", "coordination": 1, "neighbours": ["Ni"], "dE_eV": 0.27316761016845703, "dG_eV": 0.623167610168457}
+{"facet": "110", "realization": 1, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Cu"], "dE_eV": -0.2568016052246094, "dG_eV": -0.016801605224609384}
+{"facet": "110", "realization": 1, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Pt", "Co", "Ni"], "dE_eV": -0.24441146850585938, "dG_eV": -0.004411468505859384}
+{"facet": "110", "realization": 2, "adsorbate": "H", "initial_site": 3, "status": "ok", "coordination": 2, "neighbours": ["Pt", "Mn"], "dE_eV": -0.4174156188964844, "dG_eV": -0.17741561889648438}
+{"facet": "110", "realization": 2, "adsorbate": "H", "initial_site": 3, "status": "ok", "coordination": 2, "neighbours": ["Pt", "Ni"], "dE_eV": -0.4396934509277344, "dG_eV": -0.19969345092773438}
+{"facet": "110", "realization": 2, "adsorbate": "H", "initial_site": 3, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Mn", "Ni"], "dE_eV": -0.3826866149902344, "dG_eV": -0.14268661499023438}
+{"facet": "110", "realization": 1, "adsorbate": "H", "initial_site": 1, "status": "ok", "coordination": 2, "neighbours": ["Pt", "Cu"], "dE_eV": -0.5215721130371094, "dG_eV": -0.2815721130371094}
+{"facet": "110", "realization": 2, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Co", "Pt", "Ni"], "dE_eV": -0.3660850524902344, "dG_eV": -0.12608505249023438}
+{"facet": "110", "realization": 2, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Fe", "Mn"], "dE_eV": -0.4739036560058594, "dG_eV": -0.23390365600585938}
+{"facet": "110", "realization": 1, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Pt", "Ni"], "dE_eV": -0.3409690856933594, "dG_eV": -0.10096908569335938}
+{"facet": "110", "realization": 0, "adsorbate": "H", "initial_site": 3, "status": "ok", "coordination": 3, "neighbours": ["Co", "Co", "Pt"], "dE_eV": -0.3577537536621094, "dG_eV": -0.11775375366210938}
+{"facet": "110", "realization": 0, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Co", "Pt", "Fe"], "dE_eV": -0.3914451599121094, "dG_eV": -0.15144515991210938}
+{"facet": "110", "realization": 1, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Fe"], "dE_eV": -0.3439292907714844, "dG_eV": -0.10392929077148438}
+{"facet": "110", "realization": 0, "adsorbate": "H", "initial_site": 3, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Cu", "Co"], "dE_eV": -0.3866233825683594, "dG_eV": -0.14662338256835938}
+{"facet": "110", "realization": 0, "adsorbate": "H", "initial_site": 3, "status": "ok", "coordination": 2, "neighbours": ["Pt", "Fe"], "dE_eV": -0.4120750427246094, "dG_eV": -0.17207504272460938}
+{"facet": "110", "realization": 2, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Co", "Pt", "Fe"], "dE_eV": -0.3098716735839844, "dG_eV": -0.06987167358398438}
+{"facet": "110", "realization": 2, "adsorbate": "H", "initial_site": 3, "status": "ok", "coordination": 2, "neighbours": ["Pt", "Ni"], "dE_eV": -0.4357261657714844, "dG_eV": -0.19572616577148438}
+{"facet": "110", "realization": 1, "adsorbate": "H", "initial_site": 1, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Ni"], "dE_eV": -0.4106101989746094, "dG_eV": -0.17061019897460938}
+{"facet": "110", "realization": 0, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Fe", "Co"], "dE_eV": -0.4370994567871094, "dG_eV": -0.19709945678710938}
+{"facet": "110", "realization": 2, "adsorbate": "H", "initial_site": 3, "status": "ok", "coordination": 3, "neighbours": ["Mn", "Cu", "Ni"], "dE_eV": -0.5190391540527344, "dG_eV": -0.2790391540527344}
+{"facet": "110", "realization": 1, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 4, "neighbours": ["Ni", "Pt", "Cu", "Cu"], "dE_eV": -0.033657073974609375, "dG_eV": 0.20634292602539062}
+{"facet": "110", "realization": 0, "adsorbate": "H", "initial_site": 3, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Pt", "Co"], "dE_eV": -0.4189720153808594, "dG_eV": -0.17897201538085938}
+{"facet": "110", "realization": 2, "adsorbate": "H", "initial_site": 3, "status": "ok", "coordination": 4, "neighbours": ["Co", "Co", "Fe", "Pt"], "dE_eV": -0.21392440795898438, "dG_eV": 0.026075592041015616}
+{"facet": "110", "realization": 1, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 4, "neighbours": ["Ni", "Ni", "Pt", "Pt"], "dE_eV": -0.3185997009277344, "dG_eV": -0.07859970092773438}
+{"facet": "110", "realization": 1, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Ni", "Ni"], "dE_eV": -0.3921165466308594, "dG_eV": -0.15211654663085938}
+{"facet": "110", "realization": 1, "adsorbate": "H", "initial_site": 1, "status": "ok", "coordination": 3, "neighbours": ["Fe", "Ni", "Cu"], "dE_eV": -0.3863792419433594, "dG_eV": -0.14637924194335938}
+{"facet": "110", "realization": 0, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 4, "neighbours": ["Ni", "Ni", "Ni", "Co"], "dE_eV": -0.3868064880371094, "dG_eV": -0.14680648803710938}
+{"facet": "110", "realization": 1, "adsorbate": "H", "initial_site": 3, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Pt"], "dE_eV": -0.3632469177246094, "dG_eV": -0.12324691772460938}
+{"facet": "110", "realization": 0, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Fe", "Pt", "Cu"], "dE_eV": -0.3280906677246094, "dG_eV": -0.08809066772460938}
+{"facet": "110", "realization": 0, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Co", "Co", "Fe"], "dE_eV": -0.4433860778808594, "dG_eV": -0.20338607788085938}
+{"facet": "110", "realization": 0, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Co", "Ni"], "dE_eV": -0.5100669860839844, "dG_eV": -0.2700669860839844}
+{"facet": "110", "realization": 2, "adsorbate": "H", "initial_site": 3, "status": "ok", "coordination": 4, "neighbours": ["Co", "Fe", "Pt", "Ni"], "dE_eV": -0.3303794860839844, "dG_eV": -0.09037948608398438}
+{"facet": "110", "realization": 0, "adsorbate": "H", "initial_site": 3, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Co", "Ni"], "dE_eV": -0.5248069763183594, "dG_eV": -0.2848069763183594}
+{"facet": "110", "realization": 2, "adsorbate": "H", "initial_site": 3, "status": "ok", "coordination": 2, "neighbours": ["Pt", "Cu"], "dE_eV": -0.3342247009277344, "dG_eV": -0.09422470092773438}
+{"facet": "110", "realization": 0, "adsorbate": "H", "initial_site": 1, "status": "ok", "coordination": 3, "neighbours": ["Co", "Pt", "Fe"], "dE_eV": -0.3909568786621094, "dG_eV": -0.15095687866210938}
+{"facet": "110", "realization": 1, "adsorbate": "H", "initial_site": 3, "status": "ok", "coordination": 3, "neighbours": ["Fe", "Cu", "Ni"], "dE_eV": -0.3797874450683594, "dG_eV": -0.13978744506835938}
+{"facet": "110", "realization": 0, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Pt", "Co"], "dE_eV": -0.3879661560058594, "dG_eV": -0.14796615600585938}
+{"facet": "110", "realization": 2, "adsorbate": "H", "initial_site": 3, "status": "ok", "coordination": 2, "neighbours": ["Fe", "Pt"], "dE_eV": -0.3646812438964844, "dG_eV": -0.12468124389648438}
+{"facet": "110", "realization": 0, "adsorbate": "H", "initial_site": 1, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Pt", "Cu"], "dE_eV": -0.3548851013183594, "dG_eV": -0.11488510131835938}
+{"facet": "110", "realization": 0, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Pt", "Co"], "dE_eV": -0.4169578552246094, "dG_eV": -0.17695785522460938}
+{"facet": "110", "realization": 2, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 4, "neighbours": ["Co", "Fe", "Pt", "Fe"], "dE_eV": -0.15935897827148438, "dG_eV": 0.08064102172851562}
+{"facet": "110", "realization": 1, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Co", "Pt", "Cu"], "dE_eV": -0.3860130310058594, "dG_eV": -0.14601303100585938}
+{"facet": "110", "realization": 2, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Co", "Fe", "Mn"], "dE_eV": -0.4141197204589844, "dG_eV": -0.17411972045898438}
+{"facet": "110", "realization": 2, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 4, "neighbours": ["Co", "Co", "Fe", "Pt"], "dE_eV": -0.21197128295898438, "dG_eV": 0.028028717041015616}
+{"facet": "110", "realization": 2, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Fe", "Pt"], "dE_eV": -0.2993125915527344, "dG_eV": -0.059312591552734384}
+{"facet": "110", "realization": 1, "adsorbate": "H", "initial_site": 1, "status": "ok", "coordination": 3, "neighbours": ["Co", "Pt", "Ni"], "dE_eV": -0.3620872497558594, "dG_eV": -0.12208724975585938}
+{"facet": "110", "realization": 1, "adsorbate": "H", "initial_site": 3, "status": "ok", "coordination": 4, "neighbours": ["Ni", "Pt", "Cu", "Cu"], "dE_eV": -0.038478851318359375, "dG_eV": 0.20152114868164062}
+{"facet": "110", "realization": 0, "adsorbate": "H", "initial_site": 1, "status": "ok", "coordination": 1, "neighbours": ["Pt"], "dE_eV": -0.4051170349121094, "dG_eV": -0.16511703491210938}
+{"facet": "110", "realization": 0, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Pt", "Co"], "dE_eV": -0.3783226013183594, "dG_eV": -0.13832260131835938}
+{"facet": "110", "realization": 2, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Pt", "Cu"], "dE_eV": -0.3333091735839844, "dG_eV": -0.09330917358398438}
+{"facet": "110", "realization": 2, "adsorbate": "H", "initial_site": 3, "status": "ok", "coordination": 4, "neighbours": ["Mn", "Co", "Mn", "Ni"], "dE_eV": -0.3876914978027344, "dG_eV": -0.14769149780273438}
+{"facet": "110", "realization": 0, "adsorbate": "H", "initial_site": 1, "status": "ok", "coordination": 2, "neighbours": ["Fe", "Pt"], "dE_eV": -0.19298934936523438, "dG_eV": 0.047010650634765616}
+{"facet": "110", "realization": 0, "adsorbate": "H", "initial_site": 1, "status": "ok", "coordination": 1, "neighbours": ["Pt"], "dE_eV": -0.3278770446777344, "dG_eV": -0.08787704467773438}
+{"facet": "110", "realization": 1, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Pt", "Cu"], "dE_eV": -0.5191307067871094, "dG_eV": -0.2791307067871094}
+{"facet": "110", "realization": 0, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Fe", "Co"], "dE_eV": -0.4296531677246094, "dG_eV": -0.18965316772460938}
+{"facet": "110", "realization": 2, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Pt", "Cu"], "dE_eV": -0.3251304626464844, "dG_eV": -0.08513046264648438}
+{"facet": "110", "realization": 2, "adsorbate": "H", "initial_site": 3, "status": "ok", "coordination": 2, "neighbours": ["Fe", "Pt"], "dE_eV": -0.3508872985839844, "dG_eV": -0.11088729858398438}
+{"facet": "110", "realization": 1, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Ni", "Fe"], "dE_eV": -0.3103904724121094, "dG_eV": -0.07039047241210938}
+{"facet": "110", "realization": 1, "adsorbate": "H", "initial_site": 3, "status": "ok", "coordination": 3, "neighbours": ["Pt", "Cu", "Ni"], "dE_eV": -0.21499252319335938, "dG_eV": 0.025007476806640616}
+{"facet": "110", "realization": 2, "adsorbate": "H", "initial_site": 3, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Cu", "Ni"], "dE_eV": -0.3772544860839844, "dG_eV": -0.13725448608398438}
+{"facet": "110", "realization": 0, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Co", "Ni"], "dE_eV": -0.5091209411621094, "dG_eV": -0.2691209411621094}
+{"facet": "110", "realization": 0, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Pt", "Cu"], "dE_eV": 0.20285511016845703, "dG_eV": 0.552855110168457}
+{"facet": "110", "realization": 1, "adsorbate": "OH", "initial_site": 3, "status": "ok", "coordination": 2, "neighbours": ["Cu", "Ni"], "dE_eV": 0.005040168762207031, "dG_eV": 0.355040168762207}
+{"facet": "110", "realization": 2, "adsorbate": "OH", "initial_site": 3, "status": "ok", "coordination": 1, "neighbours": ["Fe"], "dE_eV": -0.19372081756591797, "dG_eV": 0.156279182434082}
+{"facet": "110", "realization": 2, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Fe", "Pt"], "dE_eV": -0.32909679412841797, "dG_eV": 0.02090320587158201}
+{"facet": "110", "realization": 0, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Pt", "Cu"], "dE_eV": 0.07889270782470703, "dG_eV": 0.428892707824707}
+{"facet": "110", "realization": 0, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Co", "Ni"], "dE_eV": -0.624110221862793, "dG_eV": -0.274110221862793}
+{"facet": "110", "realization": 1, "adsorbate": "OH", "initial_site": 1, "status": "ok", "coordination": 2, "neighbours": ["Cu", "Ni"], "dE_eV": 0.12692737579345703, "dG_eV": 0.476927375793457}
+{"facet": "110", "realization": 0, "adsorbate": "OH", "initial_site": 3, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Co"], "dE_eV": -0.25936412811279297, "dG_eV": 0.09063587188720701}
+{"facet": "110", "realization": 1, "adsorbate": "OH", "initial_site": 3, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Pt"], "dE_eV": 0.06680774688720703, "dG_eV": 0.416807746887207}
+{"facet": "110", "realization": 0, "adsorbate": "OH", "initial_site": 1, "status": "ok", "coordination": 1, "neighbours": ["Pt"], "dE_eV": 0.42868518829345703, "dG_eV": 0.778685188293457}
+{"facet": "110", "realization": 0, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Fe", "Co"], "dE_eV": -0.658778190612793, "dG_eV": -0.308778190612793}
+{"facet": "110", "realization": 1, "adsorbate": "OH", "initial_site": 3, "status": "ok", "coordination": 2, "neighbours": ["Pt", "Cu"], "dE_eV": 0.26031970977783203, "dG_eV": 0.610319709777832}
+{"facet": "110", "realization": 0, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Co", "Ni"], "dE_eV": -0.622889518737793, "dG_eV": -0.272889518737793}
+{"facet": "110", "realization": 0, "adsorbate": "OH", "initial_site": 1, "status": "ok", "coordination": 2, "neighbours": ["Fe", "Co"], "dE_eV": -0.657618522644043, "dG_eV": -0.307618522644043}
+{"facet": "110", "realization": 1, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Pt", "Ni"], "dE_eV": -0.0017957687377929688, "dG_eV": 0.348204231262207}
+{"facet": "110", "realization": 1, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Cu"], "dE_eV": -0.05355358123779297, "dG_eV": 0.296446418762207}
+{"facet": "110", "realization": 0, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Co"], "dE_eV": -0.25930309295654297, "dG_eV": 0.09069690704345701}
+{"facet": "110", "realization": 1, "adsorbate": "OH", "initial_site": 3, "status": "ok", "coordination": 2, "neighbours": ["Fe", "Cu"], "dE_eV": -0.18953990936279297, "dG_eV": 0.160460090637207}
+{"facet": "110", "realization": 2, "adsorbate": "OH", "initial_site": 1, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Ni"], "dE_eV": -0.40886974334716797, "dG_eV": -0.05886974334716799}
+{"facet": "110", "realization": 1, "adsorbate": "OH", "initial_site": 1, "status": "ok", "coordination": 1, "neighbours": ["Pt"], "dE_eV": 0.41830921173095703, "dG_eV": 0.768309211730957}
+{"facet": "110", "realization": 2, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Fe", "Mn"], "dE_eV": -0.869013786315918, "dG_eV": -0.519013786315918}
+{"facet": "110", "realization": 1, "adsorbate": "OH", "initial_site": 3, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Fe"], "dE_eV": -0.45995616912841797, "dG_eV": -0.10995616912841799}
+{"facet": "110", "realization": 2, "adsorbate": "OH", "initial_site": 3, "status": "ok", "coordination": 1, "neighbours": ["Co"], "dE_eV": -0.30907726287841797, "dG_eV": 0.04092273712158201}
+{"facet": "110", "realization": 2, "adsorbate": "OH", "initial_site": 1, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Co"], "dE_eV": -0.538691520690918, "dG_eV": -0.188691520690918}
+{"facet": "110", "realization": 2, "adsorbate": "OH", "initial_site": 3, "status": "ok", "coordination": 2, "neighbours": ["Pt", "Pt"], "dE_eV": 0.30960559844970703, "dG_eV": 0.659605598449707}
+{"facet": "110", "realization": 1, "adsorbate": "OH", "initial_site": 1, "status": "ok", "coordination": 2, "neighbours": ["Cu", "Ni"], "dE_eV": -0.01717662811279297, "dG_eV": 0.332823371887207}
+{"facet": "110", "realization": 2, "adsorbate": "OH", "initial_site": 3, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Fe"], "dE_eV": -0.011286735534667969, "dG_eV": 0.338713264465332}
+{"facet": "110", "realization": 2, "adsorbate": "OH", "initial_site": 1, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Co"], "dE_eV": -0.701533317565918, "dG_eV": -0.351533317565918}
+{"facet": "110", "realization": 1, "adsorbate": "OH", "initial_site": 1, "status": "ok", "coordination": 2, "neighbours": ["Cu", "Ni"], "dE_eV": -0.02840709686279297, "dG_eV": 0.321592903137207}
+{"facet": "110", "realization": 1, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Fe"], "dE_eV": -0.43636608123779297, "dG_eV": -0.08636608123779299}
+{"facet": "110", "realization": 2, "adsorbate": "OH", "initial_site": 3, "status": "ok", "coordination": 2, "neighbours": ["Pt", "Pt"], "dE_eV": 0.24591541290283203, "dG_eV": 0.595915412902832}
+{"facet": "110", "realization": 0, "adsorbate": "OH", "initial_site": 3, "status": "ok", "coordination": 2, "neighbours": ["Pt", "Cu"], "dE_eV": 0.07718372344970703, "dG_eV": 0.427183723449707}
+{"facet": "110", "realization": 0, "adsorbate": "OH", "initial_site": 3, "status": "ok", "coordination": 2, "neighbours": ["Fe", "Co"], "dE_eV": -0.662806510925293, "dG_eV": -0.312806510925293}
+{"facet": "110", "realization": 0, "adsorbate": "OH", "initial_site": 3, "status": "ok", "coordination": 2, "neighbours": ["Pt", "Cu"], "dE_eV": 0.17593860626220703, "dG_eV": 0.525938606262207}
+{"facet": "110", "realization": 0, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Cu", "Co"], "dE_eV": 0.08469104766845703, "dG_eV": 0.434691047668457}
+{"facet": "110", "realization": 2, "adsorbate": "OH", "initial_site": 3, "status": "ok", "coordination": 2, "neighbours": ["Mn", "Ni"], "dE_eV": -0.31591320037841797, "dG_eV": 0.03408679962158201}
+{"facet": "110", "realization": 0, "adsorbate": "OH", "initial_site": 3, "status": "ok", "coordination": 2, "neighbours": ["Co", "Pt"], "dE_eV": -0.23751354217529297, "dG_eV": 0.11248645782470701}
+{"facet": "110", "realization": 0, "adsorbate": "OH", "initial_site": 1, "status": "ok", "coordination": 2, "neighbours": ["Cu", "Co"], "dE_eV": -0.37111949920654297, "dG_eV": -0.02111949920654299}
+{"facet": "110", "realization": 1, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Cu"], "dE_eV": -0.05141735076904297, "dG_eV": 0.298582649230957}
+{"facet": "110", "realization": 2, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Co"], "dE_eV": -0.542414665222168, "dG_eV": -0.192414665222168}
+{"facet": "110", "realization": 0, "adsorbate": "OH", "initial_site": 3, "status": "ok", "coordination": 2, "neighbours": ["Pt", "Co"], "dE_eV": -0.20955944061279297, "dG_eV": 0.140440559387207}
+{"facet": "110", "realization": 2, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Fe", "Mn"], "dE_eV": -0.872187614440918, "dG_eV": -0.522187614440918}
+{"facet": "110", "realization": 1, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Pt", "Cu"], "dE_eV": 0.26340198516845703, "dG_eV": 0.613401985168457}
+{"facet": "110", "realization": 0, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Pt", "Co"], "dE_eV": -0.19973278045654297, "dG_eV": 0.150267219543457}
+{"facet": "110", "realization": 2, "adsorbate": "OH", "initial_site": 3, "status": "ok", "coordination": 3, "neighbours": ["Mn", "Fe", "Cu"], "dE_eV": -0.17907238006591797, "dG_eV": 0.170927619934082}
+{"facet": "110", "realization": 2, "adsorbate": "OH", "initial_site": 3, "status": "ok", "coordination": 1, "neighbours": ["Fe"], "dE_eV": -0.13946056365966797, "dG_eV": 0.210539436340332}
+{"facet": "110", "realization": 1, "adsorbate": "OH", "initial_site": 3, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Ni"], "dE_eV": -0.33101940155029297, "dG_eV": 0.01898059844970701}
+{"facet": "110", "realization": 1, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Pt", "Ni"], "dE_eV": 0.15549182891845703, "dG_eV": 0.505491828918457}
+{"facet": "110", "realization": 0, "adsorbate": "OH", "initial_site": 1, "status": "ok", "coordination": 2, "neighbours": ["Co", "Ni"], "dE_eV": -0.654932975769043, "dG_eV": -0.304932975769043}
+{"facet": "110", "realization": 0, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Pt", "Fe"], "dE_eV": -0.46267223358154297, "dG_eV": -0.11267223358154299}
+{"facet": "110", "realization": 0, "adsorbate": "OH", "initial_site": 3, "status": "ok", "coordination": 2, "neighbours": ["Co", "Fe"], "dE_eV": -0.730311393737793, "dG_eV": -0.380311393737793}
+{"facet": "110", "realization": 1, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Ni"], "dE_eV": -0.33486461639404297, "dG_eV": 0.015135383605957009}
+{"facet": "110", "realization": 2, "adsorbate": "OH", "initial_site": 1, "status": "ok", "coordination": 2, "neighbours": ["Fe", "Mn"], "dE_eV": -0.949336051940918, "dG_eV": -0.599336051940918}
+{"facet": "110", "realization": 0, "adsorbate": "OH", "initial_site": 1, "status": "ok", "coordination": 2, "neighbours": ["Fe", "Co"], "dE_eV": -0.688441276550293, "dG_eV": -0.338441276550293}
+{"facet": "110", "realization": 0, "adsorbate": "OH", "initial_site": 3, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Co"], "dE_eV": 0.06082630157470703, "dG_eV": 0.410826301574707}
+{"facet": "110", "realization": 0, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Pt", "Cu"], "dE_eV": 0.18747425079345703, "dG_eV": 0.537474250793457}
+{"facet": "110", "realization": 1, "adsorbate": "OH", "initial_site": 3, "status": "ok", "coordination": 2, "neighbours": ["Cu", "Ni"], "dE_eV": -0.02712535858154297, "dG_eV": 0.322874641418457}
+{"facet": "110", "realization": 2, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Co"], "dE_eV": -0.544245719909668, "dG_eV": -0.194245719909668}
+{"facet": "110", "realization": 0, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Fe", "Co"], "dE_eV": -0.666651725769043, "dG_eV": -0.316651725769043}
+{"facet": "110", "realization": 2, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Mn", "Ni", "Co"], "dE_eV": -0.39129161834716797, "dG_eV": -0.04129161834716799}
+{"facet": "211", "realization": 1, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Co", "Ni", "Ni"], "dE_eV": -0.5133628845214844, "dG_eV": -0.2733628845214844}
+{"facet": "211", "realization": 0, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Cu", "Ni", "Ni"], "dE_eV": -0.4018363952636719, "dG_eV": -0.16183639526367188}
+{"facet": "211", "realization": 2, "adsorbate": "H", "initial_site": 1, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Pt"], "dE_eV": -0.16610336303710938, "dG_eV": 0.07389663696289062}
+{"facet": "211", "realization": 1, "adsorbate": "H", "initial_site": 3, "status": "ok", "coordination": 3, "neighbours": ["Co", "Ni", "Ni"], "dE_eV": -0.4182395935058594, "dG_eV": -0.17823959350585938}
+{"facet": "211", "realization": 2, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Fe", "Pt", "Co"], "dE_eV": -0.3412132263183594, "dG_eV": -0.10121322631835938}
+{"facet": "211", "realization": 2, "adsorbate": "H", "initial_site": 1, "status": "ok", "coordination": 2, "neighbours": ["Cu", "Mn"], "dE_eV": -0.4444389343261719, "dG_eV": -0.20443893432617188}
+{"facet": "211", "realization": 1, "adsorbate": "H", "initial_site": 3, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Pt", "Cu"], "dE_eV": -0.21633529663085938, "dG_eV": 0.023664703369140616}
+{"facet": "211", "realization": 2, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Pt", "Co", "Pt"], "dE_eV": -0.24761581420898438, "dG_eV": -0.007615814208984384}
+{"facet": "211", "realization": 0, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Cu", "Pt"], "dE_eV": -0.4194297790527344, "dG_eV": -0.17942977905273438}
+{"facet": "211", "realization": 0, "adsorbate": "H", "initial_site": 3, "status": "ok", "coordination": 3, "neighbours": ["Fe", "Pt", "Pt"], "dE_eV": -0.18734359741210938, "dG_eV": 0.052656402587890616}
+{"facet": "211", "realization": 0, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Pt", "Pt"], "dE_eV": -0.17373275756835938, "dG_eV": 0.06626724243164062}
+{"facet": "211", "realization": 2, "adsorbate": "H", "initial_site": 3, "status": "ok", "coordination": 3, "neighbours": ["Fe", "Co", "Cu"], "dE_eV": -0.3304100036621094, "dG_eV": -0.09041000366210938}
+{"facet": "211", "realization": 0, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Cu", "Ni", "Cu"], "dE_eV": -0.11533737182617188, "dG_eV": 0.12466262817382812}
+{"facet": "211", "realization": 2, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Pt", "Ni"], "dE_eV": -0.4146232604980469, "dG_eV": -0.17462326049804688}
+{"facet": "211", "realization": 0, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Cu", "Pt", "Cu"], "dE_eV": -0.14493942260742188, "dG_eV": 0.09506057739257812}
+{"facet": "211", "realization": 1, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Cu", "Fe"], "dE_eV": -0.23772811889648438, "dG_eV": 0.002271881103515616}
+{"facet": "211", "realization": 2, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Fe", "Co", "Cu"], "dE_eV": -0.3342247009277344, "dG_eV": -0.09422470092773438}
+{"facet": "211", "realization": 2, "adsorbate": "H", "initial_site": 1, "status": "ok", "coordination": 3, "neighbours": ["Mn", "Mn", "Ni"], "dE_eV": -0.5063438415527344, "dG_eV": -0.2663438415527344}
+{"facet": "211", "realization": 0, "adsorbate": "H", "initial_site": 3, "status": "ok", "coordination": 2, "neighbours": ["Pt", "Pt"], "dE_eV": -0.4819908142089844, "dG_eV": -0.24199081420898438}
+{"facet": "211", "realization": 1, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Pt"], "dE_eV": -0.2657127380371094, "dG_eV": -0.025712738037109384}
+{"facet": "211", "realization": 0, "adsorbate": "H", "initial_site": 3, "status": "ok", "coordination": 3, "neighbours": ["Cu", "Fe", "Ni"], "dE_eV": -0.3284111022949219, "dG_eV": -0.08841110229492188}
+{"facet": "211", "realization": 0, "adsorbate": "H", "initial_site": 3, "status": "ok", "coordination": 3, "neighbours": ["Pt", "Ni", "Cu"], "dE_eV": -0.19324874877929688, "dG_eV": 0.046751251220703116}
+{"facet": "211", "realization": 1, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Cu", "Fe", "Fe"], "dE_eV": -0.3423423767089844, "dG_eV": -0.10234237670898438}
+{"facet": "211", "realization": 1, "adsorbate": "H", "initial_site": 4, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Cu", "Cu"], "dE_eV": -0.24209213256835938, "dG_eV": -0.002092132568359384}
+{"facet": "211", "realization": 2, "adsorbate": "H", "initial_site": 3, "status": "ok", "coordination": 3, "neighbours": ["Mn", "Mn", "Ni"], "dE_eV": -0.4971122741699219, "dG_eV": -0.2571122741699219}
+{"facet": "211", "realization": 1, "adsorbate": "H", "initial_site": 3, "status": "ok", "coordination": 3, "neighbours": ["Pt", "Ni", "Cu"], "dE_eV": -0.2523460388183594, "dG_eV": -0.012346038818359384}
+{"facet": "211", "realization": 0, "adsorbate": "H", "initial_site": 1, "status": "ok", "coordination": 2, "neighbours": ["Cu", "Fe"], "dE_eV": -0.4163475036621094, "dG_eV": -0.17634750366210938}
+{"facet": "211", "realization": 0, "adsorbate": "H", "initial_site": 1, "status": "ok", "coordination": 2, "neighbours": ["Cu", "Pt"], "dE_eV": -0.4216575622558594, "dG_eV": -0.18165756225585938}
+{"facet": "211", "realization": 0, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Pt", "Mn", "Ni"], "dE_eV": -0.23127365112304688, "dG_eV": 0.008726348876953116}
+{"facet": "211", "realization": 1, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Cu", "Pt"], "dE_eV": -0.3615379333496094, "dG_eV": -0.12153793334960938}
+{"facet": "211", "realization": 2, "adsorbate": "H", "initial_site": 1, "status": "ok", "coordination": 2, "neighbours": ["Mn", "Fe"], "dE_eV": -0.3749046325683594, "dG_eV": -0.13490463256835938}
+{"facet": "211", "realization": 1, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Ni", "Cu"], "dE_eV": -0.4091758728027344, "dG_eV": -0.16917587280273438}
+{"facet": "211", "realization": 2, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Cu", "Mn"], "dE_eV": -0.4479331970214844, "dG_eV": -0.20793319702148438}
+{"facet": "211", "realization": 0, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Cu", "Ni", "Ni"], "dE_eV": -0.4004631042480469, "dG_eV": -0.16046310424804688}
+{"facet": "211", "realization": 0, "adsorbate": "H", "initial_site": 1, "status": "ok", "coordination": 2, "neighbours": ["Fe", "Mn"], "dE_eV": -0.3207206726074219, "dG_eV": -0.08072067260742188}
+{"facet": "211", "realization": 2, "adsorbate": "H", "initial_site": 1, "status": "ok", "coordination": 2, "neighbours": ["Mn", "Ni"], "dE_eV": -0.3680839538574219, "dG_eV": -0.12808395385742188}
+{"facet": "211", "realization": 0, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Cu", "Pt", "Cu"], "dE_eV": -0.14258956909179688, "dG_eV": 0.09741043090820312}
+{"facet": "211", "realization": 1, "adsorbate": "H", "initial_site": 3, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Cu", "Fe"], "dE_eV": -0.3714256286621094, "dG_eV": -0.13142562866210938}
+{"facet": "211", "realization": 0, "adsorbate": "H", "initial_site": 3, "status": "ok", "coordination": 2, "neighbours": ["Cu", "Pt"], "dE_eV": -0.4197349548339844, "dG_eV": -0.17973495483398438}
+{"facet": "211", "realization": 2, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Mn", "Ni"], "dE_eV": -0.5333976745605469, "dG_eV": -0.2933976745605469}
+{"facet": "211", "realization": 1, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Cu", "Fe"], "dE_eV": -0.2876853942871094, "dG_eV": -0.047685394287109384}
+{"facet": "211", "realization": 2, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Pt", "Ni"], "dE_eV": -0.4145317077636719, "dG_eV": -0.17453170776367188}
+{"facet": "211", "realization": 2, "adsorbate": "H", "initial_site": 3, "status": "ok", "coordination": 3, "neighbours": ["Mn", "Ni", "Ni"], "dE_eV": -0.4755363464355469, "dG_eV": -0.23553634643554688}
+{"facet": "211", "realization": 1, "adsorbate": "H", "initial_site": 3, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Ni", "Ni"], "dE_eV": -0.4918479919433594, "dG_eV": -0.2518479919433594}
+{"facet": "211", "realization": 0, "adsorbate": "H", "initial_site": 3, "status": "ok", "coordination": 3, "neighbours": ["Cu", "Ni", "Cu"], "dE_eV": -0.11767196655273438, "dG_eV": 0.12232803344726562}
+{"facet": "211", "realization": 0, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Pt", "Pt"], "dE_eV": -0.20998764038085938, "dG_eV": 0.030012359619140616}
+{"facet": "211", "realization": 1, "adsorbate": "H", "initial_site": 3, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Cu", "Ni"], "dE_eV": -0.4351463317871094, "dG_eV": -0.19514633178710938}
+{"facet": "211", "realization": 2, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Fe", "Ni", "Cu"], "dE_eV": -0.3431663513183594, "dG_eV": -0.10316635131835938}
+{"facet": "211", "realization": 1, "adsorbate": "H", "initial_site": 1, "status": "ok", "coordination": 3, "neighbours": ["Co", "Pt", "Ni"], "dE_eV": -0.4169883728027344, "dG_eV": -0.17698837280273438}
+{"facet": "211", "realization": 0, "adsorbate": "H", "initial_site": 1, "status": "ok", "coordination": 2, "neighbours": ["Cu", "Pt"], "dE_eV": -0.4196739196777344, "dG_eV": -0.17967391967773438}
+{"facet": "211", "realization": 0, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Fe", "Ni", "Mn"], "dE_eV": -0.24958419799804688, "dG_eV": -0.009584197998046884}
+{"facet": "211", "realization": 1, "adsorbate": "H", "initial_site": 1, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Cu"], "dE_eV": -0.3548851013183594, "dG_eV": -0.11488510131835938}
+{"facet": "211", "realization": 1, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Co", "Pt", "Ni"], "dE_eV": -0.4190940856933594, "dG_eV": -0.17909408569335938}
+{"facet": "211", "realization": 2, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Mn", "Mn", "Ni"], "dE_eV": -0.5027580261230469, "dG_eV": -0.2627580261230469}
+{"facet": "211", "realization": 0, "adsorbate": "H", "initial_site": 1, "status": "ok", "coordination": 1, "neighbours": ["Pt"], "dE_eV": -0.22433090209960938, "dG_eV": 0.015669097900390616}
+{"facet": "211", "realization": 0, "adsorbate": "H", "initial_site": 1, "status": "ok", "coordination": 2, "neighbours": ["Cu", "Ni"], "dE_eV": -0.19367599487304688, "dG_eV": 0.046324005126953116}
+{"facet": "211", "realization": 2, "adsorbate": "H", "initial_site": 3, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Pt", "Ni"], "dE_eV": -0.2730522155761719, "dG_eV": -0.033052215576171884}
+{"facet": "211", "realization": 0, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Ni", "Mn"], "dE_eV": -0.4065513610839844, "dG_eV": -0.16655136108398438}
+{"facet": "211", "realization": 1, "adsorbate": "H", "initial_site": 4, "status": "ok", "coordination": 4, "neighbours": ["Cu", "Pt", "Fe", "Fe"], "dE_eV": -0.21383285522460938, "dG_eV": 0.026167144775390616}
+{"facet": "211", "realization": 1, "adsorbate": "H", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Pt", "Fe"], "dE_eV": -0.2817649841308594, "dG_eV": -0.041764984130859384}
+{"facet": "211", "realization": 1, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Cu"], "dE_eV": -0.26227855682373047, "dG_eV": 0.08772144317626951}
+{"facet": "211", "realization": 0, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Fe", "Pt"], "dE_eV": -0.21645641326904297, "dG_eV": 0.133543586730957}
+{"facet": "211", "realization": 2, "adsorbate": "OH", "initial_site": 1, "status": "ok", "coordination": 1, "neighbours": ["Mn"], "dE_eV": -0.811732292175293, "dG_eV": -0.461732292175293}
+{"facet": "211", "realization": 1, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Co", "Pt"], "dE_eV": -0.21432018280029297, "dG_eV": 0.135679817199707}
+{"facet": "211", "realization": 2, "adsorbate": "OH", "initial_site": 3, "status": "ok", "coordination": 3, "neighbours": ["Mn", "Ni", "Ni"], "dE_eV": -0.12636852264404297, "dG_eV": 0.223631477355957}
+{"facet": "211", "realization": 2, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 1, "neighbours": ["Mn"], "dE_eV": -0.638514518737793, "dG_eV": -0.288514518737793}
+{"facet": "211", "realization": 1, "adsorbate": "OH", "initial_site": 4, "status": "ok", "coordination": 2, "neighbours": ["Cu", "Pt"], "dE_eV": 0.45290088653564453, "dG_eV": 0.8029008865356445}
+{"facet": "211", "realization": 2, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Mn", "Fe"], "dE_eV": -0.699122428894043, "dG_eV": -0.349122428894043}
+{"facet": "211", "realization": 2, "adsorbate": "OH", "initial_site": 4, "status": "ok", "coordination": 2, "neighbours": ["Cu", "Mn"], "dE_eV": -0.854365348815918, "dG_eV": -0.504365348815918}
+{"facet": "211", "realization": 1, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Pt", "Fe"], "dE_eV": 0.44003772735595703, "dG_eV": 0.790037727355957}
+{"facet": "211", "realization": 0, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Pt", "Pt"], "dE_eV": 0.25571155548095703, "dG_eV": 0.605711555480957}
+{"facet": "211", "realization": 0, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Cu", "Fe"], "dE_eV": -0.536219596862793, "dG_eV": -0.186219596862793}
+{"facet": "211", "realization": 1, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Ni", "Ni"], "dE_eV": 0.11398792266845703, "dG_eV": 0.463987922668457}
+{"facet": "211", "realization": 0, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Pt", "Cu"], "dE_eV": 0.620732307434082, "dG_eV": 0.970732307434082}
+{"facet": "211", "realization": 2, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Cu", "Mn"], "dE_eV": -0.854487419128418, "dG_eV": -0.504487419128418}
+{"facet": "211", "realization": 1, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Co", "Ni"], "dE_eV": -0.44184398651123047, "dG_eV": -0.09184398651123049}
+{"facet": "211", "realization": 0, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Cu", "Pt"], "dE_eV": 0.939702033996582, "dG_eV": 1.2897020339965821}
+{"facet": "211", "realization": 0, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Fe", "Pt"], "dE_eV": -0.21468639373779297, "dG_eV": 0.135313606262207}
+{"facet": "211", "realization": 2, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Pt", "Ni"], "dE_eV": 0.581028938293457, "dG_eV": 0.931028938293457}
+{"facet": "211", "realization": 1, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Co", "Pt", "Ni"], "dE_eV": 0.03207874298095703, "dG_eV": 0.382078742980957}
+{"facet": "211", "realization": 1, "adsorbate": "OH", "initial_site": 3, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Cu", "Fe"], "dE_eV": 0.41611194610595703, "dG_eV": 0.766111946105957}
+{"facet": "211", "realization": 1, "adsorbate": "OH", "initial_site": 3, "status": "ok", "coordination": 3, "neighbours": ["Cu", "Fe", "Fe"], "dE_eV": 0.25293445587158203, "dG_eV": 0.602934455871582}
+{"facet": "211", "realization": 2, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Mn", "Fe", "Ni"], "dE_eV": -0.24282360076904297, "dG_eV": 0.10717639923095701}
+{"facet": "211", "realization": 2, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Mn"], "dE_eV": -0.681452751159668, "dG_eV": -0.331452751159668}
+{"facet": "211", "realization": 2, "adsorbate": "OH", "initial_site": 1, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Mn"], "dE_eV": -0.675898551940918, "dG_eV": -0.325898551940918}
+{"facet": "211", "realization": 2, "adsorbate": "OH", "initial_site": 1, "status": "ok", "coordination": 2, "neighbours": ["Cu", "Mn"], "dE_eV": -0.854212760925293, "dG_eV": -0.504212760925293}
+{"facet": "211", "realization": 1, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Cu", "Pt"], "dE_eV": 0.24387073516845703, "dG_eV": 0.593870735168457}
+{"facet": "211", "realization": 2, "adsorbate": "OH", "initial_site": 3, "status": "ok", "coordination": 2, "neighbours": ["Cu", "Mn"], "dE_eV": -0.854914665222168, "dG_eV": -0.504914665222168}
+{"facet": "211", "realization": 0, "adsorbate": "OH", "initial_site": 3, "status": "ok", "coordination": 1, "neighbours": ["Pt"], "dE_eV": 0.49362659454345703, "dG_eV": 0.843626594543457}
+{"facet": "211", "realization": 1, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Cu", "Ni"], "dE_eV": -0.07155895233154297, "dG_eV": 0.278441047668457}
+{"facet": "211", "realization": 0, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Fe", "Mn"], "dE_eV": -0.11205577850341797, "dG_eV": 0.237944221496582}
+{"facet": "211", "realization": 2, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Mn", "Mn"], "dE_eV": -1.162043571472168, "dG_eV": -0.812043571472168}
+{"facet": "211", "realization": 0, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Cu", "Pt"], "dE_eV": 0.15149402618408203, "dG_eV": 0.501494026184082}
+{"facet": "211", "realization": 2, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Cu", "Ni"], "dE_eV": -0.06063365936279297, "dG_eV": 0.289366340637207}
+{"facet": "211", "realization": 2, "adsorbate": "OH", "initial_site": 1, "status": "ok", "coordination": 1, "neighbours": ["Mn"], "dE_eV": -0.853602409362793, "dG_eV": -0.503602409362793}
+{"facet": "211", "realization": 0, "adsorbate": "OH", "initial_site": 4, "status": "ok", "coordination": 2, "neighbours": ["Cu", "Fe"], "dE_eV": -0.563746452331543, "dG_eV": -0.213746452331543}
+{"facet": "211", "realization": 1, "adsorbate": "OH", "initial_site": 4, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Cu"], "dE_eV": -0.25881481170654297, "dG_eV": 0.09118518829345701}
+{"facet": "211", "realization": 1, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Co", "Ni", "Ni"], "dE_eV": 0.04864978790283203, "dG_eV": 0.398649787902832}
+{"facet": "211", "realization": 2, "adsorbate": "OH", "initial_site": 1, "status": "ok", "coordination": 2, "neighbours": ["Mn", "Ni"], "dE_eV": -0.49328136444091797, "dG_eV": -0.143281364440918}
+{"facet": "211", "realization": 2, "adsorbate": "OH", "initial_site": 1, "status": "ok", "coordination": 2, "neighbours": ["Mn", "Mn"], "dE_eV": -1.163020133972168, "dG_eV": -0.813020133972168}
+{"facet": "211", "realization": 2, "adsorbate": "OH", "initial_site": 3, "status": "ok", "coordination": 2, "neighbours": ["Mn", "Mn"], "dE_eV": -1.166163444519043, "dG_eV": -0.816163444519043}
+{"facet": "211", "realization": 0, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Cu", "Fe"], "dE_eV": -0.540431022644043, "dG_eV": -0.190431022644043}
+{"facet": "211", "realization": 1, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Cu", "Fe"], "dE_eV": 0.10757923126220703, "dG_eV": 0.457579231262207}
+{"facet": "211", "realization": 2, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Cu", "Ni"], "dE_eV": -0.05465221405029297, "dG_eV": 0.295347785949707}
+{"facet": "211", "realization": 1, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Cu", "Fe", "Fe"], "dE_eV": 0.24969959259033203, "dG_eV": 0.599699592590332}
+{"facet": "211", "realization": 1, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Ni", "Cu"], "dE_eV": 0.37674427032470703, "dG_eV": 0.726744270324707}
+{"facet": "211", "realization": 1, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Co", "Pt"], "dE_eV": -0.21401500701904297, "dG_eV": 0.135984992980957}
+{"facet": "211", "realization": 1, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Cu", "Pt"], "dE_eV": 0.24039173126220703, "dG_eV": 0.590391731262207}
+{"facet": "211", "realization": 1, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Cu", "Fe"], "dE_eV": 0.11291980743408203, "dG_eV": 0.462919807434082}
+{"facet": "211", "realization": 2, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 1, "neighbours": ["Fe"], "dE_eV": -0.31011486053466797, "dG_eV": 0.03988513946533201}
+{"facet": "211", "realization": 0, "adsorbate": "OH", "initial_site": 3, "status": "ok", "coordination": 2, "neighbours": ["Cu", "Fe"], "dE_eV": -0.534052848815918, "dG_eV": -0.184052848815918}
+{"facet": "211", "realization": 0, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Fe", "Mn"], "dE_eV": -0.16118907928466797, "dG_eV": 0.188810920715332}
+{"facet": "211", "realization": 1, "adsorbate": "OH", "initial_site": 3, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Ni", "Cu"], "dE_eV": 0.37473011016845703, "dG_eV": 0.724730110168457}
+{"facet": "211", "realization": 1, "adsorbate": "OH", "initial_site": 3, "status": "ok", "coordination": 2, "neighbours": ["Ni", "Cu"], "dE_eV": -0.23694896697998047, "dG_eV": 0.11305103302001951}
+{"facet": "211", "realization": 0, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 2, "neighbours": ["Cu", "Pt"], "dE_eV": 0.16696643829345703, "dG_eV": 0.516966438293457}
+{"facet": "211", "realization": 1, "adsorbate": "OH", "initial_site": 3, "status": "ok", "coordination": 3, "neighbours": ["Ni", "Cu", "Fe"], "dE_eV": 0.11365222930908203, "dG_eV": 0.463652229309082}
+{"facet": "211", "realization": 2, "adsorbate": "OH", "initial_site": 3, "status": "ok", "coordination": 2, "neighbours": ["Cu", "Co"], "dE_eV": 0.37033557891845703, "dG_eV": 0.720335578918457}
+{"facet": "211", "realization": 2, "adsorbate": "OH", "initial_site": 2, "status": "ok", "coordination": 3, "neighbours": ["Mn", "Ni", "Ni"], "dE_eV": -0.13317394256591797, "dG_eV": 0.216826057434082}
+{"facet": "211", "realization": 2, "adsorbate": "OH", "initial_site": 3, "status": "ok", "coordination": 2, "neighbours": ["Cu", "Mn"], "dE_eV": -0.857020378112793, "dG_eV": -0.507020378112793}
+{"facet": "211", "realization": 1, "adsorbate": "OH", "initial_site": 3, "status": "ok", "coordination": 2, "neighbours": ["Co", "Ni"], "dE_eV": -0.45171642303466797, "dG_eV": -0.10171642303466799}

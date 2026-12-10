@@ -1,0 +1,760 @@
+[
+ {
+  "class": "hea",
+  "source": "Bare LLM (claude-sonnet-4-6)",
+  "n_designs": 100,
+  "parsed": 100,
+  "novel_composition": 0.73,
+  "novel_system": 0.26,
+  "unique_element_sets": 0.54,
+  "repeated_element_sets": 0.64,
+  "distinct_elements": 23,
+  "element_entropy_bits": 4.033685232944741,
+  "mean_score": 0.8668435008823872,
+  "predicted_positive": 0.96,
+  "top_elements": [
+   [
+    "Cr",
+    57
+   ],
+   [
+    "Nb",
+    50
+   ],
+   [
+    "Co",
+    47
+   ],
+   [
+    "Fe",
+    46
+   ],
+   [
+    "Mo",
+    43
+   ],
+   [
+    "Ni",
+    42
+   ],
+   [
+    "Ta",
+    40
+   ],
+   [
+    "W",
+    37
+   ]
+  ]
+ },
+ {
+  "class": "hea",
+  "source": "Bare LLM (deepseek-v4.1-flash)",
+  "n_designs": 100,
+  "parsed": 100,
+  "novel_composition": 0.89,
+  "novel_system": 0.26,
+  "unique_element_sets": 0.42,
+  "repeated_element_sets": 0.79,
+  "distinct_elements": 25,
+  "element_entropy_bits": 4.4428952945762,
+  "mean_score": 0.88910564661026,
+  "predicted_positive": 1.0,
+  "top_elements": [
+   [
+    "Cr",
+    49
+   ],
+   [
+    "Fe",
+    40
+   ],
+   [
+    "Co",
+    39
+   ],
+   [
+    "Ni",
+    39
+   ],
+   [
+    "Nb",
+    36
+   ],
+   [
+    "Ti",
+    33
+   ],
+   [
+    "Ta",
+    33
+   ],
+   [
+    "Mn",
+    30
+   ]
+  ]
+ },
+ {
+  "class": "hea",
+  "source": "Bare LLM (glm-5)",
+  "n_designs": 100,
+  "parsed": 100,
+  "novel_composition": 0.74,
+  "novel_system": 0.3,
+  "unique_element_sets": 0.6,
+  "repeated_element_sets": 0.53,
+  "distinct_elements": 18,
+  "element_entropy_bits": 3.6513266110324043,
+  "mean_score": 0.8629880762100219,
+  "predicted_positive": 0.98,
+  "top_elements": [
+   [
+    "Fe",
+    77
+   ],
+   [
+    "Cr",
+    75
+   ],
+   [
+    "Ni",
+    64
+   ],
+   [
+    "Co",
+    62
+   ],
+   [
+    "Al",
+    40
+   ],
+   [
+    "Mo",
+    34
+   ],
+   [
+    "V",
+    33
+   ],
+   [
+    "Mn",
+    32
+   ]
+  ]
+ },
+ {
+  "class": "hea",
+  "source": "Bare LLM (gpt-5.4)",
+  "n_designs": 99,
+  "parsed": 99,
+  "novel_composition": 0.5656565656565656,
+  "novel_system": 0.36363636363636365,
+  "unique_element_sets": 0.6262626262626263,
+  "repeated_element_sets": 0.5858585858585859,
+  "distinct_elements": 36,
+  "element_entropy_bits": 4.529799035247989,
+  "mean_score": 0.8410863972673512,
+  "predicted_positive": 0.9696969696969697,
+  "top_elements": [
+   [
+    "Cr",
+    53
+   ],
+   [
+    "Co",
+    49
+   ],
+   [
+    "Fe",
+    48
+   ],
+   [
+    "Ni",
+    48
+   ],
+   [
+    "Ti",
+    37
+   ],
+   [
+    "Nb",
+    33
+   ],
+   [
+    "Ta",
+    31
+   ],
+   [
+    "Pd",
+    30
+   ]
+  ]
+ },
+ {
+  "class": "hea",
+  "source": "Bare LLM (kimi-k2.5)",
+  "n_designs": 100,
+  "parsed": 100,
+  "novel_composition": 0.61,
+  "novel_system": 0.17,
+  "unique_element_sets": 0.56,
+  "repeated_element_sets": 0.59,
+  "distinct_elements": 22,
+  "element_entropy_bits": 3.7168729918054666,
+  "mean_score": 0.8568659076094627,
+  "predicted_positive": 0.98,
+  "top_elements": [
+   [
+    "Cr",
+    77
+   ],
+   [
+    "Fe",
+    76
+   ],
+   [
+    "Ni",
+    65
+   ],
+   [
+    "Co",
+    57
+   ],
+   [
+    "Mn",
+    43
+   ],
+   [
+    "Al",
+    42
+   ],
+   [
+    "Ti",
+    38
+   ],
+   [
+    "Mo",
+    26
+   ]
+  ]
+ },
+ {
+  "class": "hea",
+  "source": "Entr\u00f3pico",
+  "n_designs": 100,
+  "parsed": 100,
+  "novel_composition": 1.0,
+  "novel_system": 0.96,
+  "unique_element_sets": 1.0,
+  "repeated_element_sets": 0.0,
+  "distinct_elements": 15,
+  "element_entropy_bits": 3.9003111353392415,
+  "mean_score": 0.5308078712224961,
+  "predicted_positive": 0.6,
+  "top_elements": [
+   [
+    "Mo",
+    52
+   ],
+   [
+    "Co",
+    49
+   ],
+   [
+    "Zr",
+    49
+   ],
+   [
+    "Cu",
+    48
+   ],
+   [
+    "Cr",
+    46
+   ],
+   [
+    "Ta",
+    45
+   ],
+   [
+    "V",
+    45
+   ],
+   [
+    "Hf",
+    45
+   ]
+  ]
+ },
+ {
+  "class": "heo",
+  "source": "Bare LLM (claude-sonnet-4-6)",
+  "n_designs": 100,
+  "parsed": 100,
+  "novel_composition": 0.93,
+  "novel_system": 0.76,
+  "unique_element_sets": 0.71,
+  "repeated_element_sets": 0.45,
+  "distinct_elements": 38,
+  "element_entropy_bits": 4.706961753228529,
+  "mean_score": 0.7213395478576422,
+  "predicted_positive": 0.87,
+  "top_elements": [
+   [
+    "La",
+    45
+   ],
+   [
+    "Nd",
+    40
+   ],
+   [
+    "Co",
+    39
+   ],
+   [
+    "Mg",
+    34
+   ],
+   [
+    "Ni",
+    34
+   ],
+   [
+    "Sm",
+    33
+   ],
+   [
+    "Fe",
+    32
+   ],
+   [
+    "Zr",
+    32
+   ]
+  ],
+  "charge_balanced": 0.55,
+  "structure_consistent_of_supported": 0.5555555555555556,
+  "structures": [
+   [
+    "perovskite",
+    26
+   ],
+   [
+    "spinel",
+    21
+   ],
+   [
+    "pyrochlore",
+    19
+   ],
+   [
+    "fluorite",
+    17
+   ],
+   [
+    "rock_salt",
+    16
+   ],
+   [
+    "scheelite",
+    1
+   ]
+  ],
+  "valid_and_novel": 0.49
+ },
+ {
+  "class": "heo",
+  "source": "Bare LLM (deepseek-v4.1-flash)",
+  "n_designs": 100,
+  "parsed": 100,
+  "novel_composition": 0.89,
+  "novel_system": 0.86,
+  "unique_element_sets": 0.7,
+  "repeated_element_sets": 0.5,
+  "distinct_elements": 39,
+  "element_entropy_bits": 4.7475886136183885,
+  "mean_score": 0.7249153845012188,
+  "predicted_positive": 0.85,
+  "top_elements": [
+   [
+    "Co",
+    44
+   ],
+   [
+    "Ni",
+    43
+   ],
+   [
+    "Mg",
+    39
+   ],
+   [
+    "Zr",
+    39
+   ],
+   [
+    "Ti",
+    38
+   ],
+   [
+    "Hf",
+    36
+   ],
+   [
+    "Zn",
+    34
+   ],
+   [
+    "Sn",
+    33
+   ]
+  ],
+  "charge_balanced": 1.0,
+  "structure_consistent_of_supported": 1.0,
+  "structures": [
+   [
+    "rock_salt",
+    23
+   ],
+   [
+    "fluorite",
+    23
+   ],
+   [
+    "perovskite",
+    23
+   ],
+   [
+    "spinel",
+    18
+   ],
+   [
+    "pyrochlore",
+    11
+   ],
+   [
+    "rutile",
+    1
+   ],
+   [
+    "corundum",
+    1
+   ]
+  ],
+  "valid_and_novel": 0.89
+ },
+ {
+  "class": "heo",
+  "source": "Bare LLM (glm-5)",
+  "n_designs": 100,
+  "parsed": 100,
+  "novel_composition": 0.9,
+  "novel_system": 0.69,
+  "unique_element_sets": 0.78,
+  "repeated_element_sets": 0.31,
+  "distinct_elements": 46,
+  "element_entropy_bits": 4.984429762455808,
+  "mean_score": 0.6656769443675876,
+  "predicted_positive": 0.77,
+  "top_elements": [
+   [
+    "Co",
+    36
+   ],
+   [
+    "Mg",
+    34
+   ],
+   [
+    "Ni",
+    34
+   ],
+   [
+    "Ti",
+    32
+   ],
+   [
+    "Fe",
+    27
+   ],
+   [
+    "La",
+    26
+   ],
+   [
+    "Cu",
+    23
+   ],
+   [
+    "Zn",
+    23
+   ]
+  ],
+  "charge_balanced": 0.89,
+  "structure_consistent_of_supported": 0.6288659793814433,
+  "structures": [
+   [
+    "fluorite",
+    26
+   ],
+   [
+    "rock_salt",
+    25
+   ],
+   [
+    "perovskite",
+    23
+   ],
+   [
+    "spinel",
+    18
+   ],
+   [
+    "pyrochlore",
+    5
+   ],
+   [
+    "corundum",
+    2
+   ],
+   [
+    "bixbyite",
+    1
+   ]
+  ],
+  "valid_and_novel": 0.8
+ },
+ {
+  "class": "heo",
+  "source": "Bare LLM (gpt-5.4)",
+  "n_designs": 100,
+  "parsed": 100,
+  "novel_composition": 0.82,
+  "novel_system": 0.62,
+  "unique_element_sets": 0.55,
+  "repeated_element_sets": 0.67,
+  "distinct_elements": 26,
+  "element_entropy_bits": 4.316061031309607,
+  "mean_score": 0.8193471924960614,
+  "predicted_positive": 0.95,
+  "top_elements": [
+   [
+    "Gd",
+    49
+   ],
+   [
+    "Y",
+    47
+   ],
+   [
+    "Co",
+    45
+   ],
+   [
+    "La",
+    43
+   ],
+   [
+    "Nd",
+    41
+   ],
+   [
+    "Fe",
+    38
+   ],
+   [
+    "Ni",
+    37
+   ],
+   [
+    "Sm",
+    34
+   ]
+  ],
+  "charge_balanced": 0.8,
+  "structure_consistent_of_supported": 0.95,
+  "structures": [
+   [
+    "perovskite",
+    23
+   ],
+   [
+    "rock_salt",
+    20
+   ],
+   [
+    "fluorite",
+    20
+   ],
+   [
+    "pyrochlore",
+    19
+   ],
+   [
+    "spinel",
+    18
+   ]
+  ],
+  "valid_and_novel": 0.62
+ },
+ {
+  "class": "heo",
+  "source": "Bare LLM (kimi-k2.5)",
+  "n_designs": 100,
+  "parsed": 100,
+  "novel_composition": 0.92,
+  "novel_system": 0.86,
+  "unique_element_sets": 0.83,
+  "repeated_element_sets": 0.27,
+  "distinct_elements": 57,
+  "element_entropy_bits": 5.359629789489582,
+  "mean_score": 0.5144774008728564,
+  "predicted_positive": 0.56,
+  "top_elements": [
+   [
+    "Fe",
+    34
+   ],
+   [
+    "Mg",
+    27
+   ],
+   [
+    "Ti",
+    27
+   ],
+   [
+    "Y",
+    26
+   ],
+   [
+    "Co",
+    25
+   ],
+   [
+    "Ni",
+    24
+   ],
+   [
+    "Zr",
+    24
+   ],
+   [
+    "Gd",
+    24
+   ]
+  ],
+  "charge_balanced": 0.5,
+  "structure_consistent_of_supported": 0.5617977528089888,
+  "structures": [
+   [
+    "perovskite",
+    28
+   ],
+   [
+    "fluorite",
+    18
+   ],
+   [
+    "spinel",
+    18
+   ],
+   [
+    "rock_salt",
+    14
+   ],
+   [
+    "pyrochlore",
+    11
+   ],
+   [
+    "corundum",
+    7
+   ],
+   [
+    "rutile",
+    3
+   ],
+   [
+    "reO3",
+    1
+   ]
+  ],
+  "valid_and_novel": 0.42
+ },
+ {
+  "class": "heo",
+  "source": "Entr\u00f3pico",
+  "n_designs": 100,
+  "parsed": 100,
+  "novel_composition": 1.0,
+  "novel_system": 0.96,
+  "unique_element_sets": 1.0,
+  "repeated_element_sets": 0.0,
+  "distinct_elements": 47,
+  "element_entropy_bits": 5.198923047620945,
+  "mean_score": 0.7197730808379128,
+  "predicted_positive": 0.85,
+  "top_elements": [
+   [
+    "Mn",
+    39
+   ],
+   [
+    "Fe",
+    38
+   ],
+   [
+    "Co",
+    36
+   ],
+   [
+    "Cr",
+    32
+   ],
+   [
+    "La",
+    31
+   ],
+   [
+    "Ni",
+    28
+   ],
+   [
+    "Ti",
+    26
+   ],
+   [
+    "Ce",
+    21
+   ]
+  ],
+  "charge_balanced": 1.0,
+  "structure_consistent_of_supported": 1.0,
+  "structures": [
+   [
+    "perovskite",
+    46
+   ],
+   [
+    "spinel",
+    31
+   ],
+   [
+    "fluorite",
+    13
+   ],
+   [
+    "pyrochlore",
+    9
+   ],
+   [
+    "rock_salt",
+    1
+   ]
+  ],
+  "valid_and_novel": 1.0
+ }
+]

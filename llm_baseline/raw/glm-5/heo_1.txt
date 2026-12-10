@@ -1,0 +1,84 @@
+```json
+[
+  {
+    "formula": "Mg0.2Co0.2Ni0.2Cu0.2Zn0.2O1",
+    "structure": "rocksalt"
+  },
+  {
+    "formula": "Gd0.2La0.2Nd0.2Sm0.2Y0.2O1.5",
+    "structure": "fluorite"
+  },
+  {
+    "formula": "Ba0.2Ca0.2Sr0.2Ti0.2Zr0.2O1.6",
+    "structure": "perovskite"
+  },
+  {
+    "formula": "Co0.4Cr0.4Fe0.4Mn0.4Ni0.4O1.6",
+    "structure": "spinel"
+  },
+  {
+    "formula": "Ce0.2Hf0.2Ti0.2Y0.2Zr0.2O1.8",
+    "structure": "fluorite"
+  },
+  {
+    "formula": "Co0.2Mg0.2Mn0.2Ni0.2Zn0.2O1",
+    "structure": "rocksalt"
+  },
+  {
+    "formula": "Dy0.2Er0.2Ho0.2Tm0.2Yb0.2O1.5",
+    "structure": "fluorite"
+  },
+  {
+    "formula": "Ca0.2Ce0.2Gd0.2La0.2Sm0.2Zr0.2O1.7",
+    "structure": "fluorite"
+  },
+  {
+    "formula": "La0.2Na0.2Nb0.2Ta0.2Ti0.2O1.6",
+    "structure": "perovskite"
+  },
+  {
+    "formula": "Mg0.2Mn0.2Fe0.2Co0.2Cu0.2O1",
+    "structure": "rocksalt"
+  },
+  {
+    "formula": "Cd0.2Co0.2Fe0.2Mn0.2Zn0.2O1.28",
+    "structure": "spinel"
+  },
+  {
+    "formula": "Cd0.2In0.2Mg0.2Sn0.2Zn0.2O1",
+    "structure": "rocksalt"
+  },
+  {
+    "formula": "Ba0.2Bi0.2La0.2Sr0.2Ti0.2Zr0.2O1.6",
+    "structure": "perovskite"
+  },
+  {
+    "formula": "Na0.2Nb0.2Ta0.2Ti0.2Zr0.2O1.4",
+    "structure": "perovskite"
+  },
+  {
+    "formula": "Al0.2Fe0.2Mg0.2Ti0.2Zn0.2O1.4",
+    "structure": "spinel"
+  },
+  {
+    "formula": "Hf0.2La0.2Ta0.2Ti0.2Zr0.2O1.8",
+    "structure": "fluorite"
+  },
+  {
+    "formula": "Gd0.2La0.2Mg0.2Nd0.2Sm0.2O1",
+    "structure": "rocksalt"
+  },
+  {
+    "formula": "Cu0.2Fe0.2Mg0.2Mn0.2Ni0.2O1",
+    "structure": "rocksalt"
+  },
+  {
+    "formula": "Mn0.2Zn0.2Fe0.2Ga0.2Ge0.2O1.28",
+    "structure": "spinel"
+  },
+  {
+    "formula": "Pb0.2Sr0.2Ba0.2Ca0.2Zr0.2Ti0.2O1.6",
+    "structure": "perovskite"
+  }
+]
+```

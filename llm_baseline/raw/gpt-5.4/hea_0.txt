@@ -1,0 +1,82 @@
+[
+  {
+    "formula": "Co20Cr20Fe20Mn20Ni20",
+    "lattice": "FCC"
+  },
+  {
+    "formula": "Co18Cr17Fe20Mn22Ni23",
+    "lattice": "FCC"
+  },
+  {
+    "formula": "Co16Cr18Fe18Mn24Ni24",
+    "lattice": "FCC"
+  },
+  {
+    "formula": "Al16Co17Cr17Fe17Ni17Ti16",
+    "lattice": "BCC"
+  },
+  {
+    "formula": "Al18Co16Cr16Fe16Ni18Ti16",
+    "lattice": "BCC"
+  },
+  {
+    "formula": "Al14Co14Cr14Fe14Ni14Ti15V15",
+    "lattice": "BCC"
+  },
+  {
+    "formula": "Al15Cr15Fe14Mo14Ti14V14W14",
+    "lattice": "BCC"
+  },
+  {
+    "formula": "Cr15Fe15Mo14Nb14Ta14Ti14V14",
+    "lattice": "BCC"
+  },
+  {
+    "formula": "Cr14Hf14Nb15Ta15Ti14Zr14V14",
+    "lattice": "BCC"
+  },
+  {
+    "formula": "Hf14Mo14Nb14Ta15Ti15V14Zr14",
+    "lattice": "BCC"
+  },
+  {
+    "formula": "Co17Cr16Cu16Fe17Ni17Pd17",
+    "lattice": "FCC"
+  },
+  {
+    "formula": "Co14Cr14Cu14Fe15Mn14Ni15Pd14",
+    "lattice": "FCC"
+  },
+  {
+    "formula": "Ag17Au17Cu16Ni17Pd16Pt17",
+    "lattice": "FCC"
+  },
+  {
+    "formula": "Co17Ir16Ni17Pd16Pt17Rh17",
+    "lattice": "FCC"
+  },
+  {
+    "formula": "Co14Cr14Fe15Ni15Pd14Pt14Rh14",
+    "lattice": "FCC"
+  },
+  {
+    "formula": "Co14Cr14Fe14Mn15Ni15Pd14Pt14",
+    "lattice": "FCC"
+  },
+  {
+    "formula": "Co20Os20Re20Ru20Tc20",
+    "lattice": "HCP"
+  },
+  {
+    "formula": "Hf17Sc16Ti17Y16Zr17Lu17",
+    "lattice": "HCP"
+  },
+  {
+    "formula": "Dy14Er14Gd14Ho15Tb14Tm14Y15",
+    "lattice": "HCP"
+  },
+  {
+    "formula": "Gd17Tb17Dy16Ho16Y17Er17",
+    "lattice": "HCP"
+  }
+]

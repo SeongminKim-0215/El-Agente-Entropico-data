@@ -1,0 +1,6 @@
+composition,synthesizability_score,structure_file
+Al12Cr24Cu10Fe22Ti16W16,0.774991,runs/hea_design_1/structures/comp_000001_fcc.cif
+Al14Co24Cu18Nb12Ni16W16,0.712394,runs/hea_design_1/structures/comp_000002_fcc.cif
+Cr16Hf14Mn16Ti18V12Zr24,0.786166,runs/hea_design_1/structures/comp_000003_fcc.cif
+Al22Co16Fe12Hf16Ni12W22,0.451733,runs/hea_design_1/structures/comp_000004_fcc.cif
+Al16Co12Cu16Ni14Ti24W18,0.729379,runs/hea_design_1/structures/comp_000005_fcc.cif

@@ -1,0 +1,16 @@
+composition,synthesizability_score,structure_file
+Al10Cr14Fe16Hf22Mn18Nb6Ta6Ti8,0.4874480366706848,grafico-runs/entropico-hea-al-no-coni-001/output/structures/comp_000001/bcc.cif
+Al10Cr14Fe16Hf22Mn18Nb6Ta6Ti8,0.4874480366706848,grafico-runs/entropico-hea-al-no-coni-001/output/structures/comp_000001/fcc.cif
+Al10Cr14Fe16Hf22Mn18Nb6Ta6Ti8,0.4874480366706848,grafico-runs/entropico-hea-al-no-coni-001/output/structures/comp_000001/hcp.cif
+Al18Cu8Fe8Mn24Ti22V20,0.7348663210868835,grafico-runs/entropico-hea-al-no-coni-001/output/structures/comp_000002/bcc.cif
+Al18Cu8Fe8Mn24Ti22V20,0.7348663210868835,grafico-runs/entropico-hea-al-no-coni-001/output/structures/comp_000002/fcc.cif
+Al18Cu8Fe8Mn24Ti22V20,0.7348663210868835,grafico-runs/entropico-hea-al-no-coni-001/output/structures/comp_000002/hcp.cif
+Al20Hf10Mo6Nb20Ta6Ti8V30,0.8982006907463074,grafico-runs/entropico-hea-al-no-coni-001/output/structures/comp_000003/bcc.cif
+Al20Hf10Mo6Nb20Ta6Ti8V30,0.8982006907463074,grafico-runs/entropico-hea-al-no-coni-001/output/structures/comp_000003/fcc.cif
+Al20Hf10Mo6Nb20Ta6Ti8V30,0.8982006907463074,grafico-runs/entropico-hea-al-no-coni-001/output/structures/comp_000003/hcp.cif
+Al28Hf14Mo8Ta22V28,0.8770825862884521,grafico-runs/entropico-hea-al-no-coni-001/output/structures/comp_000004/bcc.cif
+Al28Hf14Mo8Ta22V28,0.8770825862884521,grafico-runs/entropico-hea-al-no-coni-001/output/structures/comp_000004/fcc.cif
+Al28Hf14Mo8Ta22V28,0.8770825862884521,grafico-runs/entropico-hea-al-no-coni-001/output/structures/comp_000004/hcp.cif
+Al18Cu24Fe26Ta6Ti14W12,0.2848944365978241,grafico-runs/entropico-hea-al-no-coni-001/output/structures/comp_000005/bcc.cif
+Al18Cu24Fe26Ta6Ti14W12,0.2848944365978241,grafico-runs/entropico-hea-al-no-coni-001/output/structures/comp_000005/fcc.cif
+Al18Cu24Fe26Ta6Ti14W12,0.2848944365978241,grafico-runs/entropico-hea-al-no-coni-001/output/structures/comp_000005/hcp.cif

@@ -1,0 +1,6 @@
+composition,synthesizability_score,structure_file
+Sr20Ti4Sn4Zr4Nb4Sc4O60,0.878200,grafico-runs/ti-heo-perovskites-sqs-20261127/artifacts/structures/Sr-TiSnZrNbSc.cif
+Sr20Ti4Zr4Hf4Nb4Sc4O60,0.865141,grafico-runs/ti-heo-perovskites-sqs-20261127/artifacts/structures/Sr-TiZrHfNbSc.cif
+Ba20Ti4Sn4Zr4Nb4Sc4O60,0.857068,grafico-runs/ti-heo-perovskites-sqs-20261127/artifacts/structures/Ba-TiSnZrNbSc.cif
+Ba20Ti4Zr4Hf4Nb4Sc4O60,0.835374,grafico-runs/ti-heo-perovskites-sqs-20261127/artifacts/structures/Ba-TiZrHfNbSc.cif
+Sr20Ti4Zr4Hf4Ta4Y4O60,0.809731,grafico-runs/ti-heo-perovskites-sqs-20261127/artifacts/structures/Sr-TiZrHfTaY.cif

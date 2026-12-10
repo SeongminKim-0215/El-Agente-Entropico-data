@@ -1,0 +1,118 @@
+{
+ "hea_2021": {
+  "auc_vs_decoys": 0.7979420781893004,
+  "decoys_accepted": 0.5328,
+  "full_model": {
+   "auc_vs_decoys": 0.9032377057613168,
+   "recall_future": 0.9763374485596708
+  },
+  "median_score_future": 0.838469535112381,
+  "n_future": 972,
+  "n_train": 585,
+  "n_val": 134,
+  "random_accept": 0.01944,
+  "recall_at_1000": 0.3713991769547325,
+  "recall_at_n": 0.3683127572016461,
+  "recall_future": 0.8569958847736625,
+  "recall_future_by_year": {
+   "2022": [
+    379,
+    0.8733509234828496
+   ],
+   "2023": [
+    500,
+    0.83
+   ],
+   "2024": [
+    93,
+    0.9354838709677419
+   ]
+  },
+  "recall_val_same_period": 0.9253731343283582
+ },
+ "hea_2022": {
+  "auc_vs_decoys": 0.8051240303541315,
+  "decoys_accepted": 0.51055,
+  "full_model": {
+   "auc_vs_decoys": 0.9037062816188871,
+   "recall_future": 0.9814502529510961
+  },
+  "median_score_future": 0.8407106995582581,
+  "n_future": 593,
+  "n_train": 883,
+  "n_val": 215,
+  "random_accept": 0.01888,
+  "recall_at_1000": 0.3794266441821248,
+  "recall_at_n": 0.28161888701517707,
+  "recall_future": 0.8684654300168634,
+  "recall_future_by_year": {
+   "2023": [
+    500,
+    0.858
+   ],
+   "2024": [
+    93,
+    0.9247311827956989
+   ]
+  },
+  "recall_val_same_period": 0.9302325581395349
+ },
+ "heo_2022": {
+  "auc_vs_decoys": 0.579754181184669,
+  "decoys_accepted": 0.6259,
+  "full_model": {
+   "auc_vs_decoys": 0.7082365853658535,
+   "recall_future": 0.975609756097561
+  },
+  "median_score_future": 0.7163196802139282,
+  "n_future": 287,
+  "n_train": 122,
+  "n_val": 33,
+  "random_accept": 0.0652,
+  "recall_at_1000": 0.1916376306620209,
+  "recall_at_n": 0.06968641114982578,
+  "recall_future": 0.6933797909407665,
+  "recall_future_by_year": {
+   "2023": [
+    91,
+    0.7472527472527473
+   ],
+   "2024": [
+    143,
+    0.6223776223776224
+   ],
+   "2025": [
+    53,
+    0.7924528301886793
+   ]
+  },
+  "recall_val_same_period": 0.8181818181818182
+ },
+ "heo_2023": {
+  "auc_vs_decoys": 0.6078627551020408,
+  "decoys_accepted": 0.7123,
+  "full_model": {
+   "auc_vs_decoys": 0.742315306122449,
+   "recall_future": 0.9744897959183674
+  },
+  "median_score_future": 0.8134541809558868,
+  "n_future": 196,
+  "n_train": 191,
+  "n_val": 55,
+  "random_accept": 0.056,
+  "recall_at_1000": 0.2857142857142857,
+  "recall_at_n": 0.11224489795918367,
+  "recall_future": 0.8112244897959183,
+  "recall_future_by_year": {
+   "2024": [
+    143,
+    0.7902097902097902
+   ],
+   "2025": [
+    53,
+    0.8679245283018868
+   ]
+  },
+  "recall_val_same_period": 0.9636363636363636
+ }
+}

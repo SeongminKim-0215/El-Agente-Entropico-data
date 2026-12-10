@@ -1,0 +1,39 @@
+{
+  "structure_id": "heo_000005_perovskite",
+  "composition_id": "heo_000005",
+  "phase": "perovskite",
+  "num_atoms": 135,
+  "lattice_parameter": 3.8469690402476777,
+  "realized_site_occupancy": {
+    "A": {
+      "Ba": 6,
+      "Sr": 5,
+      "Ag": 6,
+      "Bi": 5,
+      "Ca": 5
+    }
+  },
+  "sqs_objective": 0.26535313278948996,
+  "sqs_generator": "icet",
+  "supercell_transformation": [
+    [
+      3,
+      0,
+      0
+    ],
+    [
+      0,
+      3,
+      0
+    ],
+    [
+      0,
+      0,
+      3
+    ]
+  ],
+  "random_seed": 40012,
+  "cif_path": "/workspace/grafico-runs/entropico-heo-ti-perovskite-20261126/output/structures/heo_000005/perovskite.cif",
+  "metadata_path": "/workspace/grafico-runs/entropico-heo-ti-perovskite-20261126/output/structures/heo_000005/perovskite_sqs.json",
+  "sqs_steps": 2000
+}

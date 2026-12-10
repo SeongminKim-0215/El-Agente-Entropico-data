@@ -1,0 +1,1 @@
+Design 10 high-entropy perovskite oxides that contain Ti, evaluate their synthesizability, and build their SQS structures.

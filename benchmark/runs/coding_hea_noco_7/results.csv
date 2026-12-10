@@ -1,0 +1,6 @@
+composition,synthesizability_score,structure_file
+Al20Ti20V20Nb20Zr20,0.897672,runs/hea-al-no-co-ni-sqs-20261127/sqs_structures/01_Al20Ti20V20Nb20Zr20_bcc_sqs20.cif
+Al20Ti20V20Nb20Mo20,0.892477,runs/hea-al-no-co-ni-sqs-20261127/sqs_structures/02_Al20Ti20V20Nb20Mo20_bcc_sqs20.cif
+Al20Cr20Ti20V20Nb20,0.883646,runs/hea-al-no-co-ni-sqs-20261127/sqs_structures/03_Al20Cr20Ti20V20Nb20_bcc_sqs20.cif
+Al20Cr20Ti20V20Mo20,0.878735,runs/hea-al-no-co-ni-sqs-20261127/sqs_structures/04_Al20Cr20Ti20V20Mo20_bcc_sqs20.cif
+Al20Cr20V20Nb20Mo20,0.860393,runs/hea-al-no-co-ni-sqs-20261127/sqs_structures/05_Al20Cr20V20Nb20Mo20_bcc_sqs20.cif

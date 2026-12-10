@@ -1,0 +1,46 @@
+{
+  "structure_id": "comp_000010_hcp",
+  "composition_id": "comp_000010",
+  "lattice": "HCP",
+  "num_atoms": 100,
+  "requested_composition_percent": {
+    "Co": 20,
+    "Cr": 22,
+    "Mn": 14,
+    "Ta": 16,
+    "Zn": 28
+  },
+  "realized_composition_percent": {
+    "Co": 20,
+    "Cr": 22,
+    "Mn": 14,
+    "Ta": 16,
+    "Zn": 28
+  },
+  "sqs_objective": 0.840664705563933,
+  "sqs_generator": "icet",
+  "composition_grid_percent": 2,
+  "supercell_shape": "most_isotropic",
+  "supercell_transformation": [
+    [
+      3,
+      1,
+      -2
+    ],
+    [
+      2,
+      5,
+      0
+    ],
+    [
+      2,
+      -1,
+      2
+    ]
+  ],
+  "random_seed": 92045,
+  "cif_path": "/workspace/grafico-runs/hea-zn-cr-design-20261126-1/output/structures/comp_000010/hcp.cif",
+  "metadata_path": "/workspace/grafico-runs/hea-zn-cr-design-20261126-1/output/structures/comp_000010/hcp_sqs.json",
+  "sqs_steps": 2000,
+  "sqs_pair_shells": 4
+}

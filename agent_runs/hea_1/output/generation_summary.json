@@ -1,0 +1,1596 @@
+{
+  "request": {
+    "elements": null,
+    "allowed_elements": null,
+    "required_elements": [
+      "Cr",
+      "Zn"
+    ],
+    "excluded_elements": [],
+    "element_bounds_percent": {},
+    "min_element_count": 5,
+    "max_element_count": 8,
+    "min_element_percent": 5,
+    "max_element_percent": 35,
+    "min_configurational_entropy_over_r": 1.5,
+    "number_of_compositions": 10,
+    "lattices": [
+      "BCC",
+      "FCC",
+      "HCP"
+    ],
+    "composition_grid_percent": 2,
+    "sqs_num_atoms": 100,
+    "supercell_shape": "most_isotropic",
+    "sqs_steps": 2000,
+    "sqs_pair_shells": 4,
+    "random_seed": 0,
+    "output_dir": "/workspace/grafico-runs/hea-zn-cr-design-20261126/output"
+  },
+  "synthesizability_model": {
+    "material_class": "HEA",
+    "model": "stoi-CGNF transfer, epoch-selected",
+    "package": "HEA_synthesizability_model",
+    "n_models": 100,
+    "selected_epochs": 42
+  },
+  "compositions": [
+    {
+      "composition_id": "comp_000001",
+      "composition_percent": {
+        "Al": 10,
+        "Cr": 12,
+        "Hf": 12,
+        "Mo": 10,
+        "Nb": 16,
+        "Ni": 10,
+        "W": 22,
+        "Zn": 8
+      },
+      "configurational_entropy_over_r": 2.028018203509176,
+      "synthesizability_score": 0.4368649423122406,
+      "synthesizability_std": 0.18195617198944092
+    },
+    {
+      "composition_id": "comp_000002",
+      "composition_percent": {
+        "Co": 22,
+        "Cr": 16,
+        "Cu": 8,
+        "Hf": 10,
+        "Ta": 6,
+        "W": 28,
+        "Zn": 10
+      },
+      "configurational_entropy_over_r": 1.8141314777549606,
+      "synthesizability_score": 0.010896516963839531,
+      "synthesizability_std": 0.017561981454491615
+    },
+    {
+      "composition_id": "comp_000003",
+      "composition_percent": {
+        "Co": 12,
+        "Cr": 10,
+        "Mn": 28,
+        "Mo": 18,
+        "Nb": 18,
+        "Ni": 8,
+        "Zn": 6
+      },
+      "configurational_entropy_over_r": 1.82931089153438,
+      "synthesizability_score": 0.2584821581840515,
+      "synthesizability_std": 0.17222030460834503
+    },
+    {
+      "composition_id": "comp_000004",
+      "composition_percent": {
+        "Co": 28,
+        "Cr": 26,
+        "Mo": 24,
+        "V": 16,
+        "Zn": 6
+      },
+      "configurational_entropy_over_r": 1.5111951402578938,
+      "synthesizability_score": 0.7968706488609314,
+      "synthesizability_std": 0.08284680545330048
+    },
+    {
+      "composition_id": "comp_000005",
+      "composition_percent": {
+        "Co": 26,
+        "Cr": 30,
+        "Fe": 6,
+        "Mn": 6,
+        "V": 6,
+        "W": 12,
+        "Zn": 8,
+        "Zr": 6
+      },
+      "configurational_entropy_over_r": 1.8431394776801793,
+      "synthesizability_score": 0.7773902416229248,
+      "synthesizability_std": 0.07401672750711441
+    },
+    {
+      "composition_id": "comp_000006",
+      "composition_percent": {
+        "Cr": 10,
+        "Mn": 18,
+        "Nb": 26,
+        "Ni": 34,
+        "Zn": 12
+      },
+      "configurational_entropy_over_r": 1.5103882840377367,
+      "synthesizability_score": 0.4272225499153137,
+      "synthesizability_std": 0.17495934665203094
+    },
+    {
+      "composition_id": "comp_000007",
+      "composition_percent": {
+        "Cr": 26,
+        "Fe": 10,
+        "Ni": 14,
+        "Ta": 6,
+        "W": 18,
+        "Zn": 18,
+        "Zr": 8
+      },
+      "configurational_entropy_over_r": 1.8439438263262757,
+      "synthesizability_score": 0.027039380744099617,
+      "synthesizability_std": 0.055738214403390884
+    },
+    {
+      "composition_id": "comp_000008",
+      "composition_percent": {
+        "Cr": 6,
+        "Cu": 24,
+        "Fe": 22,
+        "Hf": 14,
+        "W": 20,
+        "Zn": 14
+      },
+      "configurational_entropy_over_r": 1.7168198518090012,
+      "synthesizability_score": 0.0010762654710561037,
+      "synthesizability_std": 0.0031964818481355906
+    },
+    {
+      "composition_id": "comp_000009",
+      "composition_percent": {
+        "Cr": 16,
+        "Fe": 18,
+        "Ni": 8,
+        "Ta": 22,
+        "V": 12,
+        "W": 16,
+        "Zn": 8
+      },
+      "configurational_entropy_over_r": 1.8867460940678886,
+      "synthesizability_score": 0.3790973722934723,
+      "synthesizability_std": 0.16789929568767548
+    },
+    {
+      "composition_id": "comp_000010",
+      "composition_percent": {
+        "Co": 20,
+        "Cr": 22,
+        "Mn": 14,
+        "Ta": 16,
+        "Zn": 28
+      },
+      "configurational_entropy_over_r": 1.5798949069849055,
+      "synthesizability_score": 0.014325713738799095,
+      "synthesizability_std": 0.034505147486925125
+    }
+  ],
+  "structures": [
+    {
+      "structure_id": "comp_000001_bcc",
+      "composition_id": "comp_000001",
+      "lattice": "BCC",
+      "num_atoms": 100,
+      "requested_composition_percent": {
+        "Al": 10,
+        "Cr": 12,
+        "Hf": 12,
+        "Mo": 10,
+        "Nb": 16,
+        "Ni": 10,
+        "W": 22,
+        "Zn": 8
+      },
+      "realized_composition_percent": {
+        "Al": 10,
+        "Cr": 12,
+        "Hf": 12,
+        "Mo": 10,
+        "Nb": 16,
+        "Ni": 10,
+        "W": 22,
+        "Zn": 8
+      },
+      "sqs_objective": 1.0611834554571127,
+      "sqs_generator": "icet",
+      "composition_grid_percent": 2,
+      "supercell_shape": "most_isotropic",
+      "supercell_transformation": [
+        [
+          -2,
+          2,
+          3
+        ],
+        [
+          4,
+          1,
+          4
+        ],
+        [
+          2,
+          5,
+          1
+        ]
+      ],
+      "random_seed": 0,
+      "cif_path": "/workspace/grafico-runs/hea-zn-cr-design-20261126/output/structures/comp_000001/bcc.cif",
+      "metadata_path": "/workspace/grafico-runs/hea-zn-cr-design-20261126/output/structures/comp_000001/bcc_sqs.json"
+    },
+    {
+      "structure_id": "comp_000001_fcc",
+      "composition_id": "comp_000001",
+      "lattice": "FCC",
+      "num_atoms": 100,
+      "requested_composition_percent": {
+        "Al": 10,
+        "Cr": 12,
+        "Hf": 12,
+        "Mo": 10,
+        "Nb": 16,
+        "Ni": 10,
+        "W": 22,
+        "Zn": 8
+      },
+      "realized_composition_percent": {
+        "Al": 10,
+        "Cr": 12,
+        "Hf": 12,
+        "Mo": 10,
+        "Nb": 16,
+        "Ni": 10,
+        "W": 22,
+        "Zn": 8
+      },
+      "sqs_objective": 0.9960686142824235,
+      "sqs_generator": "icet",
+      "composition_grid_percent": 2,
+      "supercell_shape": "most_isotropic",
+      "supercell_transformation": [
+        [
+          -5,
+          2,
+          3
+        ],
+        [
+          1,
+          -1,
+          4
+        ],
+        [
+          1,
+          4,
+          -1
+        ]
+      ],
+      "random_seed": 1009,
+      "cif_path": "/workspace/grafico-runs/hea-zn-cr-design-20261126/output/structures/comp_000001/fcc.cif",
+      "metadata_path": "/workspace/grafico-runs/hea-zn-cr-design-20261126/output/structures/comp_000001/fcc_sqs.json"
+    },
+    {
+      "structure_id": "comp_000001_hcp",
+      "composition_id": "comp_000001",
+      "lattice": "HCP",
+      "num_atoms": 100,
+      "requested_composition_percent": {
+        "Al": 10,
+        "Cr": 12,
+        "Hf": 12,
+        "Mo": 10,
+        "Nb": 16,
+        "Ni": 10,
+        "W": 22,
+        "Zn": 8
+      },
+      "realized_composition_percent": {
+        "Al": 10,
+        "Cr": 12,
+        "Hf": 12,
+        "Mo": 10,
+        "Nb": 16,
+        "Ni": 10,
+        "W": 22,
+        "Zn": 8
+      },
+      "sqs_objective": 2.9262514751178754,
+      "sqs_generator": "icet",
+      "composition_grid_percent": 2,
+      "supercell_shape": "most_isotropic",
+      "supercell_transformation": [
+        [
+          3,
+          1,
+          -2
+        ],
+        [
+          2,
+          5,
+          0
+        ],
+        [
+          2,
+          -1,
+          2
+        ]
+      ],
+      "random_seed": 2018,
+      "cif_path": "/workspace/grafico-runs/hea-zn-cr-design-20261126/output/structures/comp_000001/hcp.cif",
+      "metadata_path": "/workspace/grafico-runs/hea-zn-cr-design-20261126/output/structures/comp_000001/hcp_sqs.json"
+    },
+    {
+      "structure_id": "comp_000002_bcc",
+      "composition_id": "comp_000002",
+      "lattice": "BCC",
+      "num_atoms": 100,
+      "requested_composition_percent": {
+        "Co": 22,
+        "Cr": 16,
+        "Cu": 8,
+        "Hf": 10,
+        "Ta": 6,
+        "W": 28,
+        "Zn": 10
+      },
+      "realized_composition_percent": {
+        "Co": 22,
+        "Cr": 16,
+        "Cu": 8,
+        "Hf": 10,
+        "Ta": 6,
+        "W": 28,
+        "Zn": 10
+      },
+      "sqs_objective": 0.7589741400723038,
+      "sqs_generator": "icet",
+      "composition_grid_percent": 2,
+      "supercell_shape": "most_isotropic",
+      "supercell_transformation": [
+        [
+          -2,
+          2,
+          3
+        ],
+        [
+          4,
+          1,
+          4
+        ],
+        [
+          2,
+          5,
+          1
+        ]
+      ],
+      "random_seed": 10003,
+      "cif_path": "/workspace/grafico-runs/hea-zn-cr-design-20261126/output/structures/comp_000002/bcc.cif",
+      "metadata_path": "/workspace/grafico-runs/hea-zn-cr-design-20261126/output/structures/comp_000002/bcc_sqs.json"
+    },
+    {
+      "structure_id": "comp_000002_fcc",
+      "composition_id": "comp_000002",
+      "lattice": "FCC",
+      "num_atoms": 100,
+      "requested_composition_percent": {
+        "Co": 22,
+        "Cr": 16,
+        "Cu": 8,
+        "Hf": 10,
+        "Ta": 6,
+        "W": 28,
+        "Zn": 10
+      },
+      "realized_composition_percent": {
+        "Co": 22,
+        "Cr": 16,
+        "Cu": 8,
+        "Hf": 10,
+        "Ta": 6,
+        "W": 28,
+        "Zn": 10
+      },
+      "sqs_objective": 0.7730101465401407,
+      "sqs_generator": "icet",
+      "composition_grid_percent": 2,
+      "supercell_shape": "most_isotropic",
+      "supercell_transformation": [
+        [
+          -5,
+          2,
+          3
+        ],
+        [
+          1,
+          -1,
+          4
+        ],
+        [
+          1,
+          4,
+          -1
+        ]
+      ],
+      "random_seed": 11012,
+      "cif_path": "/workspace/grafico-runs/hea-zn-cr-design-20261126/output/structures/comp_000002/fcc.cif",
+      "metadata_path": "/workspace/grafico-runs/hea-zn-cr-design-20261126/output/structures/comp_000002/fcc_sqs.json"
+    },
+    {
+      "structure_id": "comp_000002_hcp",
+      "composition_id": "comp_000002",
+      "lattice": "HCP",
+      "num_atoms": 100,
+      "requested_composition_percent": {
+        "Co": 22,
+        "Cr": 16,
+        "Cu": 8,
+        "Hf": 10,
+        "Ta": 6,
+        "W": 28,
+        "Zn": 10
+      },
+      "realized_composition_percent": {
+        "Co": 22,
+        "Cr": 16,
+        "Cu": 8,
+        "Hf": 10,
+        "Ta": 6,
+        "W": 28,
+        "Zn": 10
+      },
+      "sqs_objective": 2.7339937230504456,
+      "sqs_generator": "icet",
+      "composition_grid_percent": 2,
+      "supercell_shape": "most_isotropic",
+      "supercell_transformation": [
+        [
+          3,
+          1,
+          -2
+        ],
+        [
+          2,
+          5,
+          0
+        ],
+        [
+          2,
+          -1,
+          2
+        ]
+      ],
+      "random_seed": 12021,
+      "cif_path": "/workspace/grafico-runs/hea-zn-cr-design-20261126/output/structures/comp_000002/hcp.cif",
+      "metadata_path": "/workspace/grafico-runs/hea-zn-cr-design-20261126/output/structures/comp_000002/hcp_sqs.json"
+    },
+    {
+      "structure_id": "comp_000003_bcc",
+      "composition_id": "comp_000003",
+      "lattice": "BCC",
+      "num_atoms": 100,
+      "requested_composition_percent": {
+        "Co": 12,
+        "Cr": 10,
+        "Mn": 28,
+        "Mo": 18,
+        "Nb": 18,
+        "Ni": 8,
+        "Zn": 6
+      },
+      "realized_composition_percent": {
+        "Co": 12,
+        "Cr": 10,
+        "Mn": 28,
+        "Mo": 18,
+        "Nb": 18,
+        "Ni": 8,
+        "Zn": 6
+      },
+      "sqs_objective": 0.9322705837693563,
+      "sqs_generator": "icet",
+      "composition_grid_percent": 2,
+      "supercell_shape": "most_isotropic",
+      "supercell_transformation": [
+        [
+          -2,
+          2,
+          3
+        ],
+        [
+          4,
+          1,
+          4
+        ],
+        [
+          2,
+          5,
+          1
+        ]
+      ],
+      "random_seed": 20006,
+      "cif_path": "/workspace/grafico-runs/hea-zn-cr-design-20261126/output/structures/comp_000003/bcc.cif",
+      "metadata_path": "/workspace/grafico-runs/hea-zn-cr-design-20261126/output/structures/comp_000003/bcc_sqs.json"
+    },
+    {
+      "structure_id": "comp_000003_fcc",
+      "composition_id": "comp_000003",
+      "lattice": "FCC",
+      "num_atoms": 100,
+      "requested_composition_percent": {
+        "Co": 12,
+        "Cr": 10,
+        "Mn": 28,
+        "Mo": 18,
+        "Nb": 18,
+        "Ni": 8,
+        "Zn": 6
+      },
+      "realized_composition_percent": {
+        "Co": 12,
+        "Cr": 10,
+        "Mn": 28,
+        "Mo": 18,
+        "Nb": 18,
+        "Ni": 8,
+        "Zn": 6
+      },
+      "sqs_objective": 1.0623143746468633,
+      "sqs_generator": "icet",
+      "composition_grid_percent": 2,
+      "supercell_shape": "most_isotropic",
+      "supercell_transformation": [
+        [
+          -5,
+          2,
+          3
+        ],
+        [
+          1,
+          -1,
+          4
+        ],
+        [
+          1,
+          4,
+          -1
+        ]
+      ],
+      "random_seed": 21015,
+      "cif_path": "/workspace/grafico-runs/hea-zn-cr-design-20261126/output/structures/comp_000003/fcc.cif",
+      "metadata_path": "/workspace/grafico-runs/hea-zn-cr-design-20261126/output/structures/comp_000003/fcc_sqs.json"
+    },
+    {
+      "structure_id": "comp_000003_hcp",
+      "composition_id": "comp_000003",
+      "lattice": "HCP",
+      "num_atoms": 100,
+      "requested_composition_percent": {
+        "Co": 12,
+        "Cr": 10,
+        "Mn": 28,
+        "Mo": 18,
+        "Nb": 18,
+        "Ni": 8,
+        "Zn": 6
+      },
+      "realized_composition_percent": {
+        "Co": 12,
+        "Cr": 10,
+        "Mn": 28,
+        "Mo": 18,
+        "Nb": 18,
+        "Ni": 8,
+        "Zn": 6
+      },
+      "sqs_objective": 1.7477956663016458,
+      "sqs_generator": "icet",
+      "composition_grid_percent": 2,
+      "supercell_shape": "most_isotropic",
+      "supercell_transformation": [
+        [
+          3,
+          1,
+          -2
+        ],
+        [
+          2,
+          5,
+          0
+        ],
+        [
+          2,
+          -1,
+          2
+        ]
+      ],
+      "random_seed": 22024,
+      "cif_path": "/workspace/grafico-runs/hea-zn-cr-design-20261126/output/structures/comp_000003/hcp.cif",
+      "metadata_path": "/workspace/grafico-runs/hea-zn-cr-design-20261126/output/structures/comp_000003/hcp_sqs.json"
+    },
+    {
+      "structure_id": "comp_000004_bcc",
+      "composition_id": "comp_000004",
+      "lattice": "BCC",
+      "num_atoms": 100,
+      "requested_composition_percent": {
+        "Co": 28,
+        "Cr": 26,
+        "Mo": 24,
+        "V": 16,
+        "Zn": 6
+      },
+      "realized_composition_percent": {
+        "Co": 28,
+        "Cr": 26,
+        "Mo": 24,
+        "V": 16,
+        "Zn": 6
+      },
+      "sqs_objective": 0.30011557574533143,
+      "sqs_generator": "icet",
+      "composition_grid_percent": 2,
+      "supercell_shape": "most_isotropic",
+      "supercell_transformation": [
+        [
+          -2,
+          2,
+          3
+        ],
+        [
+          4,
+          1,
+          4
+        ],
+        [
+          2,
+          5,
+          1
+        ]
+      ],
+      "random_seed": 30009,
+      "cif_path": "/workspace/grafico-runs/hea-zn-cr-design-20261126/output/structures/comp_000004/bcc.cif",
+      "metadata_path": "/workspace/grafico-runs/hea-zn-cr-design-20261126/output/structures/comp_000004/bcc_sqs.json"
+    },
+    {
+      "structure_id": "comp_000004_fcc",
+      "composition_id": "comp_000004",
+      "lattice": "FCC",
+      "num_atoms": 100,
+      "requested_composition_percent": {
+        "Co": 28,
+        "Cr": 26,
+        "Mo": 24,
+        "V": 16,
+        "Zn": 6
+      },
+      "realized_composition_percent": {
+        "Co": 28,
+        "Cr": 26,
+        "Mo": 24,
+        "V": 16,
+        "Zn": 6
+      },
+      "sqs_objective": 0.2552926126233774,
+      "sqs_generator": "icet",
+      "composition_grid_percent": 2,
+      "supercell_shape": "most_isotropic",
+      "supercell_transformation": [
+        [
+          -5,
+          2,
+          3
+        ],
+        [
+          1,
+          -1,
+          4
+        ],
+        [
+          1,
+          4,
+          -1
+        ]
+      ],
+      "random_seed": 31018,
+      "cif_path": "/workspace/grafico-runs/hea-zn-cr-design-20261126/output/structures/comp_000004/fcc.cif",
+      "metadata_path": "/workspace/grafico-runs/hea-zn-cr-design-20261126/output/structures/comp_000004/fcc_sqs.json"
+    },
+    {
+      "structure_id": "comp_000004_hcp",
+      "composition_id": "comp_000004",
+      "lattice": "HCP",
+      "num_atoms": 100,
+      "requested_composition_percent": {
+        "Co": 28,
+        "Cr": 26,
+        "Mo": 24,
+        "V": 16,
+        "Zn": 6
+      },
+      "realized_composition_percent": {
+        "Co": 28,
+        "Cr": 26,
+        "Mo": 24,
+        "V": 16,
+        "Zn": 6
+      },
+      "sqs_objective": 0.7970386633138347,
+      "sqs_generator": "icet",
+      "composition_grid_percent": 2,
+      "supercell_shape": "most_isotropic",
+      "supercell_transformation": [
+        [
+          3,
+          1,
+          -2
+        ],
+        [
+          2,
+          5,
+          0
+        ],
+        [
+          2,
+          -1,
+          2
+        ]
+      ],
+      "random_seed": 32027,
+      "cif_path": "/workspace/grafico-runs/hea-zn-cr-design-20261126/output/structures/comp_000004/hcp.cif",
+      "metadata_path": "/workspace/grafico-runs/hea-zn-cr-design-20261126/output/structures/comp_000004/hcp_sqs.json"
+    },
+    {
+      "structure_id": "comp_000005_bcc",
+      "composition_id": "comp_000005",
+      "lattice": "BCC",
+      "num_atoms": 100,
+      "requested_composition_percent": {
+        "Co": 26,
+        "Cr": 30,
+        "Fe": 6,
+        "Mn": 6,
+        "V": 6,
+        "W": 12,
+        "Zn": 8,
+        "Zr": 6
+      },
+      "realized_composition_percent": {
+        "Co": 26,
+        "Cr": 30,
+        "Fe": 6,
+        "Mn": 6,
+        "V": 6,
+        "W": 12,
+        "Zn": 8,
+        "Zr": 6
+      },
+      "sqs_objective": 0.9659531574600019,
+      "sqs_generator": "icet",
+      "composition_grid_percent": 2,
+      "supercell_shape": "most_isotropic",
+      "supercell_transformation": [
+        [
+          -2,
+          2,
+          3
+        ],
+        [
+          4,
+          1,
+          4
+        ],
+        [
+          2,
+          5,
+          1
+        ]
+      ],
+      "random_seed": 40012,
+      "cif_path": "/workspace/grafico-runs/hea-zn-cr-design-20261126/output/structures/comp_000005/bcc.cif",
+      "metadata_path": "/workspace/grafico-runs/hea-zn-cr-design-20261126/output/structures/comp_000005/bcc_sqs.json"
+    },
+    {
+      "structure_id": "comp_000005_fcc",
+      "composition_id": "comp_000005",
+      "lattice": "FCC",
+      "num_atoms": 100,
+      "requested_composition_percent": {
+        "Co": 26,
+        "Cr": 30,
+        "Fe": 6,
+        "Mn": 6,
+        "V": 6,
+        "W": 12,
+        "Zn": 8,
+        "Zr": 6
+      },
+      "realized_composition_percent": {
+        "Co": 26,
+        "Cr": 30,
+        "Fe": 6,
+        "Mn": 6,
+        "V": 6,
+        "W": 12,
+        "Zn": 8,
+        "Zr": 6
+      },
+      "sqs_objective": 0.8349018609605796,
+      "sqs_generator": "icet",
+      "composition_grid_percent": 2,
+      "supercell_shape": "most_isotropic",
+      "supercell_transformation": [
+        [
+          -5,
+          2,
+          3
+        ],
+        [
+          1,
+          -1,
+          4
+        ],
+        [
+          1,
+          4,
+          -1
+        ]
+      ],
+      "random_seed": 41021,
+      "cif_path": "/workspace/grafico-runs/hea-zn-cr-design-20261126/output/structures/comp_000005/fcc.cif",
+      "metadata_path": "/workspace/grafico-runs/hea-zn-cr-design-20261126/output/structures/comp_000005/fcc_sqs.json"
+    },
+    {
+      "structure_id": "comp_000005_hcp",
+      "composition_id": "comp_000005",
+      "lattice": "HCP",
+      "num_atoms": 100,
+      "requested_composition_percent": {
+        "Co": 26,
+        "Cr": 30,
+        "Fe": 6,
+        "Mn": 6,
+        "V": 6,
+        "W": 12,
+        "Zn": 8,
+        "Zr": 6
+      },
+      "realized_composition_percent": {
+        "Co": 26,
+        "Cr": 30,
+        "Fe": 6,
+        "Mn": 6,
+        "V": 6,
+        "W": 12,
+        "Zn": 8,
+        "Zr": 6
+      },
+      "sqs_objective": 2.4716476417620763,
+      "sqs_generator": "icet",
+      "composition_grid_percent": 2,
+      "supercell_shape": "most_isotropic",
+      "supercell_transformation": [
+        [
+          3,
+          1,
+          -2
+        ],
+        [
+          2,
+          5,
+          0
+        ],
+        [
+          2,
+          -1,
+          2
+        ]
+      ],
+      "random_seed": 42030,
+      "cif_path": "/workspace/grafico-runs/hea-zn-cr-design-20261126/output/structures/comp_000005/hcp.cif",
+      "metadata_path": "/workspace/grafico-runs/hea-zn-cr-design-20261126/output/structures/comp_000005/hcp_sqs.json"
+    },
+    {
+      "structure_id": "comp_000006_bcc",
+      "composition_id": "comp_000006",
+      "lattice": "BCC",
+      "num_atoms": 100,
+      "requested_composition_percent": {
+        "Cr": 10,
+        "Mn": 18,
+        "Nb": 26,
+        "Ni": 34,
+        "Zn": 12
+      },
+      "realized_composition_percent": {
+        "Cr": 10,
+        "Mn": 18,
+        "Nb": 26,
+        "Ni": 34,
+        "Zn": 12
+      },
+      "sqs_objective": 0.4207612494036051,
+      "sqs_generator": "icet",
+      "composition_grid_percent": 2,
+      "supercell_shape": "most_isotropic",
+      "supercell_transformation": [
+        [
+          -2,
+          2,
+          3
+        ],
+        [
+          4,
+          1,
+          4
+        ],
+        [
+          2,
+          5,
+          1
+        ]
+      ],
+      "random_seed": 50015,
+      "cif_path": "/workspace/grafico-runs/hea-zn-cr-design-20261126/output/structures/comp_000006/bcc.cif",
+      "metadata_path": "/workspace/grafico-runs/hea-zn-cr-design-20261126/output/structures/comp_000006/bcc_sqs.json"
+    },
+    {
+      "structure_id": "comp_000006_fcc",
+      "composition_id": "comp_000006",
+      "lattice": "FCC",
+      "num_atoms": 100,
+      "requested_composition_percent": {
+        "Cr": 10,
+        "Mn": 18,
+        "Nb": 26,
+        "Ni": 34,
+        "Zn": 12
+      },
+      "realized_composition_percent": {
+        "Cr": 10,
+        "Mn": 18,
+        "Nb": 26,
+        "Ni": 34,
+        "Zn": 12
+      },
+      "sqs_objective": 0.30986409055669095,
+      "sqs_generator": "icet",
+      "composition_grid_percent": 2,
+      "supercell_shape": "most_isotropic",
+      "supercell_transformation": [
+        [
+          -5,
+          2,
+          3
+        ],
+        [
+          1,
+          -1,
+          4
+        ],
+        [
+          1,
+          4,
+          -1
+        ]
+      ],
+      "random_seed": 51024,
+      "cif_path": "/workspace/grafico-runs/hea-zn-cr-design-20261126/output/structures/comp_000006/fcc.cif",
+      "metadata_path": "/workspace/grafico-runs/hea-zn-cr-design-20261126/output/structures/comp_000006/fcc_sqs.json"
+    },
+    {
+      "structure_id": "comp_000006_hcp",
+      "composition_id": "comp_000006",
+      "lattice": "HCP",
+      "num_atoms": 100,
+      "requested_composition_percent": {
+        "Cr": 10,
+        "Mn": 18,
+        "Nb": 26,
+        "Ni": 34,
+        "Zn": 12
+      },
+      "realized_composition_percent": {
+        "Cr": 10,
+        "Mn": 18,
+        "Nb": 26,
+        "Ni": 34,
+        "Zn": 12
+      },
+      "sqs_objective": 0.7517809712686805,
+      "sqs_generator": "icet",
+      "composition_grid_percent": 2,
+      "supercell_shape": "most_isotropic",
+      "supercell_transformation": [
+        [
+          3,
+          1,
+          -2
+        ],
+        [
+          2,
+          5,
+          0
+        ],
+        [
+          2,
+          -1,
+          2
+        ]
+      ],
+      "random_seed": 52033,
+      "cif_path": "/workspace/grafico-runs/hea-zn-cr-design-20261126/output/structures/comp_000006/hcp.cif",
+      "metadata_path": "/workspace/grafico-runs/hea-zn-cr-design-20261126/output/structures/comp_000006/hcp_sqs.json"
+    },
+    {
+      "structure_id": "comp_000007_bcc",
+      "composition_id": "comp_000007",
+      "lattice": "BCC",
+      "num_atoms": 100,
+      "requested_composition_percent": {
+        "Cr": 26,
+        "Fe": 10,
+        "Ni": 14,
+        "Ta": 6,
+        "W": 18,
+        "Zn": 18,
+        "Zr": 8
+      },
+      "realized_composition_percent": {
+        "Cr": 26,
+        "Fe": 10,
+        "Ni": 14,
+        "Ta": 6,
+        "W": 18,
+        "Zn": 18,
+        "Zr": 8
+      },
+      "sqs_objective": 0.921120163948279,
+      "sqs_generator": "icet",
+      "composition_grid_percent": 2,
+      "supercell_shape": "most_isotropic",
+      "supercell_transformation": [
+        [
+          -2,
+          2,
+          3
+        ],
+        [
+          4,
+          1,
+          4
+        ],
+        [
+          2,
+          5,
+          1
+        ]
+      ],
+      "random_seed": 60018,
+      "cif_path": "/workspace/grafico-runs/hea-zn-cr-design-20261126/output/structures/comp_000007/bcc.cif",
+      "metadata_path": "/workspace/grafico-runs/hea-zn-cr-design-20261126/output/structures/comp_000007/bcc_sqs.json"
+    },
+    {
+      "structure_id": "comp_000007_fcc",
+      "composition_id": "comp_000007",
+      "lattice": "FCC",
+      "num_atoms": 100,
+      "requested_composition_percent": {
+        "Cr": 26,
+        "Fe": 10,
+        "Ni": 14,
+        "Ta": 6,
+        "W": 18,
+        "Zn": 18,
+        "Zr": 8
+      },
+      "realized_composition_percent": {
+        "Cr": 26,
+        "Fe": 10,
+        "Ni": 14,
+        "Ta": 6,
+        "W": 18,
+        "Zn": 18,
+        "Zr": 8
+      },
+      "sqs_objective": 1.045694824308674,
+      "sqs_generator": "icet",
+      "composition_grid_percent": 2,
+      "supercell_shape": "most_isotropic",
+      "supercell_transformation": [
+        [
+          -5,
+          2,
+          3
+        ],
+        [
+          1,
+          -1,
+          4
+        ],
+        [
+          1,
+          4,
+          -1
+        ]
+      ],
+      "random_seed": 61027,
+      "cif_path": "/workspace/grafico-runs/hea-zn-cr-design-20261126/output/structures/comp_000007/fcc.cif",
+      "metadata_path": "/workspace/grafico-runs/hea-zn-cr-design-20261126/output/structures/comp_000007/fcc_sqs.json"
+    },
+    {
+      "structure_id": "comp_000007_hcp",
+      "composition_id": "comp_000007",
+      "lattice": "HCP",
+      "num_atoms": 100,
+      "requested_composition_percent": {
+        "Cr": 26,
+        "Fe": 10,
+        "Ni": 14,
+        "Ta": 6,
+        "W": 18,
+        "Zn": 18,
+        "Zr": 8
+      },
+      "realized_composition_percent": {
+        "Cr": 26,
+        "Fe": 10,
+        "Ni": 14,
+        "Ta": 6,
+        "W": 18,
+        "Zn": 18,
+        "Zr": 8
+      },
+      "sqs_objective": 1.7503951808655849,
+      "sqs_generator": "icet",
+      "composition_grid_percent": 2,
+      "supercell_shape": "most_isotropic",
+      "supercell_transformation": [
+        [
+          3,
+          1,
+          -2
+        ],
+        [
+          2,
+          5,
+          0
+        ],
+        [
+          2,
+          -1,
+          2
+        ]
+      ],
+      "random_seed": 62036,
+      "cif_path": "/workspace/grafico-runs/hea-zn-cr-design-20261126/output/structures/comp_000007/hcp.cif",
+      "metadata_path": "/workspace/grafico-runs/hea-zn-cr-design-20261126/output/structures/comp_000007/hcp_sqs.json"
+    },
+    {
+      "structure_id": "comp_000008_bcc",
+      "composition_id": "comp_000008",
+      "lattice": "BCC",
+      "num_atoms": 100,
+      "requested_composition_percent": {
+        "Cr": 6,
+        "Cu": 24,
+        "Fe": 22,
+        "Hf": 14,
+        "W": 20,
+        "Zn": 14
+      },
+      "realized_composition_percent": {
+        "Cr": 6,
+        "Cu": 24,
+        "Fe": 22,
+        "Hf": 14,
+        "W": 20,
+        "Zn": 14
+      },
+      "sqs_objective": 0.5102372511814535,
+      "sqs_generator": "icet",
+      "composition_grid_percent": 2,
+      "supercell_shape": "most_isotropic",
+      "supercell_transformation": [
+        [
+          -2,
+          2,
+          3
+        ],
+        [
+          4,
+          1,
+          4
+        ],
+        [
+          2,
+          5,
+          1
+        ]
+      ],
+      "random_seed": 70021,
+      "cif_path": "/workspace/grafico-runs/hea-zn-cr-design-20261126/output/structures/comp_000008/bcc.cif",
+      "metadata_path": "/workspace/grafico-runs/hea-zn-cr-design-20261126/output/structures/comp_000008/bcc_sqs.json"
+    },
+    {
+      "structure_id": "comp_000008_fcc",
+      "composition_id": "comp_000008",
+      "lattice": "FCC",
+      "num_atoms": 100,
+      "requested_composition_percent": {
+        "Cr": 6,
+        "Cu": 24,
+        "Fe": 22,
+        "Hf": 14,
+        "W": 20,
+        "Zn": 14
+      },
+      "realized_composition_percent": {
+        "Cr": 6,
+        "Cu": 24,
+        "Fe": 22,
+        "Hf": 14,
+        "W": 20,
+        "Zn": 14
+      },
+      "sqs_objective": 0.5222713638994796,
+      "sqs_generator": "icet",
+      "composition_grid_percent": 2,
+      "supercell_shape": "most_isotropic",
+      "supercell_transformation": [
+        [
+          -5,
+          2,
+          3
+        ],
+        [
+          1,
+          -1,
+          4
+        ],
+        [
+          1,
+          4,
+          -1
+        ]
+      ],
+      "random_seed": 71030,
+      "cif_path": "/workspace/grafico-runs/hea-zn-cr-design-20261126/output/structures/comp_000008/fcc.cif",
+      "metadata_path": "/workspace/grafico-runs/hea-zn-cr-design-20261126/output/structures/comp_000008/fcc_sqs.json"
+    },
+    {
+      "structure_id": "comp_000008_hcp",
+      "composition_id": "comp_000008",
+      "lattice": "HCP",
+      "num_atoms": 100,
+      "requested_composition_percent": {
+        "Cr": 6,
+        "Cu": 24,
+        "Fe": 22,
+        "Hf": 14,
+        "W": 20,
+        "Zn": 14
+      },
+      "realized_composition_percent": {
+        "Cr": 6,
+        "Cu": 24,
+        "Fe": 22,
+        "Hf": 14,
+        "W": 20,
+        "Zn": 14
+      },
+      "sqs_objective": 1.283658663984241,
+      "sqs_generator": "icet",
+      "composition_grid_percent": 2,
+      "supercell_shape": "most_isotropic",
+      "supercell_transformation": [
+        [
+          3,
+          1,
+          -2
+        ],
+        [
+          2,
+          5,
+          0
+        ],
+        [
+          2,
+          -1,
+          2
+        ]
+      ],
+      "random_seed": 72039,
+      "cif_path": "/workspace/grafico-runs/hea-zn-cr-design-20261126/output/structures/comp_000008/hcp.cif",
+      "metadata_path": "/workspace/grafico-runs/hea-zn-cr-design-20261126/output/structures/comp_000008/hcp_sqs.json"
+    },
+    {
+      "structure_id": "comp_000009_bcc",
+      "composition_id": "comp_000009",
+      "lattice": "BCC",
+      "num_atoms": 100,
+      "requested_composition_percent": {
+        "Cr": 16,
+        "Fe": 18,
+        "Ni": 8,
+        "Ta": 22,
+        "V": 12,
+        "W": 16,
+        "Zn": 8
+      },
+      "realized_composition_percent": {
+        "Cr": 16,
+        "Fe": 18,
+        "Ni": 8,
+        "Ta": 22,
+        "V": 12,
+        "W": 16,
+        "Zn": 8
+      },
+      "sqs_objective": 0.7763792055626575,
+      "sqs_generator": "icet",
+      "composition_grid_percent": 2,
+      "supercell_shape": "most_isotropic",
+      "supercell_transformation": [
+        [
+          -2,
+          2,
+          3
+        ],
+        [
+          4,
+          1,
+          4
+        ],
+        [
+          2,
+          5,
+          1
+        ]
+      ],
+      "random_seed": 80024,
+      "cif_path": "/workspace/grafico-runs/hea-zn-cr-design-20261126/output/structures/comp_000009/bcc.cif",
+      "metadata_path": "/workspace/grafico-runs/hea-zn-cr-design-20261126/output/structures/comp_000009/bcc_sqs.json"
+    },
+    {
+      "structure_id": "comp_000009_fcc",
+      "composition_id": "comp_000009",
+      "lattice": "FCC",
+      "num_atoms": 100,
+      "requested_composition_percent": {
+        "Cr": 16,
+        "Fe": 18,
+        "Ni": 8,
+        "Ta": 22,
+        "V": 12,
+        "W": 16,
+        "Zn": 8
+      },
+      "realized_composition_percent": {
+        "Cr": 16,
+        "Fe": 18,
+        "Ni": 8,
+        "Ta": 22,
+        "V": 12,
+        "W": 16,
+        "Zn": 8
+      },
+      "sqs_objective": 0.7395302806584017,
+      "sqs_generator": "icet",
+      "composition_grid_percent": 2,
+      "supercell_shape": "most_isotropic",
+      "supercell_transformation": [
+        [
+          -5,
+          2,
+          3
+        ],
+        [
+          1,
+          -1,
+          4
+        ],
+        [
+          1,
+          4,
+          -1
+        ]
+      ],
+      "random_seed": 81033,
+      "cif_path": "/workspace/grafico-runs/hea-zn-cr-design-20261126/output/structures/comp_000009/fcc.cif",
+      "metadata_path": "/workspace/grafico-runs/hea-zn-cr-design-20261126/output/structures/comp_000009/fcc_sqs.json"
+    },
+    {
+      "structure_id": "comp_000009_hcp",
+      "composition_id": "comp_000009",
+      "lattice": "HCP",
+      "num_atoms": 100,
+      "requested_composition_percent": {
+        "Cr": 16,
+        "Fe": 18,
+        "Ni": 8,
+        "Ta": 22,
+        "V": 12,
+        "W": 16,
+        "Zn": 8
+      },
+      "realized_composition_percent": {
+        "Cr": 16,
+        "Fe": 18,
+        "Ni": 8,
+        "Ta": 22,
+        "V": 12,
+        "W": 16,
+        "Zn": 8
+      },
+      "sqs_objective": 1.8990058078292047,
+      "sqs_generator": "icet",
+      "composition_grid_percent": 2,
+      "supercell_shape": "most_isotropic",
+      "supercell_transformation": [
+        [
+          3,
+          1,
+          -2
+        ],
+        [
+          2,
+          5,
+          0
+        ],
+        [
+          2,
+          -1,
+          2
+        ]
+      ],
+      "random_seed": 82042,
+      "cif_path": "/workspace/grafico-runs/hea-zn-cr-design-20261126/output/structures/comp_000009/hcp.cif",
+      "metadata_path": "/workspace/grafico-runs/hea-zn-cr-design-20261126/output/structures/comp_000009/hcp_sqs.json"
+    },
+    {
+      "structure_id": "comp_000010_bcc",
+      "composition_id": "comp_000010",
+      "lattice": "BCC",
+      "num_atoms": 100,
+      "requested_composition_percent": {
+        "Co": 20,
+        "Cr": 22,
+        "Mn": 14,
+        "Ta": 16,
+        "Zn": 28
+      },
+      "realized_composition_percent": {
+        "Co": 20,
+        "Cr": 22,
+        "Mn": 14,
+        "Ta": 16,
+        "Zn": 28
+      },
+      "sqs_objective": 0.3669768709053375,
+      "sqs_generator": "icet",
+      "composition_grid_percent": 2,
+      "supercell_shape": "most_isotropic",
+      "supercell_transformation": [
+        [
+          -2,
+          2,
+          3
+        ],
+        [
+          4,
+          1,
+          4
+        ],
+        [
+          2,
+          5,
+          1
+        ]
+      ],
+      "random_seed": 90027,
+      "cif_path": "/workspace/grafico-runs/hea-zn-cr-design-20261126/output/structures/comp_000010/bcc.cif",
+      "metadata_path": "/workspace/grafico-runs/hea-zn-cr-design-20261126/output/structures/comp_000010/bcc_sqs.json"
+    },
+    {
+      "structure_id": "comp_000010_fcc",
+      "composition_id": "comp_000010",
+      "lattice": "FCC",
+      "num_atoms": 100,
+      "requested_composition_percent": {
+        "Co": 20,
+        "Cr": 22,
+        "Mn": 14,
+        "Ta": 16,
+        "Zn": 28
+      },
+      "realized_composition_percent": {
+        "Co": 20,
+        "Cr": 22,
+        "Mn": 14,
+        "Ta": 16,
+        "Zn": 28
+      },
+      "sqs_objective": 0.24064833303854302,
+      "sqs_generator": "icet",
+      "composition_grid_percent": 2,
+      "supercell_shape": "most_isotropic",
+      "supercell_transformation": [
+        [
+          -5,
+          2,
+          3
+        ],
+        [
+          1,
+          -1,
+          4
+        ],
+        [
+          1,
+          4,
+          -1
+        ]
+      ],
+      "random_seed": 91036,
+      "cif_path": "/workspace/grafico-runs/hea-zn-cr-design-20261126/output/structures/comp_000010/fcc.cif",
+      "metadata_path": "/workspace/grafico-runs/hea-zn-cr-design-20261126/output/structures/comp_000010/fcc_sqs.json"
+    },
+    {
+      "structure_id": "comp_000010_hcp",
+      "composition_id": "comp_000010",
+      "lattice": "HCP",
+      "num_atoms": 100,
+      "requested_composition_percent": {
+        "Co": 20,
+        "Cr": 22,
+        "Mn": 14,
+        "Ta": 16,
+        "Zn": 28
+      },
+      "realized_composition_percent": {
+        "Co": 20,
+        "Cr": 22,
+        "Mn": 14,
+        "Ta": 16,
+        "Zn": 28
+      },
+      "sqs_objective": 0.840664705563933,
+      "sqs_generator": "icet",
+      "composition_grid_percent": 2,
+      "supercell_shape": "most_isotropic",
+      "supercell_transformation": [
+        [
+          3,
+          1,
+          -2
+        ],
+        [
+          2,
+          5,
+          0
+        ],
+        [
+          2,
+          -1,
+          2
+        ]
+      ],
+      "random_seed": 92045,
+      "cif_path": "/workspace/grafico-runs/hea-zn-cr-design-20261126/output/structures/comp_000010/hcp.cif",
+      "metadata_path": "/workspace/grafico-runs/hea-zn-cr-design-20261126/output/structures/comp_000010/hcp_sqs.json"
+    }
+  ]
+}

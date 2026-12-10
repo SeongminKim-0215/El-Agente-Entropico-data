@@ -1,0 +1,46 @@
+{
+  "structure_id": "comp_000004_fcc",
+  "composition_id": "comp_000004",
+  "lattice": "FCC",
+  "num_atoms": 100,
+  "requested_composition_percent": {
+    "Co": 28,
+    "Cr": 26,
+    "Mo": 24,
+    "V": 16,
+    "Zn": 6
+  },
+  "realized_composition_percent": {
+    "Co": 28,
+    "Cr": 26,
+    "Mo": 24,
+    "V": 16,
+    "Zn": 6
+  },
+  "sqs_objective": 0.2552926126233774,
+  "sqs_generator": "icet",
+  "composition_grid_percent": 2,
+  "supercell_shape": "most_isotropic",
+  "supercell_transformation": [
+    [
+      -5,
+      2,
+      3
+    ],
+    [
+      1,
+      -1,
+      4
+    ],
+    [
+      1,
+      4,
+      -1
+    ]
+  ],
+  "random_seed": 31018,
+  "cif_path": "/workspace/grafico-runs/entropico-hea-zn-cr-10/output/structures/comp_000004/fcc.cif",
+  "metadata_path": "/workspace/grafico-runs/entropico-hea-zn-cr-10/output/structures/comp_000004/fcc_sqs.json",
+  "sqs_steps": 2000,
+  "sqs_pair_shells": 4
+}
